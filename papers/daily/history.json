@@ -146,6 +146,13 @@
     "title": "CausalCellInfer: Prioritizing Cell‐Type‐Specific Disease Associations From Genetically Predicted Transcriptomes in Biobank Cohorts",
     "url": "https://doi.org/10.1002/advs.78197"
   },
+  "doi:10.1002/advs.78396": {
+    "doi": "https://doi.org/10.1002/advs.78396",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Developmentally Informed Cell‐State Heterogeneity Reveals Targetable Cell‐State Plasticity in Multiple Myeloma",
+    "url": "https://doi.org/10.1002/advs.78396"
+  },
   "doi:10.1002/advs.78423": {
     "doi": "https://doi.org/10.1002/advs.78423",
     "sent_date": "2026-11-01",
@@ -187,6 +194,13 @@
     "source": "openalex",
     "title": "SVP Maps Spatially Variable Functional Programs and Their Coupling in Spatial Transcriptomics",
     "url": "https://doi.org/10.1002/advs.78741"
+  },
+  "doi:10.1002/advs.78850": {
+    "doi": "https://doi.org/10.1002/advs.78850",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "A Single‐Cell Aging Phenotypic Index From Nanosensor Chemical Cytometry Associated With Therapeutic Potency",
+    "url": "https://doi.org/10.1002/advs.78850"
   },
   "doi:10.1002/advs.78922": {
     "doi": "https://doi.org/10.1002/advs.78922",
@@ -1161,6 +1175,13 @@
     "title": "Towards ecologically meaningful foundation models",
     "url": "https://doi.org/10.1038/s42256-026-01317-6"
   },
+  "doi:10.1038/s42256-026-01321-w": {
+    "doi": "https://doi.org/10.1038/s42256-026-01321-w",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "A long-context generative foundation model for versatile RNA design",
+    "url": "https://doi.org/10.1038/s42256-026-01321-w"
+  },
   "doi:10.1038/s42256-026-01322-9": {
     "doi": "https://doi.org/10.1038/s42256-026-01322-9",
     "sent_date": "2026-11-01",
@@ -1174,6 +1195,13 @@
     "source": "openalex",
     "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
     "url": "https://doi.org/10.1038/s42256-026-01328-3"
+  },
+  "doi:10.1038/s42256-026-01329-2": {
+    "doi": "https://doi.org/10.1038/s42256-026-01329-2",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+    "url": "https://doi.org/10.1038/s42256-026-01329-2"
   },
   "doi:10.1038/s42256-026-01332-7": {
     "doi": "https://doi.org/10.1038/s42256-026-01332-7",
@@ -1329,6 +1357,13 @@
     "title": "EraseAnything++: Enabling Concept Erasure in Rectified Flow Transformers Leveraging Multi-Object Optimization",
     "url": "https://doi.org/10.1109/tpami.2026.3757200"
   },
+  "doi:10.1109/tpami.2026.3757675": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3757675",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Distilling Video Diffusion Model to Generate 3D Scenes in One Step",
+    "url": "https://doi.org/10.1109/tpami.2026.3757675"
+  },
   "doi:10.1111/cgf.70633": {
     "doi": "10.1111/cgf.70633",
     "sent_date": "2026-09-22",
@@ -1398,6 +1433,13 @@
     "source": "openalex",
     "title": "Symmetry as a common origin of hierarchical emergence and abstraction",
     "url": "https://doi.org/10.1126/sciadv.aeh0773"
+  },
+  "doi:10.1126/sciadv.aeh1555": {
+    "doi": "https://doi.org/10.1126/sciadv.aeh1555",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
+    "url": "https://doi.org/10.1126/sciadv.aeh1555"
   },
   "doi:10.1126/sciadv.aeh6993": {
     "doi": "https://doi.org/10.1126/sciadv.aeh6993",
@@ -3954,6 +3996,13 @@
     "title": "A local orchestration harness for molecular design with foundation models",
     "url": "http://arxiv.org/abs/2611.03676v1"
   },
+  "title:alongcontextgenerativefoundationmodelforversatilernadesign": {
+    "doi": "https://doi.org/10.1038/s42256-026-01321-w",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "A long-context generative foundation model for versatile RNA design",
+    "url": "https://doi.org/10.1038/s42256-026-01321-w"
+  },
   "title:alterasymmetriclorafortokenentropyguidedunlearningofllms": {
     "doi": "https://doi.org/10.1609/aaai.v40i42.40845",
     "sent_date": "2026-07-06",
@@ -4639,6 +4688,13 @@
     "source": "acl_anthology",
     "title": "A Shared Geometry of Difficulty in Multilingual Language Models",
     "url": "https://aclanthology.org/2026.acl-short.66/"
+  },
+  "title:asinglecellagingphenotypicindexfromnanosensorchemicalcytometryassociatedwiththerapeuticpotency": {
+    "doi": "https://doi.org/10.1002/advs.78850",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "A Single‐Cell Aging Phenotypic Index From Nanosensor Chemical Cytometry Associated With Therapeutic Potency",
+    "url": "https://doi.org/10.1002/advs.78850"
   },
   "title:asixdimensionaltaxonomyofposttrainingadaptationtechniqueswithapplicationsinaigovernance": {
     "doi": null,
@@ -10415,6 +10471,13 @@
     "title": "DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection",
     "url": "https://aclanthology.org/2026.acl-long.1773/"
   },
+  "title:developmentallyinformedcellstateheterogeneityrevealstargetablecellstateplasticityinmultiplemyeloma": {
+    "doi": "https://doi.org/10.1002/advs.78396",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Developmentally Informed Cell‐State Heterogeneity Reveals Targetable Cell‐State Plasticity in Multiple Myeloma",
+    "url": "https://doi.org/10.1002/advs.78396"
+  },
   "title:developmentofauniversalimagingphenomeusingshapeappearanceandmotionsamfeaturesandthesamphenotypeobservationtoolspot": {
     "doi": "https://doi.org/10.1038/s41467-026-75505-8",
     "sent_date": "2026-08-19",
@@ -10946,6 +11009,13 @@
     "source": "openalex",
     "title": "Distilling Transformers: A Survey",
     "url": "https://doi.org/10.1109/tpami.2026.3751310"
+  },
+  "title:distillingvideodiffusionmodeltogenerate3dscenesinonestep": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3757675",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Distilling Video Diffusion Model to Generate 3D Scenes in One Step",
+    "url": "https://doi.org/10.1109/tpami.2026.3757675"
   },
   "title:distributionalalignmentofllmsanditsgeneralizationproperties": {
     "doi": null,
@@ -14824,6 +14894,13 @@
     "source": "acl_anthology",
     "title": "Generating Effective CoT Traces for Mitigating Causal Hallucination",
     "url": "https://aclanthology.org/2026.findings-acl.264/"
+  },
+  "title:generatingproteinswithcomputationallypredictedfunctionsandmultiplestatesviamultimodaldiffusion": {
+    "doi": "https://doi.org/10.1038/s42256-026-01329-2",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+    "url": "https://doi.org/10.1038/s42256-026-01329-2"
   },
   "title:generatingthenrefiningforreliableknowledgebasequestionanswering": {
     "doi": null,
@@ -34354,6 +34431,13 @@
     "source": "arxiv",
     "title": "Who Built This Model? Tracing LLM Lineage via Spectral Fingerprints in Weight Space",
     "url": "http://arxiv.org/abs/2608.07786v1"
+  },
+  "title:wholeplantvisualizationofendogenousrnawithanrnasensingfluorescencereportertowardsinglemoleculeimaging": {
+    "doi": "https://doi.org/10.1126/sciadv.aeh1555",
+    "sent_date": "2026-11-29",
+    "source": "openalex",
+    "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
+    "url": "https://doi.org/10.1126/sciadv.aeh1555"
   },
   "title:whosefactswinllmsourcepreferencesunderknowledgeconflicts": {
     "doi": null,
