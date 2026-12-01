@@ -321,6 +321,13 @@
     "title": "Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model Eye-Tracking Evaluation",
     "url": "http://arxiv.org/abs/2609.02163v1"
   },
+  "title:dosinglecellfoundationmodelsneed512dimensionsforonenumber": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Do single-cell foundation models need 512 dimensions for one number?",
+    "url": "http://arxiv.org/abs/2611.40040v1"
+  },
   "title:dualsparseaggregationtransformerformultispectralobjectdetection": {
     "doi": null,
     "sent_date": "2026-07-02",
@@ -335,12 +342,26 @@
     "title": "DUET: A Diversity-Quality Duet of Distillation Experts for Two-Step Video Generation",
     "url": "http://arxiv.org/abs/2608.09637v1"
   },
+  "title:duplexadualplanearchitectureformonitoredandstagedrepolevelcoderepair": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair",
+    "url": "http://arxiv.org/abs/2611.40186v1"
+  },
   "title:duras2stchainofthoughtandreinforcementlearningfordurationalignedspeechtospeechtranslation": {
     "doi": null,
     "sent_date": "2026-09-29",
     "source": "arxiv",
     "title": "DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation",
     "url": "http://arxiv.org/abs/2609.33742v1"
+  },
+  "title:dynamicsoftembodimentgroupingforcrossembodimentofflinereinforcementlearning": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Dynamic Soft Embodiment Grouping for Cross-Embodiment Offline Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2611.40344v1"
   },
   "title:dynthinkerunifyingstatic3danddynamic4dspatialreasoning": {
     "doi": null,
@@ -355,6 +376,13 @@
     "source": "arxiv",
     "title": "EchoChat: Structured Cognitive Reasoning in Empathetic Spoken Dialogue",
     "url": "http://arxiv.org/abs/2610.04826v1"
+  },
+  "title:edgecoloredclusteringwithsoftpenalizednodedeletions": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
+    "url": "http://arxiv.org/abs/2611.41816v1"
   },
   "title:editinglargelanguagemodelswithgeometryawareregularization": {
     "doi": null,
@@ -496,6 +524,13 @@
     "title": "Graphing the Everyday: A Neurosymbolic Approach to Eliciting Routines for Just-In-Time Adaptive Interventions",
     "url": "http://arxiv.org/abs/2608.09294v1"
   },
+  "title:groundingandcommunicationeffortinhumanrobotcollaborationtheinfluenceofrobotresponsestrategies": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies",
+    "url": "http://arxiv.org/abs/2611.40513v1"
+  },
   "title:hardwareawarefeaturesforcutlasskernelselection": {
     "doi": null,
     "sent_date": "2026-09-30",
@@ -607,6 +642,13 @@
     "source": "arxiv",
     "title": "JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion",
     "url": "http://arxiv.org/abs/2608.03974v1"
+  },
+  "title:lamplanguagealignedmultiintentparalleldecodingofsemanticidsforgenerativerecommendation": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+    "url": "http://arxiv.org/abs/2611.41409v1"
   },
   "title:largelanguagemodelsasauniversalsearcherforopenworldautomatedmachinelearning": {
     "doi": null,
@@ -1000,6 +1042,13 @@
     "title": "ST-FateFlow: Continuous Gene-Spatial Reconstruction with Differentiation-Potential Learning from Time-Resolved Spatial Transcriptomics",
     "url": "http://arxiv.org/abs/2611.22256v1"
   },
+  "title:streamingvisualmemoryforgenerativeworldactionmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Streaming Visual Memory for Generative World-Action Models",
+    "url": "http://arxiv.org/abs/2611.40433v1"
+  },
   "title:strongfieldcoulombexplosionofethanepropaneandbutaneincircularlypolarizedlaserfields": {
     "doi": null,
     "sent_date": "2026-07-15",
@@ -1027,6 +1076,13 @@
     "source": "arxiv",
     "title": "TCellAlign: Cross-study T-cell Populations Alignment with Nomenclature-Guided Multi-Agent Workflow",
     "url": "http://arxiv.org/abs/2607.24093v1"
+  },
+  "title:tealverifiablekernelcompilationthroughinstructioncentriclifting": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting",
+    "url": "http://arxiv.org/abs/2611.41077v1"
   },
   "title:theuniversalclassifierforgraphlearning": {
     "doi": null,
