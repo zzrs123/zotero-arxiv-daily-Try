@@ -1287,6 +1287,13 @@
     "title": "General Semantic Knowledge Infusion for Spatio-Temporal Traffic Forecasting",
     "url": "http://arxiv.org/abs/2608.17440v1"
   },
+  "doi:10.1109/tkde.2026.3759196": {
+    "doi": "10.1109/TKDE.2026.3759196",
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Towards Robust Adaptation of Graph Foundation Models under Label Noise",
+    "url": "http://arxiv.org/abs/2611.39660v1"
+  },
   "doi:10.1109/tnnls.2026.3745261": {
     "doi": "10.1109/TNNLS.2026.3745261",
     "sent_date": "2026-11-04",
@@ -2966,6 +2973,13 @@
     "source": "openalex",
     "title": "Accelerating high-throughput catalyst screening by direct generation of equilibrium adsorption structures",
     "url": "https://doi.org/10.1038/s41467-026-79243-9"
+  },
+  "title:acceleratinginferenceindiffusionandflowmatchingmodelsacrosstasksurveyfromsamplingtosystemexecution": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution",
+    "url": "http://arxiv.org/abs/2611.40667v1"
   },
   "title:acceleratinginversematerialsdesignusinggenerativediffusionmodelswithreinforcementlearning": {
     "doi": "https://doi.org/10.1038/s42256-026-01334-5",
@@ -5151,6 +5165,13 @@
     "title": "A Unified Geometric Framework for Developmental Analysis of Spatial Transcriptomic Data",
     "url": "http://arxiv.org/abs/2608.15306v1"
   },
+  "title:aunifiedviewofdistributionshiftinmachinelearningfromclassicalfoundationstofoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models",
+    "url": "http://arxiv.org/abs/2611.40336v1"
+  },
   "title:auniversalavoidancemethodfordiversemultibranchgeneration": {
     "doi": null,
     "sent_date": "2026-07-05",
@@ -7104,6 +7125,13 @@
     "title": "Canopy: A Heterograph Foundation Model for Metabolic Engineering",
     "url": "http://arxiv.org/abs/2607.06224v1"
   },
+  "title:cansmalllanguagemodelsbefinetunedtoreliablyreasonaboutcardinaldirections": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "url": "http://arxiv.org/abs/2611.41807v1"
+  },
   "title:cansmallllmslearnarobusttheoryofmindviarlvrinvestigatinggeneralizationthroughthefalsebelieftask": {
     "doi": null,
     "sent_date": "2026-09-15",
@@ -8083,6 +8111,13 @@
     "source": "arxiv",
     "title": "Clover-35B-A3B-Preview Technical Report",
     "url": "http://arxiv.org/abs/2611.24636v1"
+  },
+  "title:clusteringfriendlyimagerepresentationsviafusionofglobalsemanticandlocalrelationalembeddings": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Clustering-Friendly Image Representations via Fusion of Global Semantic and Local Relational Embeddings",
+    "url": "http://arxiv.org/abs/2611.41055v1"
   },
   "title:co2odeconditionallycoarsegrainedmodeldiscoveryforrewiringinbiochemicalnetworks": {
     "doi": null,
@@ -10030,6 +10065,13 @@
     "title": "Decentralized Multitask Learning over Learned Task Graphs",
     "url": "http://arxiv.org/abs/2608.26989v1"
   },
+  "title:decentralizedpredictorcorrectorsamplingforofflineedgeoptimization": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Decentralized Predictor--Corrector Sampling for Offline Edge Optimization",
+    "url": "http://arxiv.org/abs/2611.39648v1"
+  },
   "title:decipheringculturalrepresentationsinlargelanguagemodelsviasparseautoencoders": {
     "doi": null,
     "sent_date": "2026-07-16",
@@ -11339,6 +11381,13 @@
     "title": "Domino: Joint Unmasking via First-order Markov Chain for Few-Step Masked Diffusion",
     "url": "http://arxiv.org/abs/2611.18645v1"
   },
+  "title:domllmshavehumanlikespatialcommonsense": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Do MLLMs Have Human-Like Spatial Commonsense?",
+    "url": "http://arxiv.org/abs/2611.40964v1"
+  },
   "title:dontadaptsmalllanguagemodelsfortoolsadapttoolschemastothemodels": {
     "doi": null,
     "sent_date": "2026-08-10",
@@ -11381,6 +11430,13 @@
     "title": "DOS: Dependency-Oriented Sampler for Masked Diffusion Language Models",
     "url": "https://aclanthology.org/2026.findings-acl.861/"
   },
+  "title:dosinglecellfoundationmodelsneed512dimensionsforonenumber": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Do single-cell foundation models need 512 dimensions for one number?",
+    "url": "http://arxiv.org/abs/2611.40040v1"
+  },
   "title:doublyrobustcausalinferenceformultivaluedtreatmentregimeswithrecurrentneuralnetworks": {
     "doi": null,
     "sent_date": "2026-11-07",
@@ -11401,6 +11457,13 @@
     "source": "arxiv",
     "title": "Do World Models Learn Global Understanding?",
     "url": "http://arxiv.org/abs/2609.34058v1"
+  },
+  "title:doyoucaretogeneralizeextractingrobustconceptdirectionsinllms": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Do You CARE to Generalize? Extracting Robust Concept Directions in LLMs",
+    "url": "http://arxiv.org/abs/2611.40128v1"
   },
   "title:dp3differentiallyprivatepromptperturbationformultiturnllminference": {
     "doi": null,
@@ -11702,6 +11765,13 @@
     "source": "arxiv",
     "title": "Dynamic Heterogeneous Graph Representation Learning: A Survey",
     "url": "http://arxiv.org/abs/2609.04779v1"
+  },
+  "title:dynamichybridsparsepruningviafinegrainedsensitivityallocationforlargelanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Dynamic Hybrid Sparse Pruning via Fine-grained Sensitivity Allocation for Large Language Models",
+    "url": "http://arxiv.org/abs/2611.39240v1"
   },
   "title:dynamicinfillinganchorsforformatconstrainedgenerationindiffusionlargelanguagemodels": {
     "doi": null,
@@ -12179,6 +12249,13 @@
     "title": "Emergence of polarization in networks of large language model agents",
     "url": "https://doi.org/10.1038/s41467-026-78228-y"
   },
+  "title:emergentabilitiesoftabularfoundationmodelsfromtablestotextimagesandrobotics": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Emergent Abilities of Tabular Foundation Models: From Tables, to Text, Images, and Robotics",
+    "url": "http://arxiv.org/abs/2611.38843v1"
+  },
   "title:emergentbiologicalcapabilitiesinafoundationmodelformolecularinteractions": {
     "doi": null,
     "sent_date": "2026-11-12",
@@ -12452,6 +12529,13 @@
     "title": "Enhancing the Transferability of Jailbreak Attacks on Large Language Models via Exploiting Reparameterization Invariance",
     "url": "https://aclanthology.org/2026.acl-long.357/"
   },
+  "title:enlaenrichinglinearattentionfordiffusiontransformers": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "EnLA: Enriching Linear Attention for Diffusion Transformers",
+    "url": "http://arxiv.org/abs/2611.40678v1"
+  },
   "title:enrichaggregateandgeneratethreestagebiomedicaldatatotextgenerationusinglargelanguagemodelsinlowresourcescenarios": {
     "doi": null,
     "sent_date": "2026-07-02",
@@ -12648,6 +12732,13 @@
     "title": "Euclidean Crowding-Driven Adaptive Euclidean-Hyperbolic Graph Learning",
     "url": "http://arxiv.org/abs/2610.37373v1"
   },
+  "title:euclideandriftingisastrongtopologicalbaseline": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Euclidean Drifting is a Strong Topological Baseline",
+    "url": "http://arxiv.org/abs/2611.38938v1"
+  },
   "title:euloinfefficienthessianfreeentropybaseduncertaintyawaredatainfluenceapproximation": {
     "doi": null,
     "sent_date": "2026-08-16",
@@ -12668,6 +12759,13 @@
     "source": "acl_anthology",
     "title": "Evaluating LLMs on Large-Scale Graph Property Estimation via Random Walks",
     "url": "https://aclanthology.org/2026.acl-long.1846/"
+  },
+  "title:evaluatingneuraldatatokenizersaframeworkforassessinglearnedrepresentationsofspikingactivity": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
+    "url": "http://arxiv.org/abs/2611.38540v1"
   },
   "title:evaluatingvisualnarrativecoherenceinstoryvisualizationviadiversifiedstorylines": {
     "doi": null,
@@ -14132,6 +14230,13 @@
     "title": "From Fragments to Global Maps: Learning Vectorized Map Aggregation with Large Language Models",
     "url": "http://arxiv.org/abs/2610.02513v1"
   },
+  "title:fromfrozenfeaturestogaussiantokenspacesgradientfreekernelpredictionforearthobservation": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation",
+    "url": "http://arxiv.org/abs/2611.38700v1"
+  },
   "title:fromgeographicmemorytospatialgeneralizationinlargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-11-21",
@@ -14474,6 +14579,13 @@
     "source": "arxiv",
     "title": "From Structural Feedback to Prompt Policies: Learning Faithful Text-to-Image Prompt Editors",
     "url": "http://arxiv.org/abs/2610.36146v1"
+  },
+  "title:fromsyntheticdatabasestorelationalrepresentationstheroleofcurriculadfsanddepthingraphbasedrelationalfoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models",
+    "url": "http://arxiv.org/abs/2611.39205v1"
   },
   "title:fromsyntheticpriorstomodelbehaviorstructuralcoverageintabularfoundationmodels": {
     "doi": null,
@@ -15608,6 +15720,13 @@
     "source": "arxiv",
     "title": "GRAFT: Cross-Backbone LoRA Reuse for Continual Language and Multimodal Learning",
     "url": "http://arxiv.org/abs/2611.18638v1"
+  },
+  "title:grafvlagradientweightedrelevanceattributionforflowmatchingvisionlanguageactionmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models",
+    "url": "http://arxiv.org/abs/2611.40869v1"
   },
   "title:grainbridgingnameandnarrativeshiftsinrealworldgraphreasoningthroughinvariancerewardedagenticrl": {
     "doi": null,
@@ -20166,6 +20285,13 @@
     "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
     "url": "https://aclanthology.org/2026.acl-long.968/"
   },
+  "title:loopvggttrainingfreeloopedvisiongeometrytransformers": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+    "url": "http://arxiv.org/abs/2611.38227v1"
+  },
   "title:loraonthegoinstanceleveldynamicloraselectionandmerging": {
     "doi": null,
     "sent_date": "2026-07-12",
@@ -20228,6 +20354,13 @@
     "source": "arxiv",
     "title": "Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning",
     "url": "http://arxiv.org/abs/2611.34152v1"
+  },
+  "title:lostintheslotsrevisitingobjectcentricrepresentationsintheeraoffoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Lost in the Slots: Revisiting Object-Centric Representations in the era of Foundation Models",
+    "url": "http://arxiv.org/abs/2611.38775v1"
   },
   "title:lostintranslationandfounddetectingandinterpretingtranslationeffects": {
     "doi": null,
@@ -22350,6 +22483,13 @@
     "title": "MUL-T: Decoding Spatial Cellular Architecture in Multiplexed Tissue Images",
     "url": "http://arxiv.org/abs/2607.28030v1"
   },
+  "title:multdomaindiscretegraphgeneration": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Mult-Domain Discrete Graph Generation",
+    "url": "http://arxiv.org/abs/2611.38253v1"
+  },
   "title:multiagentagenticgraphlearningviastructuralsignatures": {
     "doi": null,
     "sent_date": "2026-09-11",
@@ -23175,6 +23315,13 @@
     "source": "acl_anthology",
     "title": "Non-Existent Relationship: Fact-Aware Multi-Level Machine-Generated Text Detection",
     "url": "https://aclanthology.org/2025.emnlp-main.186/"
+  },
+  "title:nonlinearrepresentationlearningindeepgenerativemodelsforoutofdistributiongeneration": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation",
+    "url": "http://arxiv.org/abs/2611.41411v1"
   },
   "title:nonparametricincontextlearningundergrowinggeometriccomplexityminimaxoptimalityandlocalgeometryadaptivityoftransformers": {
     "doi": null,
@@ -24898,6 +25045,13 @@
     "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
     "url": "https://aclanthology.org/2026.acl-long.2130/"
   },
+  "title:probabilisticoutputspacemultimodalalignmentforbiologicalfoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+    "url": "http://arxiv.org/abs/2611.40569v1"
+  },
   "title:probingandsteeringbiologyacrossboltz1strunkdiffusionboundary": {
     "doi": null,
     "sent_date": "2026-08-14",
@@ -25254,6 +25408,13 @@
     "source": "acl_anthology",
     "title": "Pru-CoT: Towards Efficient Reasoning Distillation via Pruning Chain-of-Thought",
     "url": "https://aclanthology.org/2026.findings-acl.1684/"
+  },
+  "title:psdgrnpseudotimeenhancedsigneddirectedgraphlearningforgeneregulatorynetwork": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network",
+    "url": "http://arxiv.org/abs/2611.40324v1"
   },
   "title:pseudogdenhancingspatialreasoninginvisionlanguagemodelsthroughpseudogeometricknowledgedistillation": {
     "doi": null,
@@ -25983,6 +26144,13 @@
     "title": "Recursive Offline Distillation via Entropy Gain Sampling and Answer Mixing",
     "url": "http://arxiv.org/abs/2610.20914v1"
   },
+  "title:redefiningtheparetofrontierwithawxaswarmnativeagentorchestrationwithcostawaremultitierintelligence": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+    "url": "http://arxiv.org/abs/2611.37962v1"
+  },
   "title:redone20rethinkingdomainspecificllmposttraininginsocialnetworkingservices": {
     "doi": null,
     "sent_date": "2026-07-04",
@@ -26374,6 +26542,13 @@
     "source": "arxiv",
     "title": "Representation and Model Contributions on Small Molecular Benchmarks: Controlled Comparisons and External Evaluation",
     "url": "http://arxiv.org/abs/2611.32568v1"
+  },
+  "title:representationaugmenteddiffusions": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Representation-Augmented Diffusions",
+    "url": "http://arxiv.org/abs/2611.38485v1"
   },
   "title:representationbydesigningenerationcrossviewclasstokenalignmentindiffusiontransformers": {
     "doi": null,
@@ -28545,6 +28720,13 @@
     "title": "Semantic Bayesian World Models",
     "url": "http://arxiv.org/abs/2609.03834v1"
   },
+  "title:semanticcommunicationsfor6gfromdeepjointsourcechannelcodingtofoundationmodelsandagenticai": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI",
+    "url": "http://arxiv.org/abs/2611.39522v1"
+  },
   "title:semanticdensitydoesnotpredictagentmemorycollapse": {
     "doi": null,
     "sent_date": "2026-11-27",
@@ -29650,6 +29832,13 @@
     "source": "openalex",
     "title": "Spatial transcriptomics reveals microenvironmental heterogeneity in osteoarthritic subchondral bone",
     "url": "https://doi.org/10.1038/s41467-026-77518-9"
+  },
+  "title:spatiotemporalgraphcontrastivelearningwithdualgraphregularizedsparsecanonicalcorrelationanalysisforlongitudinalimagingmultiomicsintegrationinearlymildcognitiveimpairment": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Spatiotemporal Graph Contrastive Learning with Dual-Graph Regularized Sparse Canonical Correlation Analysis for Longitudinal Imaging-Multi-Omics Integration in Early Mild Cognitive Impairment",
+    "url": "http://arxiv.org/abs/2611.38058v1"
   },
   "title:spdfaithbenchdiagnosingandimprovingfaithfulnessinchainofthoughtformultimodallargelanguagemodels": {
     "doi": null,
@@ -30763,6 +30952,13 @@
     "source": "arxiv",
     "title": "TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning",
     "url": "http://arxiv.org/abs/2611.23779v1"
+  },
+  "title:tablelooptabularizingmultimodaldataviarubricevolution": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "TableLoop: Tabularizing Multimodal Data via Rubric Evolution",
+    "url": "http://arxiv.org/abs/2611.40072v1"
   },
   "title:tablevistabenchmarkingmultimodaltablereasoningundervisualandstructuralcomplexity": {
     "doi": null,
@@ -32381,6 +32577,13 @@
     "title": "Towards Researcher Agents for Knowledge-Graph Question Answering",
     "url": "http://arxiv.org/abs/2608.07700v1"
   },
+  "title:towardsrobustadaptationofgraphfoundationmodelsunderlabelnoise": {
+    "doi": "10.1109/TKDE.2026.3759196",
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Towards Robust Adaptation of Graph Foundation Models under Label Noise",
+    "url": "http://arxiv.org/abs/2611.39660v1"
+  },
   "title:towardsrobustrealworldspreadsheetunderstandingwithmultiagentmultiformatreasoning": {
     "doi": null,
     "sent_date": "2026-11-13",
@@ -32541,6 +32744,13 @@
     "source": "acl_anthology",
     "title": "Tracing the Roots: A Multi-Agent Framework for Uncovering Data Lineage in Post-Training LLMs",
     "url": "https://aclanthology.org/2026.acl-long.435/"
+  },
+  "title:tracingtherootsleveragingtemporaldynamicsindiffusiontrajectoriesfororiginattribution": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Tracing the Roots: Leveraging Temporal Dynamics in Diffusion Trajectories for Origin Attribution",
+    "url": "http://arxiv.org/abs/2411.07449v3"
   },
   "title:tracingthescientificdiscoverycapacityofllmstotheirtrainingdata": {
     "doi": null,
@@ -34011,6 +34221,13 @@
     "source": "arxiv",
     "title": "WavePhaseNet: A DFT-Based Method for Constructing Semantic Conceptual Hierarchy Structures (SCHS)",
     "url": "http://arxiv.org/abs/2602.14419v2"
+  },
+  "title:weaving3dphysicsandpropertymodelsonaselfimprovingmolecularloom": {
+    "doi": null,
+    "sent_date": "2026-12-01",
+    "source": "arxiv",
+    "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+    "url": "http://arxiv.org/abs/2611.38107v1"
   },
   "title:webaggregatorenhancingcompositionalreasoningcapabilitiesofdeepresearchagentfoundationmodels": {
     "doi": null,
