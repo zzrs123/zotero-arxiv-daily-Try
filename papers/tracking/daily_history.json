@@ -321,6 +321,13 @@
     "title": "Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model Eye-Tracking Evaluation",
     "url": "http://arxiv.org/abs/2609.02163v1"
   },
+  "title:docgallerydiagnosingmultihopvisualreasoninginrichdocuments": {
+    "doi": null,
+    "sent_date": "2026-12-02",
+    "source": "arxiv",
+    "title": "DocGallery: Diagnosing Multi-Hop Visual Reasoning in Rich Documents",
+    "url": "http://arxiv.org/abs/2612.01118v1"
+  },
   "title:dosinglecellfoundationmodelsneed512dimensionsforonenumber": {
     "doi": null,
     "sent_date": "2026-12-01",
@@ -411,6 +418,13 @@
     "source": "arxiv",
     "title": "Euclidean Crowding-Driven Adaptive Euclidean-Hyperbolic Graph Learning",
     "url": "http://arxiv.org/abs/2610.37373v1"
+  },
+  "title:evaloptevolvingevaluatorsforopenendedtaskswithhumanfeedback": {
+    "doi": null,
+    "sent_date": "2026-12-02",
+    "source": "arxiv",
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "url": "http://arxiv.org/abs/2612.02431v1"
   },
   "title:ewamemergentdepthwisespecializationinaunifiedembodiedmodelfromsemanticunderstandingthroughvisualforesighttoaction": {
     "doi": null,
@@ -719,6 +733,13 @@
     "source": "arxiv",
     "title": "MetaStructAtlas: A Grounded 3D Vision-Language Dataset and Benchmark for Functional and Structural Reasoning in Whole-Body PET/CT",
     "url": "http://arxiv.org/abs/2609.03690v1"
+  },
+  "title:migumusicv10fullsonggenerationandrearrangementviadualcodebookmodelingandcascadedacousticrefinement": {
+    "doi": null,
+    "sent_date": "2026-12-02",
+    "source": "arxiv",
+    "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+    "url": "http://arxiv.org/abs/2612.01638v1"
   },
   "title:mmagentr2learningtorerankandrejectforagenticmrag": {
     "doi": null,
@@ -1084,6 +1105,13 @@
     "title": "Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting",
     "url": "http://arxiv.org/abs/2611.41077v1"
   },
+  "title:the48lawsofllmpowerbenchmarkingandmitigatingmachiavellianagentadvice": {
+    "doi": null,
+    "sent_date": "2026-12-02",
+    "source": "arxiv",
+    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "url": "http://arxiv.org/abs/2612.02409v1"
+  },
   "title:theuniversalclassifierforgraphlearning": {
     "doi": null,
     "sent_date": "2026-09-30",
@@ -1230,6 +1258,13 @@
     "source": "arxiv",
     "title": "WeightLoop: Weight-Space Programming with Experimental Feedback",
     "url": "http://arxiv.org/abs/2611.07319v1"
+  },
+  "title:whensafetycertificatesbecomeattackguidesvisualattacksonperceptionbasedcontrollers": {
+    "doi": null,
+    "sent_date": "2026-12-02",
+    "source": "arxiv",
+    "title": "When Safety Certificates Become Attack Guides: Visual Attacks on Perception-Based Controllers",
+    "url": "http://arxiv.org/abs/2612.01619v1"
   },
   "title:wheredoestimbrehidelocalizingspeakerinformationinspeechsignals": {
     "doi": null,
