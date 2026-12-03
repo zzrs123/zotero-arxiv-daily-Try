@@ -146,6 +146,13 @@
     "title": "CausalCellInfer: Prioritizing Cell‐Type‐Specific Disease Associations From Genetically Predicted Transcriptomes in Biobank Cohorts",
     "url": "https://doi.org/10.1002/advs.78197"
   },
+  "doi:10.1002/advs.78280": {
+    "doi": "https://doi.org/10.1002/advs.78280",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Functional Cell‐Type Identification in Neuronal Networks Using High‐Density Microelectrode Arrays",
+    "url": "https://doi.org/10.1002/advs.78280"
+  },
   "doi:10.1002/advs.78396": {
     "doi": "https://doi.org/10.1002/advs.78396",
     "sent_date": "2026-11-29",
@@ -181,6 +188,13 @@
     "title": "ReLink: Reliable Deep Learning for Microscopic Motion Tracking",
     "url": "https://doi.org/10.1002/advs.78541"
   },
+  "doi:10.1002/advs.78652": {
+    "doi": "https://doi.org/10.1002/advs.78652",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Fragment‐aware latent diffusion with Pareto‐guided reinforcement learning enables experimentally supported multi‐objective molecular design",
+    "url": "https://doi.org/10.1002/advs.78652"
+  },
   "doi:10.1002/advs.78731": {
     "doi": "https://doi.org/10.1002/advs.78731",
     "sent_date": "2026-11-22",
@@ -215,6 +229,13 @@
     "source": "openalex",
     "title": "Timed Transcription Factor Programming Directs Human Pluripotent Stem Cell‐Derived Hematopoietic Progenitor Cells Toward Functional Natural Killer Cells",
     "url": "https://doi.org/10.1002/advs.78924"
+  },
+  "doi:10.1002/advs.79029": {
+    "doi": "https://doi.org/10.1002/advs.79029",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Dysregulation of Hippo and Wnt Signaling in Leydig Cell Tumors: An Integrated Spatial Transcriptomics and Micro‐Proteomics Study",
+    "url": "https://doi.org/10.1002/advs.79029"
   },
   "doi:10.1002/aisy.70486": {
     "doi": "10.1002/aisy.70486",
@@ -271,6 +292,13 @@
     "source": "openalex",
     "title": "scXpand: Pan-cancer detection of T cell clonal expansion from single-cell RNA sequencing without paired single-cell TCR sequencing",
     "url": "https://doi.org/10.1016/j.xgen.2026.101328"
+  },
+  "doi:10.1016/j.xgen.2026.101428": {
+    "doi": "https://doi.org/10.1016/j.xgen.2026.101428",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Chromatin and gene-regulatory dynamics of human pulmogenesis by single-cell multi-omic sequencing",
+    "url": "https://doi.org/10.1016/j.xgen.2026.101428"
   },
   "doi:10.1038/s41467-026-72310-1": {
     "doi": "https://doi.org/10.1038/s41467-026-72310-1",
@@ -958,6 +986,13 @@
     "title": "Efficient and accurate mixed model association tool for single-cell eQTL analysis",
     "url": "https://doi.org/10.1038/s41588-026-02798-2"
   },
+  "doi:10.1038/s41588-026-02836-z": {
+    "doi": "https://doi.org/10.1038/s41588-026-02836-z",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
+    "url": "https://doi.org/10.1038/s41588-026-02836-z"
+  },
   "doi:10.1038/s41588-026-02853-y": {
     "doi": "https://doi.org/10.1038/s41588-026-02853-y",
     "sent_date": "2026-11-27",
@@ -1042,6 +1077,13 @@
     "title": "Resolving cell–cell interaction networks and their molecular logic in complex tissues",
     "url": "https://doi.org/10.1038/s41592-026-03237-0"
   },
+  "doi:10.1038/s41592-026-03248-x": {
+    "doi": "https://doi.org/10.1038/s41592-026-03248-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF",
+    "url": "https://doi.org/10.1038/s41592-026-03248-x"
+  },
   "doi:10.1038/s41592-026-03253-0": {
     "doi": "https://doi.org/10.1038/s41592-026-03253-0",
     "sent_date": "2026-11-08",
@@ -1112,6 +1154,13 @@
     "title": "Tissue reconstruction with generative AI",
     "url": "https://doi.org/10.1038/s41592-026-03332-2"
   },
+  "doi:10.1038/s41592-026-03358-6": {
+    "doi": "https://doi.org/10.1038/s41592-026-03358-6",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+    "url": "https://doi.org/10.1038/s41592-026-03358-6"
+  },
   "doi:10.1038/s42003-026-10462-y": {
     "doi": "https://doi.org/10.1038/s42003-026-10462-y",
     "sent_date": "2026-06-16",
@@ -1181,6 +1230,13 @@
     "source": "openalex",
     "title": "InferPloidy enables CNV guided tumor cell stratification and biomarker discovery from single cell RNA sequencing",
     "url": "https://doi.org/10.1038/s42003-026-11298-2"
+  },
+  "doi:10.1038/s42003-026-11424-0": {
+    "doi": "https://doi.org/10.1038/s42003-026-11424-0",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Altered organization of the cortical morphometric similarity gradient reveals multiscale neural correlates of tobacco use disorder",
+    "url": "https://doi.org/10.1038/s42003-026-11424-0"
   },
   "doi:10.1038/s42256-026-01254-4": {
     "doi": "https://doi.org/10.1038/s42256-026-01254-4",
@@ -1272,6 +1328,13 @@
     "source": "openalex",
     "title": "Less can be more for predicting properties with large language models",
     "url": "https://doi.org/10.1038/s43588-026-01045-2"
+  },
+  "doi:10.1101/gr.282012.126": {
+    "doi": "https://doi.org/10.1101/gr.282012.126",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
+    "url": "https://doi.org/10.1101/gr.282012.126"
   },
   "doi:10.1109/cai68641.2026.11536419": {
     "doi": "10.1109/CAI68641.2026.11536419",
@@ -1406,6 +1469,13 @@
     "title": "EraseAnything++: Enabling Concept Erasure in Rectified Flow Transformers Leveraging Multi-Object Optimization",
     "url": "https://doi.org/10.1109/tpami.2026.3757200"
   },
+  "doi:10.1109/tpami.2026.3757443": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3757443",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "LUMA4D: Generative Prior-Guided Relightable Volumetric Performance Reconstruction With Disentangled Motion-Appearance Gaussians",
+    "url": "https://doi.org/10.1109/tpami.2026.3757443"
+  },
   "doi:10.1109/tpami.2026.3757675": {
     "doi": "https://doi.org/10.1109/tpami.2026.3757675",
     "sent_date": "2026-11-29",
@@ -1434,12 +1504,33 @@
     "title": "DEEMO-R1: De-identity Multimodal Emotion Recognition and Reasoning with Reinforcement Learning",
     "url": "https://doi.org/10.1109/tpami.2026.3758221"
   },
+  "doi:10.1109/tpami.2026.3758290": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3758290",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "AgentHealer: Self-Healing Defense Against Tool-Invocation Hijacking in LLM Agents",
+    "url": "https://doi.org/10.1109/tpami.2026.3758290"
+  },
   "doi:10.1109/tpami.2026.3758756": {
     "doi": "https://doi.org/10.1109/tpami.2026.3758756",
     "sent_date": "2026-12-02",
     "source": "openalex",
     "title": "Improving Multimodal Alignment for Foundation Models Via Indra Representation",
     "url": "https://doi.org/10.1109/tpami.2026.3758756"
+  },
+  "doi:10.1109/tpami.2026.3759282": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3759282",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
+    "url": "https://doi.org/10.1109/tpami.2026.3759282"
+  },
+  "doi:10.1109/tpami.2026.3759299": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3759299",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation",
+    "url": "https://doi.org/10.1109/tpami.2026.3759299"
   },
   "doi:10.1111/cgf.70633": {
     "doi": "10.1111/cgf.70633",
@@ -1840,6 +1931,13 @@
     "title": "Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE",
     "url": "https://doi.org/10.1186/s13059-026-04341-2"
   },
+  "doi:10.1186/s13059-026-04346-x": {
+    "doi": "https://doi.org/10.1186/s13059-026-04346-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Benchmarking niche identification via domain segmentation for spatial transcriptomics data",
+    "url": "https://doi.org/10.1186/s13059-026-04346-x"
+  },
   "doi:10.1186/s13059-026-04347-w": {
     "doi": "https://doi.org/10.1186/s13059-026-04347-w",
     "sent_date": "2026-11-22",
@@ -1889,6 +1987,13 @@
     "title": "Benchmarking of haplotype- and clone-specific detection callers of complex copy number alterations in single-cell DNA sequencing with HCDSIM and HCBench",
     "url": "https://doi.org/10.1186/s13059-026-04358-7"
   },
+  "doi:10.1186/s13059-026-04362-x": {
+    "doi": "https://doi.org/10.1186/s13059-026-04362-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Benchmarking tissue- and cell type-of-origin deconvolution in cell-free transcriptomics",
+    "url": "https://doi.org/10.1186/s13059-026-04362-x"
+  },
   "doi:10.1186/s13059-026-04366-7": {
     "doi": "https://doi.org/10.1186/s13059-026-04366-7",
     "sent_date": "2026-12-02",
@@ -1902,6 +2007,20 @@
     "source": "openalex",
     "title": "Single-nucleus proteomics reveals proteins regulating LPS-induced nucleocytoplasmic transport in macrophages",
     "url": "https://doi.org/10.1186/s13059-026-04367-6"
+  },
+  "doi:10.1186/s13059-026-04371-w": {
+    "doi": "https://doi.org/10.1186/s13059-026-04371-w",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
+    "url": "https://doi.org/10.1186/s13059-026-04371-w"
+  },
+  "doi:10.1186/s13059-026-04374-7": {
+    "doi": "https://doi.org/10.1186/s13059-026-04374-7",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Uncovering RNA dependencies in lung cancer through CRISPR–Cas13d functional genomics",
+    "url": "https://doi.org/10.1186/s13059-026-04374-7"
   },
   "doi:10.1186/s13073-026-01688-w": {
     "doi": "https://doi.org/10.1186/s13073-026-01688-w",
@@ -3709,6 +3828,13 @@
     "title": "Agent-GWO: Collaborative Agents for Dynamic Prompt Optimization in Large Language Models",
     "url": "https://aclanthology.org/2026.findings-acl.821/"
   },
+  "title:agenthealerselfhealingdefenseagainsttoolinvocationhijackinginllmagents": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3758290",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "AgentHealer: Self-Healing Defense Against Tool-Invocation Hijacking in LLM Agents",
+    "url": "https://doi.org/10.1109/tpami.2026.3758290"
+  },
   "title:agenticcontextstrategiesformultiformatdocumentunderstandingwhenshouldlanguagemodelsusetools": {
     "doi": null,
     "sent_date": "2026-11-01",
@@ -4107,6 +4233,13 @@
     "source": "openalex",
     "title": "ALTER: Asymmetric LoRA for Token-Entropy-Guided Unlearning of LLMs",
     "url": "https://doi.org/10.1609/aaai.v40i42.40845"
+  },
+  "title:alteredorganizationofthecorticalmorphometricsimilaritygradientrevealsmultiscaleneuralcorrelatesoftobaccousedisorder": {
+    "doi": "https://doi.org/10.1038/s42003-026-11424-0",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Altered organization of the cortical morphometric similarity gradient reveals multiscale neural correlates of tobacco use disorder",
+    "url": "https://doi.org/10.1038/s42003-026-11424-0"
   },
   "title:amaadaptivememoryviamultiagentcollaboration": {
     "doi": null,
@@ -4779,6 +4912,13 @@
     "source": "arxiv",
     "title": "A Scalable Vector Graphics Latent Space",
     "url": "http://arxiv.org/abs/2608.21893v1"
+  },
+  "title:aselfsupervisedfoundationmodelforrobustandgeneralizablerepresentationlearninginstedmicroscopy": {
+    "doi": "https://doi.org/10.1038/s41592-026-03358-6",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+    "url": "https://doi.org/10.1038/s41592-026-03358-6"
   },
   "title:asharedgeometryofdifficultyinmultilinguallanguagemodels": {
     "doi": null,
@@ -5697,6 +5837,13 @@
     "title": "Benchmarking LLM’s Capability in Reasoning over Conflicting Web References",
     "url": "https://aclanthology.org/2026.acl-long.11/"
   },
+  "title:benchmarkingnicheidentificationviadomainsegmentationforspatialtranscriptomicsdata": {
+    "doi": "https://doi.org/10.1186/s13059-026-04346-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Benchmarking niche identification via domain segmentation for spatial transcriptomics data",
+    "url": "https://doi.org/10.1186/s13059-026-04346-x"
+  },
   "title:benchmarkingofhaplotypeandclonespecificdetectioncallersofcomplexcopynumberalterationsinsinglecelldnasequencingwithhcdsimandhcbench": {
     "doi": "https://doi.org/10.1186/s13059-026-04358-7",
     "sent_date": "2026-11-28",
@@ -5724,6 +5871,13 @@
     "source": "biorxiv",
     "title": "Benchmarking single-cell foundation models in a zero-shot setting",
     "url": "https://www.biorxiv.org/content/10.64898/2026.08.03.739553v1.full.pdf"
+  },
+  "title:benchmarkingtissueandcelltypeoforigindeconvolutionincellfreetranscriptomics": {
+    "doi": "https://doi.org/10.1186/s13059-026-04362-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Benchmarking tissue- and cell type-of-origin deconvolution in cell-free transcriptomics",
+    "url": "https://doi.org/10.1186/s13059-026-04362-x"
   },
   "title:benchmarksarenotmonolithicsamplelevelauditingandorchestrationforllmevaluation": {
     "doi": null,
@@ -7965,6 +8119,13 @@
     "title": "CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination",
     "url": "http://arxiv.org/abs/2610.38314v1"
   },
+  "title:chromatinandgeneregulatorydynamicsofhumanpulmogenesisbysinglecellmultiomicsequencing": {
+    "doi": "https://doi.org/10.1016/j.xgen.2026.101428",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Chromatin and gene-regulatory dynamics of human pulmogenesis by single-cell multi-omic sequencing",
+    "url": "https://doi.org/10.1016/j.xgen.2026.101428"
+  },
   "title:chromskillsenablesinterpretableanddomainguidedagenticchromatindataanalysis": {
     "doi": "https://doi.org/10.1186/s13059-026-04263-z",
     "sent_date": "2026-08-30",
@@ -9490,6 +9651,13 @@
     "source": "arxiv",
     "title": "CPathOGen: Spatially and Morphologically Controlled H&E Counterfactuals for Probing Pathology Models",
     "url": "http://arxiv.org/abs/2610.00602v1"
+  },
+  "title:crabascalableandunifiedaudiovisualsceneunderstandingmodelwithexplicitcooperation": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3759299",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation",
+    "url": "https://doi.org/10.1109/tpami.2026.3759299"
   },
   "title:crackingfactualknowledgeacomprehensiveanalysisofdegenerateknowledgeneuronsinlargelanguagemodels": {
     "doi": null,
@@ -11920,6 +12088,13 @@
     "title": "Dynamic visualization of cell adhesion molecule interactions using reversible split-HaloTag labeling in living cells",
     "url": "https://doi.org/10.1038/s42003-026-11165-0"
   },
+  "title:dysregulationofhippoandwntsignalinginleydigcelltumorsanintegratedspatialtranscriptomicsandmicroproteomicsstudy": {
+    "doi": "https://doi.org/10.1002/advs.79029",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Dysregulation of Hippo and Wnt Signaling in Leydig Cell Tumors: An Integrated Spatial Transcriptomics and Micro‐Proteomics Study",
+    "url": "https://doi.org/10.1002/advs.79029"
+  },
   "title:e2egmnerendtoendgenerativegroundedmultimodalnamedentityrecognition": {
     "doi": null,
     "sent_date": "2026-06-28",
@@ -14174,6 +14349,13 @@
     "title": "FragFlex: Fragment-Based Flexible Molecular Generation for Exploring Vast Chemical Space",
     "url": "http://arxiv.org/abs/2610.15284v1"
   },
+  "title:fragmentawarelatentdiffusionwithparetoguidedreinforcementlearningenablesexperimentallysupportedmultiobjectivemoleculardesign": {
+    "doi": "https://doi.org/10.1002/advs.78652",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Fragment‐aware latent diffusion with Pareto‐guided reinforcement learning enables experimentally supported multi‐objective molecular design",
+    "url": "https://doi.org/10.1002/advs.78652"
+  },
   "title:framesemanticknowledgeinjectionforeventlevelinferenceinllms": {
     "doi": null,
     "sent_date": "2026-08-23",
@@ -14818,6 +15000,13 @@
     "title": "Fully Inductive Cardinality Estimation",
     "url": "http://arxiv.org/abs/2607.28311v1"
   },
+  "title:functionalcelltypeidentificationinneuronalnetworksusinghighdensitymicroelectrodearrays": {
+    "doi": "https://doi.org/10.1002/advs.78280",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Functional Cell‐Type Identification in Neuronal Networks Using High‐Density Microelectrode Arrays",
+    "url": "https://doi.org/10.1002/advs.78280"
+  },
   "title:functionalsubnetworklocalizationforefficientcontinuallearninginlargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-10-17",
@@ -15433,6 +15622,13 @@
     "source": "arxiv",
     "title": "Geometry and Stochastic Analysis of Flow and Diffusion Models: A Survey",
     "url": "http://arxiv.org/abs/2611.12107v1"
+  },
+  "title:geometryawaredeeplearningforsinglecellbatchcorrectionviaexplicitdisentanglementandoptimaltransport": {
+    "doi": "https://doi.org/10.1101/gr.282012.126",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
+    "url": "https://doi.org/10.1101/gr.282012.126"
   },
   "title:geometryawaregraphconstructionviaadaptivespectralbandwidthcontrol": {
     "doi": null,
@@ -17428,6 +17624,13 @@
     "source": "acl_anthology",
     "title": "Identifying Collective Intelligence Factor in LLM Agent Groups for Generalizable Multi-Agent System Design",
     "url": "https://aclanthology.org/2026.findings-acl.624/"
+  },
+  "title:identifyingregulatoryrnabindingproteinsindrosophilautrsusingagenomicfoundationmodelandexplainableai": {
+    "doi": "https://doi.org/10.1186/s13059-026-04371-w",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
+    "url": "https://doi.org/10.1186/s13059-026-04371-w"
   },
   "title:idpacceleratoragenticdocumentintelligencefromextractiontocompliancevalidation": {
     "doi": null,
@@ -20467,6 +20670,13 @@
     "title": "LoRAWeaver: Directional Adapter Routing in LoRA Representation Space",
     "url": "http://arxiv.org/abs/2611.17340v1"
   },
+  "title:lorettaafoundationmodelandextensivedatasetforglobalscaleremotesensingdenseimagematching": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3759282",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
+    "url": "https://doi.org/10.1109/tpami.2026.3759282"
+  },
   "title:lorsatowardgeneralizableparameterefficientfinetuningforbiomedicaldownstreamtasks": {
     "doi": null,
     "sent_date": "2026-08-12",
@@ -20564,6 +20774,13 @@
     "source": "arxiv",
     "title": "LUCID: Learning Under Confounding for Inference and Discovery in Time Series",
     "url": "http://arxiv.org/abs/2609.31315v1"
+  },
+  "title:luma4dgenerativepriorguidedrelightablevolumetricperformancereconstructionwithdisentangledmotionappearancegaussians": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3757443",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "LUMA4D: Generative Prior-Guided Relightable Volumetric Performance Reconstruction With Disentangled Motion-Appearance Gaussians",
+    "url": "https://doi.org/10.1109/tpami.2026.3757443"
   },
   "title:lumirdecoupledmultimodalrepresentationlearningfromheterogeneousdatafornextpoirecommendation": {
     "doi": null,
@@ -22973,6 +23190,13 @@
     "title": "Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning",
     "url": "http://arxiv.org/abs/2611.05207v1"
   },
+  "title:multiomicsanalysisofhumanbonemarrowacrossfetalandadultstagesinformsstrategiesforinvitroblymphopoiesis": {
+    "doi": "https://doi.org/10.1038/s41588-026-02836-z",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
+    "url": "https://doi.org/10.1038/s41588-026-02836-z"
+  },
   "title:multipersonathinkingforbiasmitigationinlargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-09-07",
@@ -24750,6 +24974,13 @@
     "source": "arxiv",
     "title": "Physically Based Rendering in the Latent Space",
     "url": "http://arxiv.org/abs/2609.21054v1"
+  },
+  "title:physicsbaseddatadrivencellscalemembranesimulationswithhmff": {
+    "doi": "https://doi.org/10.1038/s41592-026-03248-x",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF",
+    "url": "https://doi.org/10.1038/s41592-026-03248-x"
   },
   "title:physmllmsspatialpriorsforunifiedreferringsegmentationandgroundedreasoningofimagesandvideos": {
     "doi": null,
@@ -33535,6 +33766,13 @@
     "source": "openalex",
     "title": "Uncovering directionally and temporally variable genes with STAVAG",
     "url": "https://doi.org/10.1038/s41588-026-02853-y"
+  },
+  "title:uncoveringrnadependenciesinlungcancerthroughcrisprcas13dfunctionalgenomics": {
+    "doi": "https://doi.org/10.1186/s13059-026-04374-7",
+    "sent_date": "2026-12-03",
+    "source": "openalex",
+    "title": "Uncovering RNA dependencies in lung cancer through CRISPR–Cas13d functional genomics",
+    "url": "https://doi.org/10.1186/s13059-026-04374-7"
   },
   "title:uncoveringsentimentanalysiscircuitinlargelanguagemodel": {
     "doi": null,
