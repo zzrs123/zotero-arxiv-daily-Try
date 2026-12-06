@@ -237,6 +237,20 @@
     "title": "Dysregulation of Hippo and Wnt Signaling in Leydig Cell Tumors: An Integrated Spatial Transcriptomics and Micro‐Proteomics Study",
     "url": "https://doi.org/10.1002/advs.79029"
   },
+  "doi:10.1002/advs.79063": {
+    "doi": "https://doi.org/10.1002/advs.79063",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "MRI Radiomics–Deep Learning Associates Post‐Resection Survival with a Proliferative, Immune‐Attenuated Phenotype in Non‐Small Cell Lung Cancer Brain Metastases",
+    "url": "https://doi.org/10.1002/advs.79063"
+  },
+  "doi:10.1002/advs.79115": {
+    "doi": "https://doi.org/10.1002/advs.79115",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "SRGN Regulates Microglial Autophagy and Proinflammatory Activation Through CD44‐Mediated Pathways to Drive the Progression of Neuropathic Pain",
+    "url": "https://doi.org/10.1002/advs.79115"
+  },
   "doi:10.1002/advs.79130": {
     "doi": "https://doi.org/10.1002/advs.79130",
     "sent_date": "2026-12-04",
@@ -761,6 +775,13 @@
     "source": "openalex",
     "title": "Emergence of diffusion models from associative memory through memorization and generalization",
     "url": "https://doi.org/10.1038/s41467-026-78727-y"
+  },
+  "doi:10.1038/s41467-026-78737-w": {
+    "doi": "https://doi.org/10.1038/s41467-026-78737-w",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+    "url": "https://doi.org/10.1038/s41467-026-78737-w"
   },
   "doi:10.1038/s41467-026-78797-y": {
     "doi": "https://doi.org/10.1038/s41467-026-78797-y",
@@ -1329,6 +1350,13 @@
     "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
     "url": "https://doi.org/10.1038/s42256-026-01334-5"
   },
+  "doi:10.1038/s42256-026-01338-1": {
+    "doi": "https://doi.org/10.1038/s42256-026-01338-1",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+    "url": "https://doi.org/10.1038/s42256-026-01338-1"
+  },
   "doi:10.1038/s43588-026-01030-9": {
     "doi": "https://doi.org/10.1038/s43588-026-01030-9",
     "sent_date": "2026-08-03",
@@ -1567,6 +1595,13 @@
     "title": "Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation",
     "url": "https://doi.org/10.1109/tpami.2026.3759299"
   },
+  "doi:10.1109/tpami.2026.3760001": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3760001",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Understanding Multilingualism in Mixture-of-Experts Large Language Models",
+    "url": "https://doi.org/10.1109/tpami.2026.3760001"
+  },
   "doi:10.1109/tse.2026.3717765": {
     "doi": "10.1109/TSE.2026.3717765",
     "sent_date": "2026-12-05",
@@ -1650,6 +1685,13 @@
     "source": "openalex",
     "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
     "url": "https://doi.org/10.1126/sciadv.aeh1555"
+  },
+  "doi:10.1126/sciadv.aeh5862": {
+    "doi": "https://doi.org/10.1126/sciadv.aeh5862",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "A spectra-based framework for fingerprinting grain boundaries",
+    "url": "https://doi.org/10.1126/sciadv.aeh5862"
   },
   "doi:10.1126/sciadv.aeh6993": {
     "doi": "https://doi.org/10.1126/sciadv.aeh6993",
@@ -2063,6 +2105,13 @@
     "source": "openalex",
     "title": "Uncovering RNA dependencies in lung cancer through CRISPR–Cas13d functional genomics",
     "url": "https://doi.org/10.1186/s13059-026-04374-7"
+  },
+  "doi:10.1186/s13059-026-04381-8": {
+    "doi": "https://doi.org/10.1186/s13059-026-04381-8",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Identifying cross-species communication with XenoComm",
+    "url": "https://doi.org/10.1186/s13059-026-04381-8"
   },
   "doi:10.1186/s13073-026-01688-w": {
     "doi": "https://doi.org/10.1186/s13073-026-01688-w",
@@ -5039,6 +5088,13 @@
     "title": "A solvable model of learning generative diffusion: theory and insights",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/082d3d795520c43214da5123e56a3a34-Abstract-Conference.html"
   },
+  "title:aspectrabasedframeworkforfingerprintinggrainboundaries": {
+    "doi": "https://doi.org/10.1126/sciadv.aeh5862",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "A spectra-based framework for fingerprinting grain boundaries",
+    "url": "https://doi.org/10.1126/sciadv.aeh5862"
+  },
   "title:aspectralframeworkforrevealingthehiddenlowdimensionalstructureinstochasticreactionnetworks": {
     "doi": "https://doi.org/10.1038/s41467-026-79229-7",
     "sent_date": "2026-11-22",
@@ -5731,6 +5787,13 @@
     "source": "arxiv",
     "title": "A Weisfeiler-Leman Characterization of Global-Attention Graph Transformers for Mixed-Integer Linear Programs",
     "url": "http://arxiv.org/abs/2607.17570v1"
+  },
+  "title:axonalbiomechanicsregulatesinterstitialfluidandsolutetransportinbrainwhitematter": {
+    "doi": "https://doi.org/10.1038/s41467-026-78737-w",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+    "url": "https://doi.org/10.1038/s41467-026-78737-w"
   },
   "title:backtobasicsimprovingmolecularunderstandinginllmsviasmilesgraphtranslation": {
     "doi": null,
@@ -17863,6 +17926,13 @@
     "title": "Identifying Collective Intelligence Factor in LLM Agent Groups for Generalizable Multi-Agent System Design",
     "url": "https://aclanthology.org/2026.findings-acl.624/"
   },
+  "title:identifyingcrossspeciescommunicationwithxenocomm": {
+    "doi": "https://doi.org/10.1186/s13059-026-04381-8",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Identifying cross-species communication with XenoComm",
+    "url": "https://doi.org/10.1186/s13059-026-04381-8"
+  },
   "title:identifyingregulatoryrnabindingproteinsindrosophilautrsusingagenomicfoundationmodelandexplainableai": {
     "doi": "https://doi.org/10.1186/s13059-026-04371-w",
     "sent_date": "2026-12-03",
@@ -23015,6 +23085,13 @@
     "title": "MRFlow: Mechanism-Structured Residual Flow Matching for Virtual Cell Perturbation Prediction",
     "url": "http://arxiv.org/abs/2610.13966v1"
   },
+  "title:mriradiomicsdeeplearningassociatespostresectionsurvivalwithaproliferativeimmuneattenuatedphenotypeinnonsmallcelllungcancerbrainmetastases": {
+    "doi": "https://doi.org/10.1002/advs.79063",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "MRI Radiomics–Deep Learning Associates Post‐Resection Survival with a Proliferative, Immune‐Attenuated Phenotype in Non‐Small Cell Lung Cancer Brain Metastases",
+    "url": "https://doi.org/10.1002/advs.79063"
+  },
   "title:msbramamultiscaleselfsupervisedbrainfoundationmodelforhierarchicaleegdynamicslearning": {
     "doi": null,
     "sent_date": "2026-07-25",
@@ -23420,6 +23497,13 @@
     "source": "acl_anthology",
     "title": "Multimodal Language Models See Better When They Look Shallower",
     "url": "https://aclanthology.org/2025.emnlp-main.339/"
+  },
+  "title:multimodallargelanguagemodelsconvergetowardsthehumanlikegeometryofabstractemotion": {
+    "doi": "https://doi.org/10.1038/s42256-026-01338-1",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+    "url": "https://doi.org/10.1038/s42256-026-01338-1"
   },
   "title:multimodallargelanguagemodelsformultisubjectincontextimagegeneration": {
     "doi": null,
@@ -31009,6 +31093,13 @@
     "title": "SrDetection: A Self-Referential Framework for Data Leakage Detection in Code Large Language Models",
     "url": "https://aclanthology.org/2026.findings-acl.252/"
   },
+  "title:srgnregulatesmicroglialautophagyandproinflammatoryactivationthroughcd44mediatedpathwaystodrivetheprogressionofneuropathicpain": {
+    "doi": "https://doi.org/10.1002/advs.79115",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "SRGN Regulates Microglial Autophagy and Proinflammatory Activation Through CD44‐Mediated Pathways to Drive the Progression of Neuropathic Pain",
+    "url": "https://doi.org/10.1002/advs.79115"
+  },
   "title:srllmrethinkingthestructuredrepresentationinlargelanguagemodel": {
     "doi": null,
     "sent_date": "2026-06-23",
@@ -34270,6 +34361,13 @@
     "source": "acl_anthology",
     "title": "Understanding In-Context Learning Beyond Transformers: An Investigation of State Space and Hybrid Architectures",
     "url": "https://aclanthology.org/2026.findings-acl.39/"
+  },
+  "title:understandingmultilingualisminmixtureofexpertslargelanguagemodels": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3760001",
+    "sent_date": "2026-12-06",
+    "source": "openalex",
+    "title": "Understanding Multilingualism in Mixture-of-Experts Large Language Models",
+    "url": "https://doi.org/10.1109/tpami.2026.3760001"
   },
   "title:understandingnewknowledgeinducedfactualhallucinationsinllmsanalysisandinterpretation": {
     "doi": null,
