@@ -1602,6 +1602,13 @@
     "title": "Understanding Multilingualism in Mixture-of-Experts Large Language Models",
     "url": "https://doi.org/10.1109/tpami.2026.3760001"
   },
+  "doi:10.1109/tpami.2026.3760691": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3760691",
+    "sent_date": "2026-12-07",
+    "source": "openalex",
+    "title": "Sam-ELO: Stable Annotator Modeling ELO for Arena-Based LLM Evaluation",
+    "url": "https://doi.org/10.1109/tpami.2026.3760691"
+  },
   "doi:10.1109/tse.2026.3717765": {
     "doi": "10.1109/TSE.2026.3717765",
     "sent_date": "2026-12-05",
@@ -28488,6 +28495,13 @@
     "source": "neurips",
     "title": "SALS: Sparse Attention in Latent Space for KV Cache Compression",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/00a0ebcad584c59dbc439c2af8793638-Abstract-Conference.html"
+  },
+  "title:samelostableannotatormodelingeloforarenabasedllmevaluation": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3760691",
+    "sent_date": "2026-12-07",
+    "source": "openalex",
+    "title": "Sam-ELO: Stable Annotator Modeling ELO for Arena-Based LLM Evaluation",
+    "url": "https://doi.org/10.1109/tpami.2026.3760691"
   },
   "title:samemoleculedifferentknowledgecrossidentifierbindingfailuresinllmsforchemistry": {
     "doi": null,
