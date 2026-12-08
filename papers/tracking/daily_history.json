@@ -279,6 +279,13 @@
     "title": "Cyclostationary Phase Conditioning for Medical Time Series Diffusion",
     "url": "http://arxiv.org/abs/2609.34965v2"
   },
+  "title:datacurationandstagewisepoliciesforrobosynchallenge2026": {
+    "doi": null,
+    "sent_date": "2026-12-08",
+    "source": "arxiv",
+    "title": "Data Curation and Stage-wise Policies for RoboSynChallenge 2026",
+    "url": "http://arxiv.org/abs/2612.10786v1"
+  },
   "title:decepevalabenchmarkforevaluatingdeceptioninllmagents": {
     "doi": null,
     "sent_date": "2026-10-07",
@@ -1104,6 +1111,13 @@
     "source": "arxiv",
     "title": "SUV: Future Scene Understanding as Video Generation for End-to-End Driving",
     "url": "http://arxiv.org/abs/2608.03084v1"
+  },
+  "title:tabularlanguagepredictorempoweringllmswithtabularincontextlearning": {
+    "doi": null,
+    "sent_date": "2026-12-08",
+    "source": "arxiv",
+    "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+    "url": "http://arxiv.org/abs/2612.11190v1"
   },
   "title:tachinposevetegocentric3dhandtrackingwithvisionelectromagneticandtactilesensing": {
     "doi": null,
