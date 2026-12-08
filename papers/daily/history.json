@@ -986,6 +986,13 @@
     "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
     "url": "https://doi.org/10.1038/s41467-026-79696-y"
   },
+  "doi:10.1038/s41467-026-79962-z": {
+    "doi": "https://doi.org/10.1038/s41467-026-79962-z",
+    "sent_date": "2026-12-08",
+    "source": "openalex",
+    "title": "The spatial landscape of infectious mononucleosis tonsils",
+    "url": "https://doi.org/10.1038/s41467-026-79962-z"
+  },
   "doi:10.1038/s41467-026-80303-3": {
     "doi": "https://doi.org/10.1038/s41467-026-80303-3",
     "sent_date": "2026-12-02",
@@ -32765,6 +32772,13 @@
     "source": "arxiv",
     "title": "The Sparsity Whisperer",
     "url": "http://arxiv.org/abs/2608.06630v1"
+  },
+  "title:thespatiallandscapeofinfectiousmononucleosistonsils": {
+    "doi": "https://doi.org/10.1038/s41467-026-79962-z",
+    "sent_date": "2026-12-08",
+    "source": "openalex",
+    "title": "The spatial landscape of infectious mononucleosis tonsils",
+    "url": "https://doi.org/10.1038/s41467-026-79962-z"
   },
   "title:thestructureofvariationalautoencoderlatentspacesanditsconsequencesforrepresentationandoptimization": {
     "doi": null,
