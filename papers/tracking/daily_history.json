@@ -286,6 +286,13 @@
     "title": "Data Curation and Stage-wise Policies for RoboSynChallenge 2026",
     "url": "http://arxiv.org/abs/2612.10786v1"
   },
+  "title:datasetaspolicygeneralizingdexteritythroughagenticcomposition": {
+    "doi": null,
+    "sent_date": "2026-12-10",
+    "source": "arxiv",
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "url": "http://arxiv.org/abs/2612.14378v1"
+  },
   "title:decepevalabenchmarkforevaluatingdeceptioninllmagents": {
     "doi": null,
     "sent_date": "2026-10-07",
@@ -776,6 +783,13 @@
     "title": "mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar",
     "url": "http://arxiv.org/abs/2609.34220v1"
   },
+  "title:mono4dliftingsingleimage3dgaussianreconstructiontocoherent4dscenesfrommonocularvideos": {
+    "doi": null,
+    "sent_date": "2026-12-10",
+    "source": "arxiv",
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+    "url": "http://arxiv.org/abs/2612.14568v1"
+  },
   "title:multimodalinformationinteractionsbottleneckformultimodalselfsupervisedlearning": {
     "doi": null,
     "sent_date": "2026-11-07",
@@ -1125,6 +1139,13 @@
     "source": "arxiv",
     "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
     "url": "http://arxiv.org/abs/2612.04906v1"
+  },
+  "title:tacttactileadaptivecontrolbytuninggenerativenoisefordexteroushands": {
+    "doi": null,
+    "sent_date": "2026-12-10",
+    "source": "arxiv",
+    "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+    "url": "http://arxiv.org/abs/2612.14276v1"
   },
   "title:tcellaligncrossstudytcellpopulationsalignmentwithnomenclatureguidedmultiagentworkflow": {
     "doi": null,
