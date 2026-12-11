@@ -90,6 +90,13 @@
     "title": "An Interpretable Approach to PDE Solution Discovery via Structural Experience Distillation",
     "url": "http://arxiv.org/abs/2610.12003v1"
   },
+  "title:aquaalineartimefastrerouteframeworkforsatellitenetworks": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "Aqua: A Linear-Time Fast Reroute Framework for Satellite Networks",
+    "url": "http://arxiv.org/abs/2612.16756v1"
+  },
   "title:atlasulpdomainawareuniversallinkpredictionviarelationatlas": {
     "doi": null,
     "sent_date": "2026-11-06",
@@ -146,6 +153,13 @@
     "title": "Beyond the Eye: Efficient Multimodal Reasoning via Self-Regulated Implicit Visual Tools",
     "url": "http://arxiv.org/abs/2607.11106v1"
   },
+  "title:beyondtheheadersexecutiontestedhardwaredocumentationforcodingagents": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+    "url": "http://arxiv.org/abs/2612.16421v1"
+  },
   "title:biomjepajointembeddingpredictionofgraphconnectedgeneblocksinsinglecells": {
     "doi": null,
     "sent_date": "2026-08-07",
@@ -173,6 +187,13 @@
     "source": "arxiv",
     "title": "Boogu-Image-0.1: Boosting Open-Source Unified Multimodal Understanding and Generation",
     "url": "http://arxiv.org/abs/2607.13125v1"
+  },
+  "title:caerusdataplanelocalizedfailurerecoveryforleosatellitetrafficengineering": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "Caerus: Data-Plane Localized Failure Recovery for LEO Satellite Traffic Engineering",
+    "url": "http://arxiv.org/abs/2612.16766v1"
   },
   "title:certifiedsafetyradiiinforecasterrorspaceforwassersteindistributionallyrobustsmallsignalstabilityconstrainedacoptimalpowerflowvialiftedspectrahedralcontainment": {
     "doi": null,
@@ -447,6 +468,13 @@
     "title": "EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action",
     "url": "http://arxiv.org/abs/2609.39973v1"
   },
+  "title:experiencereaderbenchdiagnosingwhetherlanguagemodelscanapplysuppliedexperience": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+    "url": "http://arxiv.org/abs/2612.16090v1"
+  },
   "title:explainableandgeneralisablellmbasedcognitivedeclinedetectionwithspontaneousspeech": {
     "doi": null,
     "sent_date": "2026-09-30",
@@ -552,6 +580,13 @@
     "title": "GPTQ-2D: Cubic-Time Two-Sided Adaptive Rounding",
     "url": "http://arxiv.org/abs/2607.27042v1"
   },
+  "title:grandreframingandmitigatingdomainshiftfromaroleandnormalityperspectiveforgeneralistgraphanomalydetection": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection",
+    "url": "http://arxiv.org/abs/2612.16458v1"
+  },
   "title:graphforgetrainingworkingagentswithgraphanchoredworkspacesynthesis": {
     "doi": null,
     "sent_date": "2026-10-01",
@@ -642,6 +677,13 @@
     "source": "arxiv",
     "title": "HypoLoop: Revising Weight-Editing Plans from Scientific Feedback",
     "url": "http://arxiv.org/abs/2611.23718v1"
+  },
+  "title:hölderestimatesforcomplexmongeampèreequationswithlpdensitiesonkählermanifolds": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "Hölder estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds",
+    "url": "http://arxiv.org/abs/2612.17031v1"
   },
   "title:impactofnuclearleveldensityonrprocessrareearthpeaknucleosynthesis": {
     "doi": "10.3847/1538-4357/ae9d64",
@@ -748,6 +790,13 @@
     "title": "Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration",
     "url": "http://arxiv.org/abs/2608.24664v1"
   },
+  "title:massivelyparallelsimulationofpeptideinteractions": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "Massively Parallel Simulation of Peptide Interactions",
+    "url": "http://arxiv.org/abs/2612.17267v1"
+  },
   "title:memorillalatentsemanticmemoryforllms": {
     "doi": null,
     "sent_date": "2026-10-17",
@@ -831,6 +880,13 @@
     "source": "arxiv",
     "title": "OCR in the Foundation Model Era: From Specialist Models to Unified Models",
     "url": "http://arxiv.org/abs/2611.04874v1"
+  },
+  "title:oncuereusingahumanoidwholebodypolicyforprecisionmanipulation": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation",
+    "url": "http://arxiv.org/abs/2612.16075v1"
   },
   "title:oneblockaheadpromotingsamplerstateindiffusionlanguagemodels": {
     "doi": null,
@@ -978,6 +1034,13 @@
     "source": "arxiv",
     "title": "RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions",
     "url": "http://arxiv.org/abs/2610.17867v2"
+  },
+  "title:safegadcamouflageawaregraphanomalydetectionwithspatialspectralrepresentationlearningandfrequencygatedscoring": {
+    "doi": null,
+    "sent_date": "2026-12-11",
+    "source": "arxiv",
+    "title": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+    "url": "http://arxiv.org/abs/2612.16459v1"
   },
   "title:sages21flashtechnicalreport": {
     "doi": null,
