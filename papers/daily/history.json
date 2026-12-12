@@ -958,12 +958,26 @@
     "title": "Mapping dynamics of subcellular RNA and protein localization and organization using optimal transport",
     "url": "https://doi.org/10.1038/s41467-026-79450-4"
   },
+  "doi:10.1038/s41467-026-79469-7": {
+    "doi": "https://doi.org/10.1038/s41467-026-79469-7",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer",
+    "url": "https://doi.org/10.1038/s41467-026-79469-7"
+  },
   "doi:10.1038/s41467-026-79502-9": {
     "doi": "https://doi.org/10.1038/s41467-026-79502-9",
     "sent_date": "2026-11-26",
     "source": "openalex",
     "title": "De novo identification of protein domains in cryo-electron tomography maps from AlphaFold2 models",
     "url": "https://doi.org/10.1038/s41467-026-79502-9"
+  },
+  "doi:10.1038/s41467-026-79631-1": {
+    "doi": "https://doi.org/10.1038/s41467-026-79631-1",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "traceCB: Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data",
+    "url": "https://doi.org/10.1038/s41467-026-79631-1"
   },
   "doi:10.1038/s41467-026-79640-0": {
     "doi": "https://doi.org/10.1038/s41467-026-79640-0",
@@ -986,6 +1000,13 @@
     "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
     "url": "https://doi.org/10.1038/s41467-026-79696-y"
   },
+  "doi:10.1038/s41467-026-79906-7": {
+    "doi": "https://doi.org/10.1038/s41467-026-79906-7",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
+    "url": "https://doi.org/10.1038/s41467-026-79906-7"
+  },
   "doi:10.1038/s41467-026-79962-z": {
     "doi": "https://doi.org/10.1038/s41467-026-79962-z",
     "sent_date": "2026-12-08",
@@ -1000,12 +1021,26 @@
     "title": "Scalable continuous functional tensor modeling of spatial transcriptomics with ASTER",
     "url": "https://doi.org/10.1038/s41467-026-80099-2"
   },
+  "doi:10.1038/s41467-026-80211-6": {
+    "doi": "https://doi.org/10.1038/s41467-026-80211-6",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+    "url": "https://doi.org/10.1038/s41467-026-80211-6"
+  },
   "doi:10.1038/s41467-026-80303-3": {
     "doi": "https://doi.org/10.1038/s41467-026-80303-3",
     "sent_date": "2026-12-02",
     "source": "openalex",
     "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
     "url": "https://doi.org/10.1038/s41467-026-80303-3"
+  },
+  "doi:10.1038/s41467-026-80769-1": {
+    "doi": "https://doi.org/10.1038/s41467-026-80769-1",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
+    "url": "https://doi.org/10.1038/s41467-026-80769-1"
   },
   "doi:10.1038/s41588-026-02695-8": {
     "doi": "https://doi.org/10.1038/s41588-026-02695-8",
@@ -1034,6 +1069,13 @@
     "source": "openalex",
     "title": "Efficient and accurate mixed model association tool for single-cell eQTL analysis",
     "url": "https://doi.org/10.1038/s41588-026-02798-2"
+  },
+  "doi:10.1038/s41588-026-02817-2": {
+    "doi": "https://doi.org/10.1038/s41588-026-02817-2",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "MeCP2-dependent genome–lamina reorganization precedes long gene activation during mouse corticogenesis",
+    "url": "https://doi.org/10.1038/s41588-026-02817-2"
   },
   "doi:10.1038/s41588-026-02836-z": {
     "doi": "https://doi.org/10.1038/s41588-026-02836-z",
@@ -1203,12 +1245,26 @@
     "title": "Tissue reconstruction with generative AI",
     "url": "https://doi.org/10.1038/s41592-026-03332-2"
   },
+  "doi:10.1038/s41592-026-03340-2": {
+    "doi": "https://doi.org/10.1038/s41592-026-03340-2",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "De novo design of RNA and nucleoprotein complexes",
+    "url": "https://doi.org/10.1038/s41592-026-03340-2"
+  },
   "doi:10.1038/s41592-026-03358-6": {
     "doi": "https://doi.org/10.1038/s41592-026-03358-6",
     "sent_date": "2026-12-03",
     "source": "openalex",
     "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
     "url": "https://doi.org/10.1038/s41592-026-03358-6"
+  },
+  "doi:10.1038/s41592-026-03366-6": {
+    "doi": "https://doi.org/10.1038/s41592-026-03366-6",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+    "url": "https://doi.org/10.1038/s41592-026-03366-6"
   },
   "doi:10.1038/s42003-026-10462-y": {
     "doi": "https://doi.org/10.1038/s42003-026-10462-y",
@@ -1392,12 +1448,26 @@
     "title": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
     "url": "http://arxiv.org/abs/2612.05828v1"
   },
+  "doi:10.1101/gr.281731.125": {
+    "doi": "https://doi.org/10.1101/gr.281731.125",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Pretraining context length yields task- and architecture-dependent effects in genomic foundation models",
+    "url": "https://doi.org/10.1101/gr.281731.125"
+  },
   "doi:10.1101/gr.282012.126": {
     "doi": "https://doi.org/10.1101/gr.282012.126",
     "sent_date": "2026-12-03",
     "source": "openalex",
     "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
     "url": "https://doi.org/10.1101/gr.282012.126"
+  },
+  "doi:10.1101/gr.282259.126": {
+    "doi": "https://doi.org/10.1101/gr.282259.126",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Constrained diffusion as a paradigm for evolution with DiffEvol",
+    "url": "https://doi.org/10.1101/gr.282259.126"
   },
   "doi:10.1101/gr.282378.126": {
     "doi": "https://doi.org/10.1101/gr.282378.126",
@@ -4254,6 +4324,13 @@
     "source": "acl_anthology",
     "title": "AIDE: Attribute-Guided MultI-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning",
     "url": "https://aclanthology.org/2025.acl-industry.77/"
+  },
+  "title:aienabledreasoningbridgestherealizationgapforcomputationallydesignedelectrocatalysts": {
+    "doi": "https://doi.org/10.1038/s41467-026-79906-7",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
+    "url": "https://doi.org/10.1038/s41467-026-79906-7"
   },
   "title:aipoadaptiveinformationguidedtokenlevelreinforcementlearningforlargelanguagemodelreasoning": {
     "doi": null,
@@ -9449,6 +9526,13 @@
     "title": "Consolidation or Adaptation? PRISM: Disentangling SFT and RL Data via Gradient Concentration",
     "url": "https://aclanthology.org/2026.acl-long.1097/"
   },
+  "title:constraineddiffusionasaparadigmforevolutionwithdiffevol": {
+    "doi": "https://doi.org/10.1101/gr.282259.126",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Constrained diffusion as a paradigm for evolution with DiffEvol",
+    "url": "https://doi.org/10.1101/gr.282259.126"
+  },
   "title:constrainerpromptablegraphstructuredoptimizationviaconstraintconditioning": {
     "doi": null,
     "sent_date": "2026-11-11",
@@ -11136,6 +11220,13 @@
     "title": "Denoising the Future: Context-Aware Spectral Diffusion for Temporal Knowledge Graph Extrapolation",
     "url": "http://arxiv.org/abs/2608.20804v1"
   },
+  "title:denovodesignofrnaandnucleoproteincomplexes": {
+    "doi": "https://doi.org/10.1038/s41592-026-03340-2",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "De novo design of RNA and nucleoprotein complexes",
+    "url": "https://doi.org/10.1038/s41592-026-03340-2"
+  },
   "title:denovoidentificationofproteindomainsincryoelectrontomographymapsfromalphafold2models": {
     "doi": "https://doi.org/10.1038/s41467-026-79502-9",
     "sent_date": "2026-11-26",
@@ -11807,6 +11898,13 @@
     "source": "acl_anthology",
     "title": "Dissecting Failure Dynamics in Large Language Model Reasoning",
     "url": "https://aclanthology.org/2026.acl-long.401/"
+  },
+  "title:dissectionofcontextdependentrnacolocalizationlandscapesfromsubcellularspatialtranscriptomicsdata": {
+    "doi": "https://doi.org/10.1038/s41592-026-03366-6",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+    "url": "https://doi.org/10.1038/s41592-026-03366-6"
   },
   "title:distillingdiffusionscorediscrepancyforefficienttrainingdataattribution": {
     "doi": null,
@@ -22196,6 +22294,13 @@
     "title": "MECI: Multi-Element Collaborative Interaction for Multimodal Entity Linking",
     "url": "http://arxiv.org/abs/2611.24522v1"
   },
+  "title:mecp2dependentgenomelaminareorganizationprecedeslonggeneactivationduringmousecorticogenesis": {
+    "doi": "https://doi.org/10.1038/s41588-026-02817-2",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "MeCP2-dependent genome–lamina reorganization precedes long gene activation during mouse corticogenesis",
+    "url": "https://doi.org/10.1038/s41588-026-02817-2"
+  },
   "title:medallionmanifoldembeddingdistillationandattributionsforlowdimensionallatentinterpretation": {
     "doi": null,
     "sent_date": "2026-11-10",
@@ -25843,6 +25948,13 @@
     "title": "PhenoXtract: combining Large Language Model and Knowledge Graph embedding to extract phenotypes from clinical descriptions",
     "url": "https://www.biorxiv.org/content/10.64898/2026.06.22.733382v1.full.pdf"
   },
+  "title:physdockaphysicsguidedallatomdiffusionmodelforproteinligandcomplexprediction": {
+    "doi": "https://doi.org/10.1038/s41467-026-80211-6",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+    "url": "https://doi.org/10.1038/s41467-026-80211-6"
+  },
   "title:physeqnetphysicsinformedfluorescentfocidetectionforbarseqspatialtranscriptomics": {
     "doi": null,
     "sent_date": "2026-10-13",
@@ -26241,6 +26353,13 @@
     "source": "arxiv",
     "title": "Pretrained Medical Representations for the Practical Screening of Drug Repositioning Candidates",
     "url": "http://arxiv.org/abs/2609.19865v1"
+  },
+  "title:pretrainingcontextlengthyieldstaskandarchitecturedependenteffectsingenomicfoundationmodels": {
+    "doi": "https://doi.org/10.1101/gr.281731.125",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Pretraining context length yields task- and architecture-dependent effects in genomic foundation models",
+    "url": "https://doi.org/10.1101/gr.281731.125"
   },
   "title:pretrainingenhancesmegabasescalegeneexpressionpredictionwithgeneunet": {
     "doi": "10.64898/2026.08.13.744387",
@@ -30715,6 +30834,13 @@
     "title": "Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease",
     "url": "https://doi.org/10.1038/s41467-026-77651-5"
   },
+  "title:singlecellmultiomicwholegenomesequencingandchromatinaccessibilityprofilingrevealsgenomeepigenomecoevolutionincolorectalcancer": {
+    "doi": "https://doi.org/10.1038/s41467-026-79469-7",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer",
+    "url": "https://doi.org/10.1038/s41467-026-79469-7"
+  },
   "title:singlenucleusproteomicsrevealsproteinsregulatinglpsinducednucleocytoplasmictransportinmacrophages": {
     "doi": "https://doi.org/10.1186/s13059-026-04367-6",
     "sent_date": "2026-11-28",
@@ -32415,6 +32541,13 @@
     "source": "acl_anthology",
     "title": "Synergizing Multimodal Temporal Knowledge Graphs and Large Language Models for Social Relation Recognition",
     "url": "https://aclanthology.org/2025.emnlp-main.224/"
+  },
+  "title:synergizingstrengthandductilityviagradedinterfacesinmachinelearningselectedeutecticalloys": {
+    "doi": "https://doi.org/10.1038/s41467-026-80769-1",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
+    "url": "https://doi.org/10.1038/s41467-026-80769-1"
   },
   "title:synpredasynergisticapproachtomultimodallearningforclinicalprediction": {
     "doi": "10.1007/978-3-032-38172-9_56",
@@ -34298,6 +34431,13 @@
     "source": "acl_anthology",
     "title": "TRACE: An Experiential Framework for Coherent Multi-hop Knowledge Graph Question Answering",
     "url": "https://aclanthology.org/2026.findings-acl.89/"
+  },
+  "title:tracecbtransancestrycelltypespecificeqtlsmappingbyintegratingscrnaseqandbulkdata": {
+    "doi": "https://doi.org/10.1038/s41467-026-79631-1",
+    "sent_date": "2026-12-12",
+    "source": "openalex",
+    "title": "traceCB: Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data",
+    "url": "https://doi.org/10.1038/s41467-026-79631-1"
   },
   "title:tracecliprecoveringlocalsemanticsfrompatchtoclscontributions": {
     "doi": null,
