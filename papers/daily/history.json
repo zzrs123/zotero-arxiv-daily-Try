@@ -972,6 +972,13 @@
     "title": "De novo identification of protein domains in cryo-electron tomography maps from AlphaFold2 models",
     "url": "https://doi.org/10.1038/s41467-026-79502-9"
   },
+  "doi:10.1038/s41467-026-79583-6": {
+    "doi": "https://doi.org/10.1038/s41467-026-79583-6",
+    "sent_date": "2026-12-13",
+    "source": "openalex",
+    "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+    "url": "https://doi.org/10.1038/s41467-026-79583-6"
+  },
   "doi:10.1038/s41467-026-79631-1": {
     "doi": "https://doi.org/10.1038/s41467-026-79631-1",
     "sent_date": "2026-12-12",
@@ -16427,6 +16434,13 @@
     "source": "acl_anthology",
     "title": "GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models",
     "url": "https://aclanthology.org/2026.acl-long.358/"
+  },
+  "title:gigaheartacardiacspecificctfoundationmodelforheartsizing": {
+    "doi": "https://doi.org/10.1038/s41467-026-79583-6",
+    "sent_date": "2026-12-13",
+    "source": "openalex",
+    "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+    "url": "https://doi.org/10.1038/s41467-026-79583-6"
   },
   "title:gigapathflashandgigatimeflashefficientpathologyfoundationmodelsforwholeslideandtumormicroenvironmentanalysis": {
     "doi": null,
