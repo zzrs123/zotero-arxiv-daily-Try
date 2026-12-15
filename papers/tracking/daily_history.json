@@ -125,6 +125,13 @@
     "title": "AuraSE: Low-Hallucination Generative Speech Enhancement via Multimodal Flow Matching and Inference Policy Optimization",
     "url": "http://arxiv.org/abs/2610.06632v1"
   },
+  "title:benchmarkinglargelanguagemodelsforantibodybindingpredictionwithbaground": {
+    "doi": null,
+    "sent_date": "2026-12-15",
+    "source": "arxiv",
+    "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+    "url": "http://arxiv.org/abs/2612.21346v1"
+  },
   "title:betterrankersworseretrieversthehiddencostofrlposttrainingingenerativerecommendation": {
     "doi": null,
     "sent_date": "2026-11-19",
@@ -1328,6 +1335,13 @@
     "source": "arxiv",
     "title": "Verifiable On-Policy Distillation",
     "url": "http://arxiv.org/abs/2611.30325v1"
+  },
+  "title:vidi3towardfinegrainedperceptionforvideounderstandingandcreation": {
+    "doi": null,
+    "sent_date": "2026-12-15",
+    "source": "arxiv",
+    "title": "Vidi3: Toward Fine-grained Perception for Video Understanding and Creation",
+    "url": "http://arxiv.org/abs/2612.21337v1"
   },
   "title:vistaavisualharnessforreasoninginaninteractiveworld": {
     "doi": null,
