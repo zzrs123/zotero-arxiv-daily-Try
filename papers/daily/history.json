@@ -1021,6 +1021,13 @@
     "title": "The spatial landscape of infectious mononucleosis tonsils",
     "url": "https://doi.org/10.1038/s41467-026-79962-z"
   },
+  "doi:10.1038/s41467-026-80093-8": {
+    "doi": "https://doi.org/10.1038/s41467-026-80093-8",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+    "url": "https://doi.org/10.1038/s41467-026-80093-8"
+  },
   "doi:10.1038/s41467-026-80099-2": {
     "doi": "https://doi.org/10.1038/s41467-026-80099-2",
     "sent_date": "2026-12-09",
@@ -1090,6 +1097,13 @@
     "source": "openalex",
     "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
     "url": "https://doi.org/10.1038/s41588-026-02836-z"
+  },
+  "doi:10.1038/s41588-026-02837-y": {
+    "doi": "https://doi.org/10.1038/s41588-026-02837-y",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+    "url": "https://doi.org/10.1038/s41588-026-02837-y"
   },
   "doi:10.1038/s41588-026-02853-y": {
     "doi": "https://doi.org/10.1038/s41588-026-02853-y",
@@ -1258,6 +1272,13 @@
     "source": "openalex",
     "title": "De novo design of RNA and nucleoprotein complexes",
     "url": "https://doi.org/10.1038/s41592-026-03340-2"
+  },
+  "doi:10.1038/s41592-026-03343-z": {
+    "doi": "https://doi.org/10.1038/s41592-026-03343-z",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging",
+    "url": "https://doi.org/10.1038/s41592-026-03343-z"
   },
   "doi:10.1038/s41592-026-03358-6": {
     "doi": "https://doi.org/10.1038/s41592-026-03358-6",
@@ -1727,6 +1748,13 @@
     "source": "openalex",
     "title": "Multimodal Continual Learning With MLLMs From Multi-Scenario Perspectives",
     "url": "https://doi.org/10.1109/tpami.2026.3761391"
+  },
+  "doi:10.1109/tpami.2026.3763604": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3763604",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Reasoning Language Models: A Blueprint",
+    "url": "https://doi.org/10.1109/tpami.2026.3763604"
   },
   "doi:10.1109/tse.2026.3717765": {
     "doi": "10.1109/TSE.2026.3717765",
@@ -2308,6 +2336,13 @@
     "source": "openalex",
     "title": "SM2ST: spatial mapping of metabolomics onto transcriptomics via adversarial regularized autoencoders",
     "url": "https://doi.org/10.1186/s13073-026-01798-5"
+  },
+  "doi:10.1186/s13073-026-01843-3": {
+    "doi": "https://doi.org/10.1186/s13073-026-01843-3",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Seamless integration of multi-conditioned spatial omics data into unified biomedical maps via soGCL",
+    "url": "https://doi.org/10.1186/s13073-026-01843-3"
   },
   "doi:10.14361/9783839447529-071": {
     "doi": "10.14361/9783839447529-071",
@@ -4423,6 +4458,13 @@
     "title": "ALBI: LLM-Guided Inductive Logic Programming via Iterative Generate-Test-Constrain Refineme",
     "url": "http://arxiv.org/abs/2611.05039v1"
   },
+  "title:albusnetworkawareexpertlocalizationanddynamicbalancingwithunifiedschedulingformoeserving": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving",
+    "url": "http://arxiv.org/abs/2612.23026v1"
+  },
   "title:alicelearningageneralpurposepathologyfoundationmodelfromvisionvisionlanguageandslidelevelexperts": {
     "doi": null,
     "sent_date": "2026-07-13",
@@ -6116,6 +6158,13 @@
     "source": "arxiv",
     "title": "Balancing Representations by Identifying and Generating Under-represented Data",
     "url": "http://arxiv.org/abs/2611.02952v1"
+  },
+  "title:banditpruningfrozendiffusiontransformersonceforanybudget": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "url": "http://arxiv.org/abs/2612.25139v1"
   },
   "title:bapobiastargetedadversarialpreferenceoptimizationfordebiasingmultimodallargelanguagemodels": {
     "doi": null,
@@ -7867,6 +7916,13 @@
     "title": "CAP: Controllable Alignment Prompting for Unlearning in LLMs",
     "url": "https://aclanthology.org/2026.acl-long.1882/"
   },
+  "title:capemoecontextadaptivepoolingofexpertsforondevicelanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+    "url": "http://arxiv.org/abs/2612.24005v1"
+  },
   "title:caprunerconceptualadjacentscenegraphprunerforenhancing3dspatialreasoningoflargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-06-25",
@@ -9301,6 +9357,13 @@
     "source": "acl_anthology",
     "title": "Comparing Human and Large Language Model Interpretation of Implicit Information",
     "url": "https://aclanthology.org/2026.findings-acl.1111/"
+  },
+  "title:comparingtangibleretinalimagecharacteristicswithdeeplearningfeaturesrevealstheircomplementarityforgeneassociationanddiseaseprediction": {
+    "doi": "https://doi.org/10.1038/s41588-026-02837-y",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+    "url": "https://doi.org/10.1038/s41588-026-02837-y"
   },
   "title:compartmentalisedagenticreasoningforclinicalnli": {
     "doi": null,
@@ -11948,6 +12011,13 @@
     "title": "Discovery and Reinforcement of Tool-Integrated Reasoning Chains via Rollout Trees",
     "url": "https://aclanthology.org/2026.acl-long.649/"
   },
+  "title:discretetocontinuouslatentmappingforautoregressivetextrendering": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering",
+    "url": "http://arxiv.org/abs/2612.24132v1"
+  },
   "title:disentangledmultispanevolutionarynetworkagainsttemporalknowledgegraphreasoning": {
     "doi": null,
     "sent_date": "2026-06-17",
@@ -12500,6 +12570,13 @@
     "source": "acl_anthology",
     "title": "D-QRELO: Training- and Data-Free Delta Compression for Large Language Models via Quantization and Residual Low-Rank Approximation",
     "url": "https://aclanthology.org/2026.findings-acl.1081/"
+  },
+  "title:draftbridgebridgingneuraldraftsandcontextreuseforspeculativedecoding": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
+    "url": "http://arxiv.org/abs/2612.23924v1"
   },
   "title:dragdistillingragforslmsfromllmstotransferknowledgeandmitigatehallucinationviaevidenceandgraphbaseddistillation": {
     "doi": null,
@@ -14328,6 +14405,13 @@
     "title": "Extending GPU Databases with Semantic Queries over Multimodal Data",
     "url": "http://arxiv.org/abs/2612.05153v1"
   },
+  "title:extractingtaskspecificsubmodelsfromlargelanguagemodelsattheneuronlevel": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Extracting Task-Specific Submodels from Large Language Models at the Neuron Level",
+    "url": "http://arxiv.org/abs/2612.24055v1"
+  },
   "title:extremelyfastandcompactbinarygraphrepresentationsviarandomizedoperatorsketching": {
     "doi": null,
     "sent_date": "2026-09-30",
@@ -14607,6 +14691,13 @@
     "source": "acl_anthology",
     "title": "Feedback to Reasoning: LLM-Assisted Molecular Optimization with Domain Feedback and Historical Reasoning",
     "url": "https://aclanthology.org/2026.findings-acl.619/"
+  },
+  "title:feedingdraftmodelsrichertargetfeaturessparsefeaturefusionandslotmixingforspeculativedecoding": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding",
+    "url": "http://arxiv.org/abs/2612.23699v1"
   },
   "title:fewshotadaptationofvisionlanguagemodelsviaagenticmodelediting": {
     "doi": null,
@@ -16273,6 +16364,13 @@
     "source": "arxiv",
     "title": "Generative Representation Learning for Scalable Latent Tokenization",
     "url": "http://arxiv.org/abs/2610.20533v1"
+  },
+  "title:generativesemanticmultiplexingsemaplexforaccessibleandscalablemultiplexedfluorescenceimaging": {
+    "doi": "https://doi.org/10.1038/s41592-026-03343-z",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging",
+    "url": "https://doi.org/10.1038/s41592-026-03343-z"
   },
   "title:generativesemanticscenecompletion": {
     "doi": null,
@@ -18066,6 +18164,13 @@
     "title": "HiSkill: Empowering LLM Agents with Hierarchical Skill Graphs",
     "url": "http://arxiv.org/abs/2607.25853v1"
   },
+  "title:histgroupdecomposingrankinggainsintemporalknowledgegraphforecasting": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "HistGroup: Decomposing Ranking Gains in Temporal Knowledge Graph Forecasting",
+    "url": "http://arxiv.org/abs/2612.23951v1"
+  },
   "title:historicalanchorsforscientificforecastingonhumanawareknowledgegraphs": {
     "doi": null,
     "sent_date": "2026-10-15",
@@ -18198,6 +18303,13 @@
     "source": "arxiv",
     "title": "(How) Do MLLMs Report Bistable Images Like Humans?",
     "url": "http://arxiv.org/abs/2609.13254v1"
+  },
+  "title:howfarcanassociativelearningtakeapretrainedlanguagemodel": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+    "url": "http://arxiv.org/abs/2612.23547v1"
   },
   "title:howfarcanfoundationmodelsbedistilledforefficientjettagging": {
     "doi": null,
@@ -18590,6 +18702,13 @@
     "source": "acl_anthology",
     "title": "IGenBench: Benchmarking the Reliability of Text-to-Infographic Generation",
     "url": "https://aclanthology.org/2026.acl-long.1713/"
+  },
+  "title:igfmimputationguidedflowmatchingformultivariatetimeseriesgeneration": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
+    "url": "http://arxiv.org/abs/2612.23917v1"
   },
   "title:iitpatnaaticdar2026competitiononinformationextractionfromatomiclayerdepositionetchingaldescientificfigures": {
     "doi": null,
@@ -20110,6 +20229,13 @@
     "title": "Large Language Models Are Still Misled by Simple Bias Ensembles",
     "url": "https://aclanthology.org/2026.findings-acl.971/"
   },
+  "title:largelanguagemodelsasgraphcomputationalsolversviatopologyawareresidualattention": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+    "url": "http://arxiv.org/abs/2612.23088v1"
+  },
   "title:largelanguagemodelscomplicitresponsestoillicitinstructionsacrosssociolegalcontexts": {
     "doi": "https://doi.org/10.1038/s41467-026-79176-3",
     "sent_date": "2026-11-28",
@@ -21425,6 +21551,13 @@
     "source": "acl_anthology",
     "title": "LLMs as Knowledge Graph Refiners: Mitigating Factual Inconsistencies in Generative Knowledge Extraction",
     "url": "https://aclanthology.org/2026.acl-long.1353/"
+  },
+  "title:llmscandiscoversymbolicfeaturesbylookingattheweightsoftrainedneuralnetworks": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+    "url": "http://arxiv.org/abs/2612.24624v1"
   },
   "title:llmsegtrainingfreetextpromptedimagesegmentationwithbsplines": {
     "doi": null,
@@ -23596,6 +23729,13 @@
     "title": "ModularMoE: Fast LLM Customization with Parameter-Sharing Mixture-of-Experts for Low-Resource Settings",
     "url": "https://aclanthology.org/2026.findings-acl.174/"
   },
+  "title:modularrepresentationsteeringformultiattributellmalignment": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Modular Representation Steering for Multi-Attribute LLM Alignment",
+    "url": "http://arxiv.org/abs/2612.24285v1"
+  },
   "title:modusdecoderonlyanytoanymodelingofdiversemodalities": {
     "doi": null,
     "sent_date": "2026-07-30",
@@ -23854,6 +23994,13 @@
     "source": "arxiv",
     "title": "MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models",
     "url": "http://arxiv.org/abs/2610.33059v1"
+  },
+  "title:mossgenerativesuperresolvedsemanticsegmentationfromsatelliteimagetimeseries": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
+    "url": "http://arxiv.org/abs/2612.24898v1"
   },
   "title:motemixtureoftaskexpertsformultitaskvideounderstanding": {
     "doi": null,
@@ -24681,6 +24828,13 @@
     "title": "Neo-Classic: A Benchmark for Evaluating Linguistic-Aesthetic Reasoning in Classical Chinese Poetry",
     "url": "https://aclanthology.org/2026.acl-long.1266/"
   },
+  "title:neogfmapriorfittedgraphfoundationmodelfornodeandlinktasks": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+    "url": "http://arxiv.org/abs/2612.25112v1"
+  },
   "title:neommeasingletowermultimodalnativemultilingualfoundationencoderforefficientfinetuningandinference": {
     "doi": null,
     "sent_date": "2026-09-04",
@@ -25317,6 +25471,13 @@
     "source": "openalex",
     "title": "OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding",
     "url": "https://doi.org/10.1609/aaai.v40i13.38068"
+  },
+  "title:ondataregularizedentropicoptimaltransportandexponentiallytiltedjointdiffusionmodels": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models",
+    "url": "http://arxiv.org/abs/2612.24153v1"
   },
   "title:oneadapterpertokenplugandplaymulticonceptloracompositiononmultimodaldiffusiontransformers": {
     "doi": null,
@@ -27831,6 +27992,13 @@
     "title": "Reasoning in a Combinatorial and Constrained World: Benchmarking LLMs on Natural-Language Combinatorial Optimization",
     "url": "https://aclanthology.org/2026.findings-acl.1529/"
   },
+  "title:reasoninglanguagemodelsablueprint": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3763604",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Reasoning Language Models: A Blueprint",
+    "url": "https://doi.org/10.1109/tpami.2026.3763604"
+  },
   "title:reasoningoverspaceenablinggeographicreasoningforllmbasedgenerativenextpoirecommendation": {
     "doi": null,
     "sent_date": "2026-07-04",
@@ -29042,6 +29210,13 @@
     "title": "RMoA: Optimizing Mixture-of-Agents through Diversity Maximization and Residual Compensation",
     "url": "https://aclanthology.org/2025.findings-acl.342/"
   },
+  "title:rnagenesisagenerativefoundationmodelforfunctionalrnatherapeutics": {
+    "doi": "https://doi.org/10.1038/s41467-026-80093-8",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+    "url": "https://doi.org/10.1038/s41467-026-80093-8"
+  },
   "title:roadmapperamultiagentsystemforroadmapgenerationofsolvingcomplexresearchproblems": {
     "doi": null,
     "sent_date": "2026-07-18",
@@ -29335,6 +29510,13 @@
     "source": "acl_anthology",
     "title": "RSVP: Reasoning Segmentation via Visual Prompting and Multi-modal Chain-of-Thought",
     "url": "https://aclanthology.org/2025.acl-long.715/"
+  },
+  "title:rulezerorulefirstselfplayforvisualreasoning": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+    "url": "http://arxiv.org/abs/2612.23921v1"
   },
   "title:rwflowonestepgenerationoncompactmanifoldsviawassersteingradientflows": {
     "doi": null,
@@ -30148,6 +30330,13 @@
     "title": "scRAG: Hybrid Retrieval-Augmented Generation for LLM-based Cross-Tissue Single-Cell Annotation",
     "url": "https://aclanthology.org/2025.findings-acl.53/"
   },
+  "title:scrapingwithjevhybridwebextractionwithstructureddecisions": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Scraping with Jev: hybrid web extraction with structured decisions",
+    "url": "http://arxiv.org/abs/2612.23053v1"
+  },
   "title:screenshotafoundationmodelforfewshotcombinationdrugscreening": {
     "doi": null,
     "sent_date": "2026-08-14",
@@ -30253,6 +30442,13 @@
     "title": "SEAL: Reinforcing Global Safety in Mixture-of-Experts through Shared Expert ALignment",
     "url": "http://arxiv.org/abs/2609.02293v1"
   },
+  "title:seamlessintegrationofmulticonditionedspatialomicsdataintounifiedbiomedicalmapsviasogcl": {
+    "doi": "https://doi.org/10.1186/s13073-026-01843-3",
+    "sent_date": "2026-12-16",
+    "source": "openalex",
+    "title": "Seamless integration of multi-conditioned spatial omics data into unified biomedical maps via soGCL",
+    "url": "https://doi.org/10.1186/s13073-026-01843-3"
+  },
   "title:searcheyestowardsfrontiermultimodaldeepsearchintelligenceviasearchworldsimulation": {
     "doi": null,
     "sent_date": "2026-07-09",
@@ -30287,6 +30483,13 @@
     "source": "acl_anthology",
     "title": "SEARCH-R: Structured Entity-Aware Retrieval with Chain-of-Reasoning Navigator for Multi-hop Question Answering",
     "url": "https://aclanthology.org/2026.findings-acl.1953/"
+  },
+  "title:seastatefulexecutionenvironmentforconversationalbigdataanalytics": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+    "url": "http://arxiv.org/abs/2612.24641v1"
   },
   "title:seasupervisedembeddingalignmentfortokenlevelvisualtextualintegrationinmllms": {
     "doi": null,
@@ -31092,6 +31295,13 @@
     "source": "acl_anthology",
     "title": "Shuttle Between Symbolic Instructions and Neural Parameters of Large Language Models",
     "url": "https://aclanthology.org/2026.acl-long.1269/"
+  },
+  "title:sievescalableinterpretabilityevaluationengine": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+    "url": "http://arxiv.org/abs/2612.24307v1"
   },
   "title:sigmasignguidedmergingandadaptationformultimodalcontinualinstructiontuning": {
     "doi": null,
@@ -32990,6 +33200,13 @@
     "title": "Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning",
     "url": "https://aclanthology.org/2026.findings-acl.360/"
   },
+  "title:syntheticrelationalpriorssrpforenhancingrelationalfoundationmodelpretraining": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Synthetic Relational Priors (SRP) for Enhancing Relational Foundation Model Pretraining",
+    "url": "http://arxiv.org/abs/2612.23023v1"
+  },
   "title:synthfixadaptiveneurosymboliccodevulnerabilityrepair": {
     "doi": null,
     "sent_date": "2026-10-12",
@@ -33192,6 +33409,13 @@
     "source": "biorxiv",
     "title": "Tangerine: A Python framework for dynamic gene regulation analysis from transcriptomic time series",
     "url": "https://www.biorxiv.org/content/10.64898/2026.07.17.739167v1.full.pdf"
+  },
+  "title:tangramdgubenchmarkingdesigngenerationandunderstandinginmultimodallargelanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models",
+    "url": "http://arxiv.org/abs/2612.24433v1"
   },
   "title:tappathtaskadaptivestructuralandtokenpruningforefficientandtrustworthypathologyfoundationmodels": {
     "doi": null,
@@ -33899,6 +34123,13 @@
     "source": "arxiv",
     "title": "The structure of variational autoencoder latent spaces and its consequences for representation and optimization",
     "url": "http://arxiv.org/abs/2611.19972v1"
+  },
+  "title:thetaafoundationmodelofneuralnetworks": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "url": "http://arxiv.org/abs/2612.25075v1"
   },
   "title:thetaheatdiffusionasastructuralpriorforcrossdomaintransferingraphfoundationmodels": {
     "doi": null,
@@ -36077,6 +36308,13 @@
     "title": "VEG: Verbal 𝜖 -greedy for Semantic Exploration in Multi-Turn RL Agents",
     "url": "https://aclanthology.org/2026.acl-industry.82/"
   },
+  "title:velocityprofilereschedulingofpretrainedflowmatchingimagegeneratorsatsmallstepbudgets": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets",
+    "url": "http://arxiv.org/abs/2612.24199v1"
+  },
   "title:veloteststatisticalassessmentofrnavelocityembeddingsrevealsqualitydifferencesforreliabletrajectoryvisualizations": {
     "doi": "https://doi.org/10.1038/s41467-026-78669-5",
     "sent_date": "2026-11-22",
@@ -37021,6 +37259,13 @@
     "source": "arxiv",
     "title": "When, Where, How: Active In-Context Learning for Tabular Foundation Models",
     "url": "http://arxiv.org/abs/2611.07886v1"
+  },
+  "title:wheredoesmorecomputationhelpinvestigatingspatialheterogeneityingeospatialforecastingwithloopedtransformers": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers",
+    "url": "http://arxiv.org/abs/2612.23966v1"
   },
   "title:whereopdspatiallyguidedonpolicyselfdistillationofmllmswithsyntheticscenes": {
     "doi": null,
