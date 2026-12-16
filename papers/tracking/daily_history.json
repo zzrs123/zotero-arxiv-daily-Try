@@ -272,6 +272,13 @@
     "title": "Continuum: Boundary-State-Aware Deterministic Scheduling in Dynamic LEO Networks",
     "url": "http://arxiv.org/abs/2611.24021v1"
   },
+  "title:coreanagenticframeworkforrelationalschemaevolution": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
+    "url": "http://arxiv.org/abs/2612.23517v1"
+  },
   "title:coreincontextreconstructionforunifiedtabularanomalydetection": {
     "doi": null,
     "sent_date": "2026-07-31",
@@ -916,6 +923,13 @@
     "title": "PAISF: A Partially Adaptive In-Order Selection Function for Routing in On-Chip, Inter-Chiplet, and Wafer-Scale Networks",
     "url": "http://arxiv.org/abs/2611.22772v1"
   },
+  "title:panotvppanoramaawaretextvisualpromptcollaborationforopenpanoramicsegmentation": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "PanoTVP: Panorama-Aware Text-Visual Prompt Collaboration for Open Panoramic Segmentation",
+    "url": "http://arxiv.org/abs/2612.24028v1"
+  },
   "title:parallellanguagemodelsviavariationaldecoding": {
     "doi": null,
     "sent_date": "2026-10-21",
@@ -1013,6 +1027,13 @@
     "source": "arxiv",
     "title": "Research progress in high-pressure tuning of layered magnetic materials",
     "url": "http://arxiv.org/abs/2607.13632v1"
+  },
+  "title:resolvingrotationalambiguityinjepaworldmodelswithanisotropicpredictors": {
+    "doi": null,
+    "sent_date": "2026-12-16",
+    "source": "arxiv",
+    "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+    "url": "http://arxiv.org/abs/2612.24874v1"
   },
   "title:rethinkingspeechllmintegrationforasreffectivejointspeechtexttrainingbyinterleaving": {
     "doi": null,
