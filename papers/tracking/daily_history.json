@@ -202,6 +202,13 @@
     "title": "Caerus: Data-Plane Localized Failure Recovery for LEO Satellite Traffic Engineering",
     "url": "http://arxiv.org/abs/2612.16766v1"
   },
+  "title:canweightspaceprogrammingreplacegrpoforllmposttraining": {
+    "doi": null,
+    "sent_date": "2026-12-18",
+    "source": "arxiv",
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+    "url": "http://arxiv.org/abs/2612.25872v1"
+  },
   "title:certifiedsafetyradiiinforecasterrorspaceforwassersteindistributionallyrobustsmallsignalstabilityconstrainedacoptimalpowerflowvialiftedspectrahedralcontainment": {
     "doi": null,
     "sent_date": "2026-09-02",
@@ -348,6 +355,13 @@
     "source": "arxiv",
     "title": "Decoupling Semantics and Geometric Grounding: Spatial Visual Prompts for Language-Conditioned Imitation Learning",
     "url": "http://arxiv.org/abs/2606.25360v1"
+  },
+  "title:dextraverseaunifiedplatformfortactilerichbimanualdexterousmanipulation": {
+    "doi": null,
+    "sent_date": "2026-12-18",
+    "source": "arxiv",
+    "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+    "url": "http://arxiv.org/abs/2612.25982v1"
   },
   "title:diffanchoranchorspacediffusionformonocular3dhandposeestimation": {
     "doi": null,
@@ -733,6 +747,13 @@
     "source": "arxiv",
     "title": "Is Real-World Training Data Necessary for Generalist Graph Anomaly Detection?",
     "url": "http://arxiv.org/abs/2610.12167v1"
+  },
+  "title:jevagentbringingdecisionmodelsintoagentsystems": {
+    "doi": null,
+    "sent_date": "2026-12-18",
+    "source": "arxiv",
+    "title": "JevAgent: Bringing Decision Models into Agent Systems",
+    "url": "http://arxiv.org/abs/2612.26255v1"
   },
   "title:joyaivideoeditrealtimeopenendedvideoeditingwithautoregressivediffusion": {
     "doi": null,
@@ -1384,6 +1405,13 @@
     "source": "arxiv",
     "title": "Voice Agents: From Auditory Intelligence to Auditory Agency",
     "url": "http://arxiv.org/abs/2611.29465v1"
+  },
+  "title:waimscalingcrossembodimentmanipulationwithworldactionimagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-18",
+    "source": "arxiv",
+    "title": "WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models",
+    "url": "http://arxiv.org/abs/2612.26898v1"
   },
   "title:wamdiff2hierarchicalartodiffusiondistillationforhighlyefficientautonomousdrivingvla": {
     "doi": null,
