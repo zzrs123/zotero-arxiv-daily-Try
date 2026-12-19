@@ -1063,12 +1063,26 @@
     "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
     "url": "https://doi.org/10.1038/s41467-026-80303-3"
   },
+  "doi:10.1038/s41467-026-80509-5": {
+    "doi": "https://doi.org/10.1038/s41467-026-80509-5",
+    "sent_date": "2026-12-19",
+    "source": "openalex",
+    "title": "Accurate tiling of spatial single-cell data with Tessera",
+    "url": "https://doi.org/10.1038/s41467-026-80509-5"
+  },
   "doi:10.1038/s41467-026-80769-1": {
     "doi": "https://doi.org/10.1038/s41467-026-80769-1",
     "sent_date": "2026-12-12",
     "source": "openalex",
     "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
     "url": "https://doi.org/10.1038/s41467-026-80769-1"
+  },
+  "doi:10.1038/s41467-026-81115-1": {
+    "doi": "https://doi.org/10.1038/s41467-026-81115-1",
+    "sent_date": "2026-12-19",
+    "source": "openalex",
+    "title": "A context-aware single-cell proteomics analysis pipeline",
+    "url": "https://doi.org/10.1038/s41467-026-81115-1"
   },
   "doi:10.1038/s41588-026-02695-8": {
     "doi": "https://doi.org/10.1038/s41588-026-02695-8",
@@ -3541,6 +3555,13 @@
     "title": "Accurately Deciphering Tissue Heterogeneity From Spatial Multi‐Modal and Multi‐Omics With STransformer",
     "url": "https://doi.org/10.1002/advs.75969"
   },
+  "title:accuratetilingofspatialsinglecelldatawithtessera": {
+    "doi": "https://doi.org/10.1038/s41467-026-80509-5",
+    "sent_date": "2026-12-19",
+    "source": "openalex",
+    "title": "Accurate tiling of spatial single-cell data with Tessera",
+    "url": "https://doi.org/10.1038/s41467-026-80509-5"
+  },
   "title:acflowcontrollingtexttoimagediffusiontransformersvialearnedconditionalactivationflow": {
     "doi": null,
     "sent_date": "2026-09-12",
@@ -3589,6 +3610,13 @@
     "source": "arxiv",
     "title": "A Context-Aware Cultural Heritage Guide Powered by LLMs",
     "url": "http://arxiv.org/abs/2608.00549v1"
+  },
+  "title:acontextawaresinglecellproteomicsanalysispipeline": {
+    "doi": "https://doi.org/10.1038/s41467-026-81115-1",
+    "sent_date": "2026-12-19",
+    "source": "openalex",
+    "title": "A context-aware single-cell proteomics analysis pipeline",
+    "url": "https://doi.org/10.1038/s41467-026-81115-1"
   },
   "title:acontinuallyexpandablefoundationmodelforbrainmri": {
     "doi": null,
@@ -5935,6 +5963,20 @@
     "title": "AutoData: Agentic Search for Pre-training Data Selection",
     "url": "http://arxiv.org/abs/2609.19754v1"
   },
+  "title:autoflowautoregressivenormalizingflowsfornextvectorprediction": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+    "url": "http://arxiv.org/abs/2612.29152v1"
+  },
+  "title:autoggollmdrivenautodiscoveryofguidancegraphforlifelongmultiagentpathfinding": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+    "url": "http://arxiv.org/abs/2612.27881v1"
+  },
   "title:autographr1endtoendreinforcementlearningforknowledgegraphconstruction": {
     "doi": null,
     "sent_date": "2026-07-05",
@@ -6319,6 +6361,13 @@
     "source": "openalex",
     "title": "BEAR-GRN: Systematic assessment of single-cell multi-omics-based gene regulatory network inference methods",
     "url": "https://doi.org/10.1038/s41467-026-77838-w"
+  },
+  "title:behaviorgradientfieldsthegeometryandsteeringofinducingdatasets": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+    "url": "http://arxiv.org/abs/2612.29203v1"
   },
   "title:bellowskvonelatentformanylayersexpandedondemand": {
     "doi": null,
@@ -6732,6 +6781,13 @@
     "source": "acl_anthology",
     "title": "Beyond Noise: Characterizing Creative Potential in Unverifiable LLM Hallucinations",
     "url": "https://aclanthology.org/2026.acl-long.554/"
+  },
+  "title:beyondobjectcentricexplanationsamechanisticviewofspatialreasoninginvisionlanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.27517v1"
   },
   "title:beyondonesizefitsallsampleadaptivestrategyroutingforvisiontokenpruninginmllms": {
     "doi": null,
@@ -7537,6 +7593,13 @@
     "source": "arxiv",
     "title": "Bridging Structure and Semantics: Knowledge Graph Verification via Triple-to-Text Alignment",
     "url": "http://arxiv.org/abs/2611.07780v1"
+  },
+  "title:bridgingtemporalpriorsandspatialdependenciesforurbancomputinggraphadaptationoftimeseriesfoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+    "url": "http://arxiv.org/abs/2612.27840v1"
   },
   "title:bridgingtheculturegapaframeworkforllmdrivensocioculturallocalizationofmathwordproblemsinlowresourcelanguages": {
     "doi": null,
@@ -8742,6 +8805,13 @@
     "title": "ChemAmp: Amplified Chemistry Tools via Composable Agents",
     "url": "https://aclanthology.org/2026.findings-acl.52/"
   },
+  "title:chemicallygroundedagenticmolecularstructureelucidationfromexperimentalnmrdata": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+    "url": "http://arxiv.org/abs/2612.28288v1"
+  },
   "title:chemicallymeaningfultextualizationenablesexplainablevalidationofmetalorganicframeworksbylargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-08-14",
@@ -9533,6 +9603,13 @@
     "title": "Compete to Complete: Co-opetition Adversarial Learning for Retrieval-Augmented Generation",
     "url": "https://aclanthology.org/2026.acl-long.258/"
   },
+  "title:compileonreadorcompileonwriteahybridcontextgraphforagenticretrieval": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+    "url": "http://arxiv.org/abs/2612.27248v1"
+  },
   "title:complementarysupervisedandselfsupervisedrepresentationsforoutofdistributiongraphlearning": {
     "doi": null,
     "sent_date": "2026-10-08",
@@ -9546,6 +9623,13 @@
     "source": "arxiv",
     "title": "Complete or Sparse: A Tale of Two Identifiabilities",
     "url": "http://arxiv.org/abs/2610.20851v1"
+  },
+  "title:composableandexactcontextparallelismformilliontokenllmtraining": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+    "url": "http://arxiv.org/abs/2612.28227v1"
   },
   "title:composingandsteeringdiffusionmodelswithgeneralizedfeynmankaccorrectors": {
     "doi": null,
@@ -11570,6 +11654,13 @@
     "title": "Dependency, Compression, and Synergy: A Unified Information-Theoretic View of Multimodal Learning",
     "url": "http://arxiv.org/abs/2609.14421v1"
   },
+  "title:dependencyguidedpartitioningandschedulingforacceleratingvisionlanguageactioninference": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+    "url": "http://arxiv.org/abs/2612.28082v1"
+  },
   "title:deputyacceleratinglargelanguagemodelinferencewithdynamiclowranksubstitution": {
     "doi": null,
     "sent_date": "2026-08-16",
@@ -12920,6 +13011,13 @@
     "source": "acl_anthology",
     "title": "DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models",
     "url": "https://aclanthology.org/2026.acl-long.1665/"
+  },
+  "title:duetdualaxisviewdifferentiationfordeepgraphclusteringfullpaper": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+    "url": "http://arxiv.org/abs/2612.28483v1"
   },
   "title:duivrs2anllmbasedinteractivevoiceresponsesystemforlargescalepoiattributeacquisition": {
     "doi": null,
@@ -14706,6 +14804,13 @@
     "title": "FastDiSS: Few-step Match Many-step Diffusion Language Model on Sequence-to-Sequence Generation",
     "url": "https://aclanthology.org/2026.findings-acl.870/"
   },
+  "title:fasterlighterbettercompressedearthobservationfoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Faster, lighter, better: compressed earth observation foundation models",
+    "url": "http://arxiv.org/abs/2612.28965v1"
+  },
   "title:fasterthanflashexploitingattentionsparsityforefficientlongcontextdecoding": {
     "doi": null,
     "sent_date": "2026-09-03",
@@ -14726,6 +14831,13 @@
     "source": "acl_anthology",
     "title": "FastKV: Decoupling of Context Reduction and KV Cache Compression for Prefill-Decoding Acceleration",
     "url": "https://aclanthology.org/2026.findings-acl.1610/"
+  },
+  "title:fastlocalgraphclusteringviaell_1diffusion": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Fast Local Graph Clustering via $\\ell_1$ Diffusion",
+    "url": "http://arxiv.org/abs/2612.29304v1"
   },
   "title:fastmiaefficientandscalablemembershipinferenceforllms": {
     "doi": null,
@@ -15139,6 +15251,13 @@
     "source": "openalex",
     "title": "Flexible Integration of Structurally Diverse Spatial Multi‐Omics With AgaeSMO",
     "url": "https://doi.org/10.1002/advs.78141"
+  },
+  "title:flexnmadaptivesparseplanesforsemistructuredllmcompression": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression",
+    "url": "http://arxiv.org/abs/2612.28182v1"
   },
   "title:flmaestromultiagentllmorchestrationforresourceconstrainedfederatedlearning": {
     "doi": null,
@@ -16889,6 +17008,13 @@
     "source": "arxiv",
     "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
     "url": "http://arxiv.org/abs/2612.05724v1"
+  },
+  "title:gfmuibunlearningforgraphfoundationmodelsviainformationbottleneck": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck",
+    "url": "http://arxiv.org/abs/2612.28435v1"
   },
   "title:gftfromimitationtorewardfinetuningwithunbiasedgroupadvantagesanddynamiccoefficientrectification": {
     "doi": null,
@@ -18913,6 +19039,13 @@
     "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
     "url": "https://doi.org/10.1186/s13059-026-04371-w"
   },
+  "title:iditarodwhatmakesagooddistributedtracerepresentation": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+    "url": "http://arxiv.org/abs/2612.29133v1"
+  },
   "title:idpacceleratoragenticdocumentintelligencefromextractiontocompliancevalidation": {
     "doi": null,
     "sent_date": "2026-09-05",
@@ -19318,6 +19451,13 @@
     "source": "arxiv",
     "title": "InstEditSeg: Instruction-Driven Image Editing for Polyp and Skin Lesion Segmentation",
     "url": "http://arxiv.org/abs/2609.02004v1"
+  },
+  "title:instepspeculativetensorparallelismforconcurrentheterogeneousinferenceofllms": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs",
+    "url": "http://arxiv.org/abs/2612.27245v1"
   },
   "title:instructdiffdomainadaptivedataselectionviacontrastiveentropyforefficientllmfinetuning": {
     "doi": null,
@@ -19857,6 +19997,13 @@
     "source": "acl_anthology",
     "title": "JointCQ: Improving Factual Hallucination Detection with Joint Claim and Query Generation",
     "url": "https://aclanthology.org/2026.findings-acl.58/"
+  },
+  "title:jointdiscretediffusion": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Joint Discrete Diffusion",
+    "url": "http://arxiv.org/abs/2612.29437v1"
   },
   "title:jointestimationofhighdimensionalspikedcovariancematricesviaapartiallysharedsubspace": {
     "doi": null,
@@ -22343,6 +22490,13 @@
     "title": "M2G-LLM: Enhancing Clinical Prediction via Multimodal Graph Reasoning and LLM Context Injection",
     "url": "http://arxiv.org/abs/2609.21164v1"
   },
+  "title:m3detectblackboxauditingofbenchmarkcontaminationinmedicalmultimodallargelanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+    "url": "http://arxiv.org/abs/2612.28670v1"
+  },
   "title:m3tqamassivelymultilingualmultitasktablequestionanswering": {
     "doi": null,
     "sent_date": "2026-11-24",
@@ -23575,6 +23729,13 @@
     "title": "MirrorQA: Benchmarking Multimodal LLMs on Mirror-Orientation Reasoning",
     "url": "https://aclanthology.org/2026.acl-long.1879/"
   },
+  "title:mislocusasinglecellimagingbenchmarkforproteinmislocalization": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+    "url": "http://arxiv.org/abs/2612.29218v1"
+  },
   "title:mistakenotebooklearningbatchclusteredfailuresfortrainingfreeagentadaptation": {
     "doi": null,
     "sent_date": "2026-09-15",
@@ -24120,6 +24281,13 @@
     "source": "arxiv",
     "title": "MolSight: A Graph-Aware Vision-Language Model for Unified Chemical Image Understanding",
     "url": "http://arxiv.org/abs/2607.01982v1"
+  },
+  "title:moltokenscalingamolecularfoundationmodelwithunifiedgraphtokenizationacrosschemicalandbiologicalspace": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+    "url": "http://arxiv.org/abs/2612.28622v1"
   },
   "title:momemixtureofmemoryembeddingsforcontextawaresparselookup": {
     "doi": null,
@@ -27278,6 +27446,13 @@
     "title": "PRISM: Distribution-Gated Flow Matching for Controllable Unpaired Image Translation",
     "url": "http://arxiv.org/abs/2608.06240v1"
   },
+  "title:prismdsclosingthetaskprofiletoskillloopfordatascienceagents": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+    "url": "http://arxiv.org/abs/2612.27692v1"
+  },
   "title:prismprobingreasoninginstructionandsourcememoryinllmhallucinations": {
     "doi": null,
     "sent_date": "2026-10-05",
@@ -29720,6 +29895,13 @@
     "source": "arxiv",
     "title": "ROMS-IMLE: A Minimalist Approach to Competitive Single-Step Generative Modelling",
     "url": "http://arxiv.org/abs/2607.19332v1"
+  },
+  "title:rootreasonerrootcauseanalysiswithselfrectifiedllms": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+    "url": "http://arxiv.org/abs/2612.28117v1"
   },
   "title:roraroleorientedregionalallocationforvisualtokenpruninginmllms": {
     "doi": null,
@@ -33151,6 +33333,13 @@
     "title": "StreamTab: Training-Free Temporal Link Prediction with Tabular Foundation Models",
     "url": "http://arxiv.org/abs/2611.09052v1"
   },
+  "title:streettoearthimagegeolocalizationwithearthembeddingfields": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+    "url": "http://arxiv.org/abs/2612.28734v1"
+  },
   "title:strictlyproperscoringrulesfornodeselectiontasksongraphs": {
     "doi": null,
     "sent_date": "2026-11-04",
@@ -34397,6 +34586,13 @@
     "title": "The Inner Monologue of Language Models: When Reasoning Traces Reveal More Than They Hide",
     "url": "https://aclanthology.org/2026.findings-acl.2078/"
   },
+  "title:thejacobianenergydeficitingenerativemodeling": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "The Jacobian Energy Deficit in Generative Modeling",
+    "url": "http://arxiv.org/abs/2612.27729v1"
+  },
   "title:theknowledgecontextprotocolforchemistry": {
     "doi": null,
     "sent_date": "2026-12-11",
@@ -35482,6 +35678,13 @@
     "title": "Towards Unified Multimodal Large Language Models: A survey",
     "url": "https://aclanthology.org/2026.findings-acl.1853/"
   },
+  "title:towardwirelessfoundationmodelsarchitecturetrainingpipelineandcasestudy": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
+    "url": "http://arxiv.org/abs/2612.27269v1"
+  },
   "title:towerbridgebridgingthedualencodermodalitygapviaweightspaceprogramming": {
     "doi": null,
     "sent_date": "2026-11-25",
@@ -35699,6 +35902,13 @@
     "title": "Training LLMs for Divide-and-Conquer Reasoning Elevates Test-Time Scalability",
     "url": "https://aclanthology.org/2026.acl-long.1588/"
   },
+  "title:trainingrecipesleakthroughbehavioralfingerprintsintexttoimagediffusionmodels": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+    "url": "http://arxiv.org/abs/2612.29242v1"
+  },
   "title:trajectoryawareretrievalagentsfortemporaldecisionmaking": {
     "doi": null,
     "sent_date": "2026-07-28",
@@ -35838,6 +36048,13 @@
     "source": "arxiv",
     "title": "TriGeoBench: A Multimodal Mathematical Geometry Benchmark with Figures and TikZ",
     "url": "http://arxiv.org/abs/2610.27626v1"
+  },
+  "title:triloupeaselfevolvingmultimodalreasoningagentforhierarchicaltaxonomicidentificationanddiscovery": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+    "url": "http://arxiv.org/abs/2612.29210v1"
   },
   "title:trimodaluncertaintyguidedwholeslideframeworkforgenomescalespatialexpressionandimageonlyvirtualperturbationincancercohorts": {
     "doi": "https://doi.org/10.1186/s13073-026-01713-y",
@@ -36090,6 +36307,13 @@
     "source": "arxiv",
     "title": "ULME: Predictive Coupling for Mutually Reinforcing Embedding and Language Modeling",
     "url": "http://arxiv.org/abs/2610.30705v1"
+  },
+  "title:ulocasparsefoundationmodelfortheunifiedladderofcausation": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "url": "http://arxiv.org/abs/2612.27545v1"
   },
   "title:ultralowvolumeshallowmicrowellbasedcollectionandprocessingforscalablespatialproteomemappingoftissues": {
     "doi": "https://doi.org/10.1038/s41467-026-78797-y",
