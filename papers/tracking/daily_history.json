@@ -90,6 +90,13 @@
     "title": "An Interpretable Approach to PDE Solution Discovery via Structural Experience Distillation",
     "url": "http://arxiv.org/abs/2610.12003v1"
   },
+  "title:anysolevisualtactilehumanmotionreconstructionundervisualfailure": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "AnySole: Visual-Tactile Human Motion Reconstruction under Visual Failure",
+    "url": "http://arxiv.org/abs/2612.28751v1"
+  },
   "title:aquaalineartimefastrerouteframeworkforsatellitenetworks": {
     "doi": null,
     "sent_date": "2026-12-11",
@@ -866,6 +873,13 @@
     "source": "arxiv",
     "title": "mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar",
     "url": "http://arxiv.org/abs/2609.34220v1"
+  },
+  "title:moltokenscalingamolecularfoundationmodelwithunifiedgraphtokenizationacrosschemicalandbiologicalspace": {
+    "doi": null,
+    "sent_date": "2026-12-19",
+    "source": "arxiv",
+    "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+    "url": "http://arxiv.org/abs/2612.28622v1"
   },
   "title:mono4dliftingsingleimage3dgaussianreconstructiontocoherent4dscenesfrommonocularvideos": {
     "doi": null,
