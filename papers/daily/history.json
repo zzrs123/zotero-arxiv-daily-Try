@@ -258,6 +258,13 @@
     "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK + Macrophages as a Potential Therapeutic Target",
     "url": "https://doi.org/10.1002/advs.79130"
   },
+  "doi:10.1002/advs.79273": {
+    "doi": "https://doi.org/10.1002/advs.79273",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Bayesian Calibration of Condition‐Aware Enzyme Kinetic Priors Yields Patient‐Specific Effective Tumor Kinetics",
+    "url": "https://doi.org/10.1002/advs.79273"
+  },
   "doi:10.1002/aisy.70486": {
     "doi": "10.1002/aisy.70486",
     "sent_date": "2026-09-16",
@@ -881,6 +888,13 @@
     "title": "A subspecialty diagnostic system powered by self-supervised learning for cervical histopathology",
     "url": "https://doi.org/10.1038/s41467-026-79121-4"
   },
+  "doi:10.1038/s41467-026-79138-9": {
+    "doi": "https://doi.org/10.1038/s41467-026-79138-9",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Addendum: IL1R1+ cancer-associated fibroblasts drive tumor development and immunosuppression in colorectal cancer",
+    "url": "https://doi.org/10.1038/s41467-026-79138-9"
+  },
   "doi:10.1038/s41467-026-79176-3": {
     "doi": "https://doi.org/10.1038/s41467-026-79176-3",
     "sent_date": "2026-11-28",
@@ -929,6 +943,13 @@
     "source": "openalex",
     "title": "Accelerating high-throughput catalyst screening by direct generation of equilibrium adsorption structures",
     "url": "https://doi.org/10.1038/s41467-026-79243-9"
+  },
+  "doi:10.1038/s41467-026-79257-3": {
+    "doi": "https://doi.org/10.1038/s41467-026-79257-3",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies",
+    "url": "https://doi.org/10.1038/s41467-026-79257-3"
   },
   "doi:10.1038/s41467-026-79323-w": {
     "doi": "https://doi.org/10.1038/s41467-026-79323-w",
@@ -1014,6 +1035,13 @@
     "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
     "url": "https://doi.org/10.1038/s41467-026-79696-y"
   },
+  "doi:10.1038/s41467-026-79857-z": {
+    "doi": "https://doi.org/10.1038/s41467-026-79857-z",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Self-organized neural integrators in noisy spiking networks",
+    "url": "https://doi.org/10.1038/s41467-026-79857-z"
+  },
   "doi:10.1038/s41467-026-79906-7": {
     "doi": "https://doi.org/10.1038/s41467-026-79906-7",
     "sent_date": "2026-12-12",
@@ -1035,6 +1063,13 @@
     "title": "Emergent directedness in social contagion",
     "url": "https://doi.org/10.1038/s41467-026-79967-8"
   },
+  "doi:10.1038/s41467-026-80019-4": {
+    "doi": "https://doi.org/10.1038/s41467-026-80019-4",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review",
+    "url": "https://doi.org/10.1038/s41467-026-80019-4"
+  },
   "doi:10.1038/s41467-026-80093-8": {
     "doi": "https://doi.org/10.1038/s41467-026-80093-8",
     "sent_date": "2026-12-16",
@@ -1049,6 +1084,13 @@
     "title": "Scalable continuous functional tensor modeling of spatial transcriptomics with ASTER",
     "url": "https://doi.org/10.1038/s41467-026-80099-2"
   },
+  "doi:10.1038/s41467-026-80101-x": {
+    "doi": "https://doi.org/10.1038/s41467-026-80101-x",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
+    "url": "https://doi.org/10.1038/s41467-026-80101-x"
+  },
   "doi:10.1038/s41467-026-80211-6": {
     "doi": "https://doi.org/10.1038/s41467-026-80211-6",
     "sent_date": "2026-12-12",
@@ -1056,12 +1098,40 @@
     "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
     "url": "https://doi.org/10.1038/s41467-026-80211-6"
   },
+  "doi:10.1038/s41467-026-80220-5": {
+    "doi": "https://doi.org/10.1038/s41467-026-80220-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Loss of Paneth cell contact starts a WNT differentiation timer in intestinal crypts",
+    "url": "https://doi.org/10.1038/s41467-026-80220-5"
+  },
+  "doi:10.1038/s41467-026-80237-w": {
+    "doi": "https://doi.org/10.1038/s41467-026-80237-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Mitochondrial DNA transfer as a driver of tumor plasticity and heterogeneity",
+    "url": "https://doi.org/10.1038/s41467-026-80237-w"
+  },
   "doi:10.1038/s41467-026-80303-3": {
     "doi": "https://doi.org/10.1038/s41467-026-80303-3",
     "sent_date": "2026-12-02",
     "source": "openalex",
     "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
     "url": "https://doi.org/10.1038/s41467-026-80303-3"
+  },
+  "doi:10.1038/s41467-026-80475-y": {
+    "doi": "https://doi.org/10.1038/s41467-026-80475-y",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Multidimensional single-cell transcriptomic profiling of uterine leiomyosarcomas reveals distinct tumor states with inferred therapeutic vulnerabilities",
+    "url": "https://doi.org/10.1038/s41467-026-80475-y"
+  },
+  "doi:10.1038/s41467-026-80485-w": {
+    "doi": "https://doi.org/10.1038/s41467-026-80485-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Spatiotemporal multi-omic atlas of pig testis defines molecular basis of mammalian spermatogenesis and male fertility",
+    "url": "https://doi.org/10.1038/s41467-026-80485-w"
   },
   "doi:10.1038/s41467-026-80509-5": {
     "doi": "https://doi.org/10.1038/s41467-026-80509-5",
@@ -1077,12 +1147,33 @@
     "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
     "url": "https://doi.org/10.1038/s41467-026-80769-1"
   },
+  "doi:10.1038/s41467-026-81103-5": {
+    "doi": "https://doi.org/10.1038/s41467-026-81103-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "History-aware text representations for polymer property prediction from literature-derived records",
+    "url": "https://doi.org/10.1038/s41467-026-81103-5"
+  },
   "doi:10.1038/s41467-026-81115-1": {
     "doi": "https://doi.org/10.1038/s41467-026-81115-1",
     "sent_date": "2026-12-19",
     "source": "openalex",
     "title": "A context-aware single-cell proteomics analysis pipeline",
     "url": "https://doi.org/10.1038/s41467-026-81115-1"
+  },
+  "doi:10.1038/s41467-026-81144-w": {
+    "doi": "https://doi.org/10.1038/s41467-026-81144-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+    "url": "https://doi.org/10.1038/s41467-026-81144-w"
+  },
+  "doi:10.1038/s41467-026-81176-2": {
+    "doi": "https://doi.org/10.1038/s41467-026-81176-2",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Toward a unified theory of vault function",
+    "url": "https://doi.org/10.1038/s41467-026-81176-2"
   },
   "doi:10.1038/s41588-026-02695-8": {
     "doi": "https://doi.org/10.1038/s41588-026-02695-8",
@@ -1273,6 +1364,13 @@
     "title": "PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases",
     "url": "https://doi.org/10.1038/s41592-026-03295-4"
   },
+  "doi:10.1038/s41592-026-03300-w": {
+    "doi": "https://doi.org/10.1038/s41592-026-03300-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids",
+    "url": "https://doi.org/10.1038/s41592-026-03300-w"
+  },
   "doi:10.1038/s41592-026-03310-8": {
     "doi": "https://doi.org/10.1038/s41592-026-03310-8",
     "sent_date": "2026-11-21",
@@ -1286,6 +1384,13 @@
     "source": "openalex",
     "title": "Cells as single-molecule protein proximity networks",
     "url": "https://doi.org/10.1038/s41592-026-03318-0"
+  },
+  "doi:10.1038/s41592-026-03326-0": {
+    "doi": "https://doi.org/10.1038/s41592-026-03326-0",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling",
+    "url": "https://doi.org/10.1038/s41592-026-03326-0"
   },
   "doi:10.1038/s41592-026-03332-2": {
     "doi": "https://doi.org/10.1038/s41592-026-03332-2",
@@ -1314,6 +1419,13 @@
     "source": "openalex",
     "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
     "url": "https://doi.org/10.1038/s41592-026-03358-6"
+  },
+  "doi:10.1038/s41592-026-03360-y": {
+    "doi": "https://doi.org/10.1038/s41592-026-03360-y",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling",
+    "url": "https://doi.org/10.1038/s41592-026-03360-y"
   },
   "doi:10.1038/s41592-026-03366-6": {
     "doi": "https://doi.org/10.1038/s41592-026-03366-6",
@@ -1406,6 +1518,13 @@
     "title": "Coordinated microenvironmental state changes are linked to an increase in aggressiveness in lung carcinomas",
     "url": "https://doi.org/10.1038/s42003-026-11499-9"
   },
+  "doi:10.1038/s42003-026-11645-3": {
+    "doi": "https://doi.org/10.1038/s42003-026-11645-3",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Second language proficiency modulates layer and region-dependent alignment between brain activity and large language models",
+    "url": "https://doi.org/10.1038/s42003-026-11645-3"
+  },
   "doi:10.1038/s42256-026-01254-4": {
     "doi": "https://doi.org/10.1038/s42256-026-01254-4",
     "sent_date": "2026-07-23",
@@ -1489,6 +1608,13 @@
     "source": "openalex",
     "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
     "url": "https://doi.org/10.1038/s42256-026-01338-1"
+  },
+  "doi:10.1038/s42256-026-01350-5": {
+    "doi": "https://doi.org/10.1038/s42256-026-01350-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Cumulative agentic skill creation through autonomous development and evolution",
+    "url": "https://doi.org/10.1038/s42256-026-01350-5"
   },
   "doi:10.1038/s43588-026-01030-9": {
     "doi": "https://doi.org/10.1038/s43588-026-01030-9",
@@ -1896,6 +2022,20 @@
     "title": "53BP1 as a cofactor in the activation of the p53-family transcriptional program: A correlative multimodal microscopy approach",
     "url": "https://doi.org/10.1126/sciadv.aeh6993"
   },
+  "doi:10.1126/sciadv.aei4247": {
+    "doi": "https://doi.org/10.1126/sciadv.aei4247",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices",
+    "url": "https://doi.org/10.1126/sciadv.aei4247"
+  },
+  "doi:10.1126/sciadv.aei8903": {
+    "doi": "https://doi.org/10.1126/sciadv.aei8903",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue",
+    "url": "https://doi.org/10.1126/sciadv.aei8903"
+  },
   "doi:10.1126/sciadv.aei8980": {
     "doi": "https://doi.org/10.1126/sciadv.aei8980",
     "sent_date": "2026-12-18",
@@ -1923,6 +2063,13 @@
     "source": "openalex",
     "title": "Multiscale and multimodal connectomes of the mouse brain",
     "url": "https://doi.org/10.1126/sciadv.aej6508"
+  },
+  "doi:10.1126/sciadv.aek0631": {
+    "doi": "https://doi.org/10.1126/sciadv.aek0631",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues",
+    "url": "https://doi.org/10.1126/sciadv.aek0631"
   },
   "doi:10.1145/3690624.3709242": {
     "doi": "10.1145/3690624.3709242",
@@ -2336,6 +2483,13 @@
     "source": "openalex",
     "title": "Identifying cross-species communication with XenoComm",
     "url": "https://doi.org/10.1186/s13059-026-04381-8"
+  },
+  "doi:10.1186/s13059-026-04389-0": {
+    "doi": "https://doi.org/10.1186/s13059-026-04389-0",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Multimodal analysis of IBD patients coupled with machine learning identifies novel immunometabolism therapeutic targets",
+    "url": "https://doi.org/10.1186/s13059-026-04389-0"
   },
   "doi:10.1186/s13073-026-01688-w": {
     "doi": "https://doi.org/10.1186/s13073-026-01688-w",
@@ -3918,6 +4072,13 @@
     "source": "arxiv",
     "title": "AdaVSkip: Adaptive Visual Token Skipping Across Layers For Efficient MLLMs Inference",
     "url": "http://arxiv.org/abs/2609.15131v1"
+  },
+  "title:addendumil1r1cancerassociatedfibroblastsdrivetumordevelopmentandimmunosuppressionincolorectalcancer": {
+    "doi": "https://doi.org/10.1038/s41467-026-79138-9",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Addendum: IL1R1+ cancer-associated fibroblasts drive tumor development and immunosuppression in colorectal cancer",
+    "url": "https://doi.org/10.1038/s41467-026-79138-9"
   },
   "title:addinglayersofinformationtoscrnaseqdatausingpretrainedlanguagemodels": {
     "doi": "https://doi.org/10.1186/s13059-026-04353-y",
@@ -6326,6 +6487,13 @@
     "source": "acl_anthology",
     "title": "Bayesian Active Learning with Gaussian Processes Guided by LLM Relevance Scoring for Dense Passage Retrieval",
     "url": "https://aclanthology.org/2026.findings-acl.481/"
+  },
+  "title:bayesiancalibrationofconditionawareenzymekineticpriorsyieldspatientspecificeffectivetumorkinetics": {
+    "doi": "https://doi.org/10.1002/advs.79273",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Bayesian Calibration of Condition‐Aware Enzyme Kinetic Priors Yields Patient‐Specific Effective Tumor Kinetics",
+    "url": "https://doi.org/10.1002/advs.79273"
   },
   "title:bayesiangraphicalmemoryforactiveevidenceretrievalinlargelanguagemodels": {
     "doi": null,
@@ -10849,6 +11017,13 @@
     "title": "CuMA: Aligning LLMs with Sparse Cultural Values via Demographic-Aware Mixture of Adapters",
     "url": "https://aclanthology.org/2026.acl-long.1265/"
   },
+  "title:cumulativeagenticskillcreationthroughautonomousdevelopmentandevolution": {
+    "doi": "https://doi.org/10.1038/s42256-026-01350-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Cumulative agentic skill creation through autonomous development and evolution",
+    "url": "https://doi.org/10.1038/s42256-026-01350-5"
+  },
   "title:cunseenweaksignaldetectionindynamictemporalknowledgegraphsviallmreasoning": {
     "doi": null,
     "sent_date": "2026-08-28",
@@ -11786,6 +11961,13 @@
     "source": "openalex",
     "title": "Developmentally Informed Cell‐State Heterogeneity Reveals Targetable Cell‐State Plasticity in Multiple Myeloma",
     "url": "https://doi.org/10.1002/advs.78396"
+  },
+  "title:developmentalprogrammingofasynchronousreplicationtimingorchestratesautosomalmonoallelicchoices": {
+    "doi": "https://doi.org/10.1126/sciadv.aei4247",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices",
+    "url": "https://doi.org/10.1126/sciadv.aei4247"
   },
   "title:developmentofauniversalimagingphenomeusingshapeappearanceandmotionsamfeaturesandthesamphenotypeobservationtoolspot": {
     "doi": "https://doi.org/10.1038/s41467-026-75505-8",
@@ -13145,6 +13327,13 @@
     "title": "Dynamic visualization of cell adhesion molecule interactions using reversible split-HaloTag labeling in living cells",
     "url": "https://doi.org/10.1038/s42003-026-11165-0"
   },
+  "title:dynastseqenablestranscriptomewideprofilingofspatiotemporaldynamicsofgeneexpressionintissues": {
+    "doi": "https://doi.org/10.1126/sciadv.aek0631",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues",
+    "url": "https://doi.org/10.1126/sciadv.aek0631"
+  },
   "title:dysregulationofhippoandwntsignalinginleydigcelltumorsanintegratedspatialtranscriptomicsandmicroproteomicsstudy": {
     "doi": "https://doi.org/10.1002/advs.79029",
     "sent_date": "2026-12-03",
@@ -14285,6 +14474,13 @@
     "source": "acl_anthology",
     "title": "EvoHyper: Evolving Hypergraph Topologies for Unified Collaboration in Multi-Agent Communication",
     "url": "https://aclanthology.org/2026.findings-acl.1258/"
+  },
+  "title:evokeaguidingtoolfortheselectionofmethodstoprepareextracellularvesiclesfromhumanbiofluids": {
+    "doi": "https://doi.org/10.1038/s41592-026-03300-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids",
+    "url": "https://doi.org/10.1038/s41592-026-03300-w"
   },
   "title:evolutionarysearchforautomateddesignofuncertaintyquantificationmethods": {
     "doi": null,
@@ -18521,6 +18717,13 @@
     "title": "Historical Anchors for Scientific Forecasting on Human-Aware Knowledge Graphs",
     "url": "http://arxiv.org/abs/2610.14023v1"
   },
+  "title:historyawaretextrepresentationsforpolymerpropertypredictionfromliteraturederivedrecords": {
+    "doi": "https://doi.org/10.1038/s41467-026-81103-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "History-aware text representations for polymer property prediction from literature-derived records",
+    "url": "https://doi.org/10.1038/s41467-026-81103-5"
+  },
   "title:histotxearlyfusionofheimagesandspatialtranscriptomicsatvaryingspatialtranscriptomicsresolutionwithselfsupervisedlearning": {
     "doi": null,
     "sent_date": "2026-11-04",
@@ -20656,6 +20859,13 @@
     "title": "Large-Scale Multimodal Knowledge Graph about Classical Chinese Poetry: Fine-grained Method and Comprehensive Evaluation",
     "url": "https://aclanthology.org/2026.findings-acl.720/"
   },
+  "title:largescalesinglecelllongreadgenomicsenableshighresolutionmicrobiomeprofiling": {
+    "doi": "https://doi.org/10.1038/s41592-026-03360-y",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling",
+    "url": "https://doi.org/10.1038/s41592-026-03360-y"
+  },
   "title:largescaletrainingdataattributionformusicgenerativemodelsviaunlearning": {
     "doi": null,
     "sent_date": "2026-11-28",
@@ -22364,6 +22574,13 @@
     "title": "Losing our Tail, Again: (Un)Natural Selection & Multilingual LLMs",
     "url": "https://aclanthology.org/2026.acl-long.532/"
   },
+  "title:lossofpanethcellcontactstartsawntdifferentiationtimerinintestinalcrypts": {
+    "doi": "https://doi.org/10.1038/s41467-026-80220-5",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Loss of Paneth cell contact starts a WNT differentiation timer in intestinal crypts",
+    "url": "https://doi.org/10.1038/s41467-026-80220-5"
+  },
   "title:lostindecompositionanalyzingandmitigatingthelimitationsoflongcontextmethodsviacontextdependency": {
     "doi": null,
     "sent_date": "2026-07-04",
@@ -22517,6 +22734,13 @@
     "source": "arxiv",
     "title": "MACE: Memory-Agent Co-Evolution with Adaptive Memory Graphs for Multi-Agent Systems",
     "url": "http://arxiv.org/abs/2609.21533v1"
+  },
+  "title:machinelearningguidedspatialomicsfortissuescalediscoveryofcelltypespecificarchitectures": {
+    "doi": "https://doi.org/10.1038/s41467-026-81144-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+    "url": "https://doi.org/10.1038/s41467-026-81144-w"
   },
   "title:macoirleveragingsemanticsearchindexandgenerativemodelsforontologydrivenbiomedicalconceptrecognition": {
     "doi": null,
@@ -23834,6 +24058,13 @@
     "title": "Mitigating Selection Bias in Large Language Models via Permutation-Aware GRPO",
     "url": "https://aclanthology.org/2026.acl-long.1621/"
   },
+  "title:mitochondrialdnatransferasadriveroftumorplasticityandheterogeneity": {
+    "doi": "https://doi.org/10.1038/s41467-026-80237-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Mitochondrial DNA transfer as a driver of tumor plasticity and heterogeneity",
+    "url": "https://doi.org/10.1038/s41467-026-80237-w"
+  },
   "title:mixcitakernelbasedlocalpolynomialdebiasedtestforconditionalindependenceonmixedtypedata": {
     "doi": null,
     "sent_date": "2026-07-16",
@@ -24737,6 +24968,13 @@
     "title": "Multi-Constraint State Tracking with Negation: A Diagnostic Benchmark for LLM World Modeling",
     "url": "https://aclanthology.org/2026.acl-srw.119/"
   },
+  "title:multidimensionalsinglecelltranscriptomicprofilingofuterineleiomyosarcomasrevealsdistincttumorstateswithinferredtherapeuticvulnerabilities": {
+    "doi": "https://doi.org/10.1038/s41467-026-80475-y",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Multidimensional single-cell transcriptomic profiling of uterine leiomyosarcomas reveals distinct tumor states with inferred therapeutic vulnerabilities",
+    "url": "https://doi.org/10.1038/s41467-026-80475-y"
+  },
   "title:multidrafterspeculativedecodingwithalignmentfeedback": {
     "doi": null,
     "sent_date": "2026-07-05",
@@ -24848,6 +25086,13 @@
     "source": "acl_anthology",
     "title": "Multi-LLM Collaborative Search for Complex Problem Solving",
     "url": "https://aclanthology.org/2026.findings-acl.2115/"
+  },
+  "title:multimodalanalysisofibdpatientscoupledwithmachinelearningidentifiesnovelimmunometabolismtherapeutictargets": {
+    "doi": "https://doi.org/10.1186/s13059-026-04389-0",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Multimodal analysis of IBD patients coupled with machine learning identifies novel immunometabolism therapeutic targets",
+    "url": "https://doi.org/10.1186/s13059-026-04389-0"
   },
   "title:multimodalcausalreasoningbenchmarkchallengingmultimodallargelanguagemodelstodiscerncausallinksacrossmodalities": {
     "doi": null,
@@ -28804,6 +29049,13 @@
     "title": "ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning",
     "url": "https://aclanthology.org/2026.findings-acl.1872/"
   },
+  "title:reflexmassivelyscalablesinglecellimmunerepertoireandmultiomicprofiling": {
+    "doi": "https://doi.org/10.1038/s41592-026-03326-0",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling",
+    "url": "https://doi.org/10.1038/s41592-026-03326-0"
+  },
   "title:reflreflectivefeedbacklearningforhallucinationdetectionoflargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-11-02",
@@ -30918,6 +31170,13 @@
     "title": "Scraping with Jev: hybrid web extraction with structured decisions",
     "url": "http://arxiv.org/abs/2612.23053v1"
   },
+  "title:screeninghospitaldischargeletterswithscalablenaturallanguageprocessingflagspotentiallyinappropriatedischargeantibioticprescriptionsforreview": {
+    "doi": "https://doi.org/10.1038/s41467-026-80019-4",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review",
+    "url": "https://doi.org/10.1038/s41467-026-80019-4"
+  },
   "title:screenshotafoundationmodelforfewshotcombinationdrugscreening": {
     "doi": null,
     "sent_date": "2026-08-14",
@@ -31078,6 +31337,13 @@
     "source": "acl_anthology",
     "title": "SEA: Supervised Embedding Alignment for Token-Level Visual-Textual Integration in MLLMs",
     "url": "https://aclanthology.org/2025.emnlp-main.55/"
+  },
+  "title:secondlanguageproficiencymodulateslayerandregiondependentalignmentbetweenbrainactivityandlargelanguagemodels": {
+    "doi": "https://doi.org/10.1038/s42003-026-11645-3",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Second language proficiency modulates layer and region-dependent alignment between brain activity and large language models",
+    "url": "https://doi.org/10.1038/s42003-026-11645-3"
   },
   "title:securegatelearningwhentorevealpiisafelyviatokengateddualadaptersforfederatedllms": {
     "doi": null,
@@ -31351,6 +31617,13 @@
     "source": "arxiv",
     "title": "Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models",
     "url": "http://arxiv.org/abs/2607.13395v1"
+  },
+  "title:selforganizedneuralintegratorsinnoisyspikingnetworks": {
+    "doi": "https://doi.org/10.1038/s41467-026-79857-z",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Self-organized neural integrators in noisy spiking networks",
+    "url": "https://doi.org/10.1038/s41467-026-79857-z"
   },
   "title:selfpromptingandcrossmodelconsensusenablereproducibledataextractionfromscientificliteraturewithlargelanguagemodels": {
     "doi": null,
@@ -31695,6 +31968,13 @@
     "title": "SetCommit: Coordinated Token Commitments for Few-Step Diffusion Language Model Decoding",
     "url": "http://arxiv.org/abs/2610.31120v1"
   },
+  "title:sexdimorphicfinemappingwithsummarystatisticsingenomewideassociationstudies": {
+    "doi": "https://doi.org/10.1038/s41467-026-79257-3",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies",
+    "url": "https://doi.org/10.1038/s41467-026-79257-3"
+  },
   "title:sftmixelevatinglanguagemodelinstructiontuningwithmixuprecipe": {
     "doi": null,
     "sent_date": "2026-10-19",
@@ -32024,12 +32304,26 @@
     "title": "Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease",
     "url": "https://doi.org/10.1038/s41467-026-77651-5"
   },
+  "title:singlecellmultiomicsrevealskeynodesandcisregulatoryelementsspecifyingzebrafisheyedomains": {
+    "doi": "https://doi.org/10.1038/s41467-026-80101-x",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
+    "url": "https://doi.org/10.1038/s41467-026-80101-x"
+  },
   "title:singlecellmultiomicwholegenomesequencingandchromatinaccessibilityprofilingrevealsgenomeepigenomecoevolutionincolorectalcancer": {
     "doi": "https://doi.org/10.1038/s41467-026-79469-7",
     "sent_date": "2026-12-12",
     "source": "openalex",
     "title": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer",
     "url": "https://doi.org/10.1038/s41467-026-79469-7"
+  },
+  "title:singlecelltranscriptomicsrevealsmaladaptiveimmunovascularremodelinginresponsetometabolicstressinadiposetissue": {
+    "doi": "https://doi.org/10.1126/sciadv.aei8903",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue",
+    "url": "https://doi.org/10.1126/sciadv.aei8903"
   },
   "title:singlenucleusproteomicsrevealsproteinsregulatinglpsinducednucleocytoplasmictransportinmacrophages": {
     "doi": "https://doi.org/10.1186/s13059-026-04367-6",
@@ -32667,6 +32961,13 @@
     "source": "arxiv",
     "title": "Spatiotemporal Graph Contrastive Learning with Dual-Graph Regularized Sparse Canonical Correlation Analysis for Longitudinal Imaging-Multi-Omics Integration in Early Mild Cognitive Impairment",
     "url": "http://arxiv.org/abs/2611.38058v1"
+  },
+  "title:spatiotemporalmultiomicatlasofpigtestisdefinesmolecularbasisofmammalianspermatogenesisandmalefertility": {
+    "doi": "https://doi.org/10.1038/s41467-026-80485-w",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Spatiotemporal multi-omic atlas of pig testis defines molecular basis of mammalian spermatogenesis and male fertility",
+    "url": "https://doi.org/10.1038/s41467-026-80485-w"
   },
   "title:spdfaithbenchdiagnosingandimprovingfaithfulnessinchainofthoughtformultimodallargelanguagemodels": {
     "doi": null,
@@ -35369,6 +35670,13 @@
     "source": "arxiv",
     "title": "Toward a Unified Statistical Theory of Unsupervised Pretraining and Supervised Neural Knowledge Graph Learning",
     "url": "http://arxiv.org/abs/2607.26346v1"
+  },
+  "title:towardaunifiedtheoryofvaultfunction": {
+    "doi": "https://doi.org/10.1038/s41467-026-81176-2",
+    "sent_date": "2026-12-20",
+    "source": "openalex",
+    "title": "Toward a unified theory of vault function",
+    "url": "https://doi.org/10.1038/s41467-026-81176-2"
   },
   "title:towardautoresearchminingfalsifiableresearchideasfrompaperknowledgegraphswithcategoricalstructure": {
     "doi": null,
