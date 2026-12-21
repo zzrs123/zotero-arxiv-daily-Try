@@ -1924,6 +1924,13 @@
     "title": "Reasoning Language Models: A Blueprint",
     "url": "https://doi.org/10.1109/tpami.2026.3763604"
   },
+  "doi:10.1109/tpami.2026.3765071": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3765071",
+    "sent_date": "2026-12-21",
+    "source": "openalex",
+    "title": "RAP++: High-Resolution Image Perception Meets Visual Retrieval-Augmented Generation",
+    "url": "https://doi.org/10.1109/tpami.2026.3765071"
+  },
   "doi:10.1109/tse.2026.3717765": {
     "doi": "10.1109/TSE.2026.3717765",
     "sent_date": "2026-12-05",
@@ -28537,6 +28544,13 @@
     "source": "acl_anthology",
     "title": "RanLoRA: Residual-aware Nonlinear Low-Rank Adaptation",
     "url": "https://aclanthology.org/2026.findings-acl.852/"
+  },
+  "title:raphighresolutionimageperceptionmeetsvisualretrievalaugmentedgeneration": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3765071",
+    "sent_date": "2026-12-21",
+    "source": "openalex",
+    "title": "RAP++: High-Resolution Image Perception Meets Visual Retrieval-Augmented Generation",
+    "url": "https://doi.org/10.1109/tpami.2026.3765071"
   },
   "title:rapidhowtodistillmodelsindomainfast": {
     "doi": null,
