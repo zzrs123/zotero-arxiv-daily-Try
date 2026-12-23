@@ -377,6 +377,13 @@
     "title": "DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation",
     "url": "http://arxiv.org/abs/2611.32513v1"
   },
+  "title:distributedclearingofelectricaircraftchargingunderpllsynchronizationconstraints": {
+    "doi": null,
+    "sent_date": "2026-12-23",
+    "source": "arxiv",
+    "title": "Distributed Clearing of Electric Aircraft Charging Under PLL Synchronization Constraints",
+    "url": "http://arxiv.org/abs/2612.36269v1"
+  },
   "title:dkvlmgeometryaspositionforspatialreasoninginvisionlanguagemodels": {
     "doi": null,
     "sent_date": "2026-10-17",
@@ -468,6 +475,13 @@
     "title": "Editing Large Language Models with Geometry-Aware Regularization",
     "url": "http://arxiv.org/abs/2611.06185v1"
   },
+  "title:emergentcommunicationtopologiesfromlocalreasoningrefinementsinmultiagentsystems": {
+    "doi": null,
+    "sent_date": "2026-12-23",
+    "source": "arxiv",
+    "title": "Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems",
+    "url": "http://arxiv.org/abs/2612.34994v1"
+  },
   "title:equilibriumtrainingofenergybasedmodelswithparalleltrajectorytempering": {
     "doi": null,
     "sent_date": "2026-07-30",
@@ -551,6 +565,13 @@
     "source": "arxiv",
     "title": "FedTopo: Relation-Level Topology Sharing for Model-Heterogeneous Federated Learning",
     "url": "http://arxiv.org/abs/2607.26801v1"
+  },
+  "title:flightawarepricingforvoltagestabilitymarginsupportinlowaltitudeaircraftchargingnetworks": {
+    "doi": null,
+    "sent_date": "2026-12-23",
+    "source": "arxiv",
+    "title": "Flight-Aware Pricing for Voltage Stability Margin Support in Low-Altitude Aircraft Charging Networks",
+    "url": "http://arxiv.org/abs/2612.36236v1"
   },
   "title:flowonceactmanytowardszerostepflowpoliciesforrobotmanipulation": {
     "doi": null,
@@ -698,6 +719,13 @@
     "source": "arxiv",
     "title": "HOPE: Heterophily-Aware Open-Set Node Classification with Pseudo-Extrapolation",
     "url": "http://arxiv.org/abs/2609.08685v1"
+  },
+  "title:hydrodynamicsawaresimtorealdirectthrustercontrolforunderwaterrobotsundercoupledmotionandflowdisturbances": {
+    "doi": null,
+    "sent_date": "2026-12-23",
+    "source": "arxiv",
+    "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+    "url": "http://arxiv.org/abs/2612.36147v1"
   },
   "title:hypergraphbasedmultimodalretrievalaugmentedgenerationwithincrementalrefinement": {
     "doi": null,
@@ -1020,6 +1048,13 @@
     "source": "arxiv",
     "title": "Position Anchor Tuning: Towards Efficient Adaptation of Pre-Trained Point Cloud Transformers",
     "url": "http://arxiv.org/abs/2609.18056v1"
+  },
+  "title:programmablequantumalternatingminimizationcircuitsformultiplelearningobjectives": {
+    "doi": null,
+    "sent_date": "2026-12-23",
+    "source": "arxiv",
+    "title": "Programmable quantum alternating minimization circuits for multiple learning objectives",
+    "url": "http://arxiv.org/abs/2612.36330v1"
   },
   "title:proteocraftproteindesignasproposalverificationsearch": {
     "doi": null,
