@@ -76,6 +76,13 @@
     "title": "Algebraic Subgraph Counting",
     "url": "http://arxiv.org/abs/2606.29128v1"
   },
+  "title:amplificationandselfoscillationofsurfaceacousticwavesdrivenbyantimagnons": {
+    "doi": null,
+    "sent_date": "2026-12-25",
+    "source": "arxiv",
+    "title": "Amplification and self-oscillation of surface acoustic waves driven by antimagnons",
+    "url": "http://arxiv.org/abs/2612.38968v1"
+  },
   "title:anatomyguidedresidualmotiondiffusionforcontrollable4dcardiacmrisynthesis": {
     "doi": null,
     "sent_date": "2026-06-26",
@@ -797,6 +804,13 @@
     "title": "JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion",
     "url": "http://arxiv.org/abs/2608.03974v1"
   },
+  "title:kmatricesforopenintegrablespin12chains": {
+    "doi": null,
+    "sent_date": "2026-12-25",
+    "source": "arxiv",
+    "title": "$K$-matrices for Open Integrable Spin-$1/2$ Chains",
+    "url": "http://arxiv.org/abs/2612.39039v1"
+  },
   "title:lamplanguagealignedmultiintentparalleldecodingofsemanticidsforgenerativerecommendation": {
     "doi": null,
     "sent_date": "2026-12-01",
@@ -845,6 +859,13 @@
     "source": "arxiv",
     "title": "Logit Averaging During Training Sets a New State of the Art for Non-Invasive Speech BCI",
     "url": "http://arxiv.org/abs/2610.26347v1"
+  },
+  "title:magnetcacheawarepushpullschedulingforserverlessinferenceservices": {
+    "doi": null,
+    "sent_date": "2026-12-25",
+    "source": "arxiv",
+    "title": "Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services",
+    "url": "http://arxiv.org/abs/2612.39965v1"
   },
   "title:magnetoelectricexchangespringforspinwavelogicwithultralowenergyconsumption": {
     "doi": null,
@@ -1076,6 +1097,13 @@
     "source": "arxiv",
     "title": "Query Complexity of Densest Sub(hyper)graph Problems",
     "url": "http://arxiv.org/abs/2610.17581v1"
+  },
+  "title:radiologypathologyfusionformultitaskgliomacharacterization": {
+    "doi": null,
+    "sent_date": "2026-12-25",
+    "source": "arxiv",
+    "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+    "url": "http://arxiv.org/abs/2612.39023v1"
   },
   "title:registrationgroundedspectralfusionforunregisteredwlinbiendoscopiclesionsegmentation": {
     "doi": null,
@@ -1496,6 +1524,13 @@
     "source": "arxiv",
     "title": "When Safety Certificates Become Attack Guides: Visual Attacks on Perception-Based Controllers",
     "url": "http://arxiv.org/abs/2612.01619v1"
+  },
+  "title:whenshouldgenesemanticscorrectgraphbasedperturbationpredictions": {
+    "doi": null,
+    "sent_date": "2026-12-25",
+    "source": "arxiv",
+    "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+    "url": "http://arxiv.org/abs/2612.38866v1"
   },
   "title:wheredoestimbrehidelocalizingspeakerinformationinspeechsignals": {
     "doi": null,
