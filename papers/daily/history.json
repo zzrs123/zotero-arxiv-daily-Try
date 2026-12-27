@@ -286,6 +286,27 @@
     "title": "Study Provenance and Evaluation Sensitivity in Single‐Cell Foundation Model Benchmarks",
     "url": "https://doi.org/10.1002/advs.79375"
   },
+  "doi:10.1002/advs.79376": {
+    "doi": "https://doi.org/10.1002/advs.79376",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Sodium Alginate/Oxidized Bacterial Cellulose Hydrogel‐Enabled Delivery of ICI‐Responsive IRF8 + ADGRG1 + CD8 + T Cells Enhances Antitumor Immunity",
+    "url": "https://doi.org/10.1002/advs.79376"
+  },
+  "doi:10.1002/advs.79377": {
+    "doi": "https://doi.org/10.1002/advs.79377",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection",
+    "url": "https://doi.org/10.1002/advs.79377"
+  },
+  "doi:10.1002/advs.79466": {
+    "doi": "https://doi.org/10.1002/advs.79466",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Attraction Basin‐Based Consistency Generative Model Redefines Chemical Space Exploration in Target‐Specific Drug Discovery",
+    "url": "https://doi.org/10.1002/advs.79466"
+  },
   "doi:10.1002/aisy.70486": {
     "doi": "10.1002/aisy.70486",
     "sent_date": "2026-09-16",
@@ -979,6 +1000,13 @@
     "title": "Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow",
     "url": "https://doi.org/10.1038/s41467-026-79323-w"
   },
+  "doi:10.1038/s41467-026-79343-6": {
+    "doi": "https://doi.org/10.1038/s41467-026-79343-6",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+    "url": "https://doi.org/10.1038/s41467-026-79343-6"
+  },
   "doi:10.1038/s41467-026-79392-x": {
     "doi": "https://doi.org/10.1038/s41467-026-79392-x",
     "sent_date": "2026-11-22",
@@ -1084,6 +1112,13 @@
     "title": "Emergent directedness in social contagion",
     "url": "https://doi.org/10.1038/s41467-026-79967-8"
   },
+  "doi:10.1038/s41467-026-79975-8": {
+    "doi": "https://doi.org/10.1038/s41467-026-79975-8",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "The REFLEX system enables in vivo identification of perivascular angiogenic monocytes/macrophages in the heart",
+    "url": "https://doi.org/10.1038/s41467-026-79975-8"
+  },
   "doi:10.1038/s41467-026-80019-4": {
     "doi": "https://doi.org/10.1038/s41467-026-80019-4",
     "sent_date": "2026-12-20",
@@ -1111,6 +1146,13 @@
     "source": "openalex",
     "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
     "url": "https://doi.org/10.1038/s41467-026-80101-x"
+  },
+  "doi:10.1038/s41467-026-80200-9": {
+    "doi": "https://doi.org/10.1038/s41467-026-80200-9",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Reconciling safety and utility in scientific question answering with large language models",
+    "url": "https://doi.org/10.1038/s41467-026-80200-9"
   },
   "doi:10.1038/s41467-026-80211-6": {
     "doi": "https://doi.org/10.1038/s41467-026-80211-6",
@@ -1140,6 +1182,13 @@
     "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
     "url": "https://doi.org/10.1038/s41467-026-80303-3"
   },
+  "doi:10.1038/s41467-026-80306-0": {
+    "doi": "https://doi.org/10.1038/s41467-026-80306-0",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
+    "url": "https://doi.org/10.1038/s41467-026-80306-0"
+  },
   "doi:10.1038/s41467-026-80475-y": {
     "doi": "https://doi.org/10.1038/s41467-026-80475-y",
     "sent_date": "2026-12-20",
@@ -1160,6 +1209,13 @@
     "source": "openalex",
     "title": "Accurate tiling of spatial single-cell data with Tessera",
     "url": "https://doi.org/10.1038/s41467-026-80509-5"
+  },
+  "doi:10.1038/s41467-026-80768-2": {
+    "doi": "https://doi.org/10.1038/s41467-026-80768-2",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "SimMOF: AI agent for automated MOF simulations",
+    "url": "https://doi.org/10.1038/s41467-026-80768-2"
   },
   "doi:10.1038/s41467-026-80769-1": {
     "doi": "https://doi.org/10.1038/s41467-026-80769-1",
@@ -1552,6 +1608,13 @@
     "source": "openalex",
     "title": "Second language proficiency modulates layer and region-dependent alignment between brain activity and large language models",
     "url": "https://doi.org/10.1038/s42003-026-11645-3"
+  },
+  "doi:10.1038/s42003-026-11666-y": {
+    "doi": "https://doi.org/10.1038/s42003-026-11666-y",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Single-cell transcriptomics reveals distinct corticosterone-induced changes in cortical glia and excitatory neurons in mice",
+    "url": "https://doi.org/10.1038/s42003-026-11666-y"
   },
   "doi:10.1038/s42256-026-01254-4": {
     "doi": "https://doi.org/10.1038/s42256-026-01254-4",
@@ -1987,12 +2050,26 @@
     "title": "RAP++: High-Resolution Image Perception Meets Visual Retrieval-Augmented Generation",
     "url": "https://doi.org/10.1109/tpami.2026.3765071"
   },
+  "doi:10.1109/tpami.2026.3766066": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3766066",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion",
+    "url": "https://doi.org/10.1109/tpami.2026.3766066"
+  },
   "doi:10.1109/tpami.2026.3766086": {
     "doi": "https://doi.org/10.1109/tpami.2026.3766086",
     "sent_date": "2026-12-25",
     "source": "openalex",
     "title": "See the Text: From Text Tokenization to Input-Side Visual Reading",
     "url": "https://doi.org/10.1109/tpami.2026.3766086"
+  },
+  "doi:10.1109/tpami.2026.3766260": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3766260",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+    "url": "https://doi.org/10.1109/tpami.2026.3766260"
   },
   "doi:10.1109/tpami.2026.3766770": {
     "doi": "https://doi.org/10.1109/tpami.2026.3766770",
@@ -2007,6 +2084,13 @@
     "source": "openalex",
     "title": "Hidden Human-Like Nature of Machine-Generated Texts: Theory and Detection Enhancement",
     "url": "https://doi.org/10.1109/tpami.2026.3766972"
+  },
+  "doi:10.1109/tpami.2026.3767665": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3767665",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+    "url": "https://doi.org/10.1109/tpami.2026.3767665"
   },
   "doi:10.1109/tse.2026.3717765": {
     "doi": "10.1109/TSE.2026.3717765",
@@ -4724,6 +4808,13 @@
     "title": "A Herd of Language Models Makes a Better Zero-shot Annotator for Clinical Named Entity Recognition",
     "url": "https://aclanthology.org/2026.findings-acl.599/"
   },
+  "title:ahumanfetalfemalereproductivetractatlasrevealscentralrolesofmesenchymalsignalingduringorganogenesis": {
+    "doi": "https://doi.org/10.1038/s41467-026-80306-0",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
+    "url": "https://doi.org/10.1038/s41467-026-80306-0"
+  },
   "title:ahybridcomputationalintelligenceframeworkforscrnaseqimputationintegratingscrecoverandrandomforests": {
     "doi": null,
     "sent_date": "2026-09-22",
@@ -6166,6 +6257,13 @@
     "title": "Attn-GS: Attention-Guided Context Compression for Efficient Personalized LLMs",
     "url": "https://aclanthology.org/2026.acl-long.1663/"
   },
+  "title:attractionbasinbasedconsistencygenerativemodelredefineschemicalspaceexplorationintargetspecificdrugdiscovery": {
+    "doi": "https://doi.org/10.1002/advs.79466",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Attraction Basin‐Based Consistency Generative Model Redefines Chemical Space Exploration in Target‐Specific Drug Discovery",
+    "url": "https://doi.org/10.1002/advs.79466"
+  },
   "title:attributesshouldcomefromimagesnotclassnamesdistributionconditionedattributeselectionforvisionlanguagemodels": {
     "doi": null,
     "sent_date": "2026-07-23",
@@ -6991,6 +7089,13 @@
     "source": "acl_anthology",
     "title": "Beyond Fully Random Masking: Attention-Guided Denoising and Optimization for Diffusion Language Models",
     "url": "https://aclanthology.org/2026.acl-long.2060/"
+  },
+  "title:beyondfusionselfalignedlatentdiffusionforcalibrationfreeinfraredsuperresolutionandinfraredvisiblefusion": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3766066",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion",
+    "url": "https://doi.org/10.1109/tpami.2026.3766066"
   },
   "title:beyondgenereconstructionlearningcellrepresentationsthroughcomplementarytranscriptomicviews": {
     "doi": null,
@@ -15434,6 +15539,13 @@
     "title": "FastCNV: fast and accurate copy number variation prediction from high-definition spatial transcriptomics and scRNA-seq data",
     "url": "https://doi.org/10.1186/s13073-026-01731-w"
   },
+  "title:fastcognavefficientcognitiveprocessmodelingforobjectgoalnavigationwithllms": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3766260",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+    "url": "https://doi.org/10.1109/tpami.2026.3766260"
+  },
   "title:fastdecodingdiffusionlanguagemodelsviaprogressawareconfidenceschedules": {
     "doi": null,
     "sent_date": "2026-07-27",
@@ -17330,6 +17442,13 @@
     "source": "arxiv",
     "title": "Generative Augmentation of Raman Spectra for Glioma Classification",
     "url": "http://arxiv.org/abs/2607.10196v1"
+  },
+  "title:generativediffusionmodelingforphaserecognitionandpredictioninendoscopicsubmucosaldissection": {
+    "doi": "https://doi.org/10.1002/advs.79377",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection",
+    "url": "https://doi.org/10.1002/advs.79377"
   },
   "title:generativediffusionmodelsofstochasticgraphsignals": {
     "doi": null,
@@ -21699,6 +21818,13 @@
     "title": "Learning Across Temporal Graph Representation Silos",
     "url": "http://arxiv.org/abs/2610.19576v1"
   },
+  "title:learningactionmanifoldwithmultiviewlatentpriorsforroboticmanipulation": {
+    "doi": "https://doi.org/10.1109/tpami.2026.3767665",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+    "url": "https://doi.org/10.1109/tpami.2026.3767665"
+  },
   "title:learningapriordatafittednetworkforgraphfoundationmodelsviastructuralcausalmodelpriors": {
     "doi": null,
     "sent_date": "2026-10-31",
@@ -25366,6 +25492,13 @@
     "source": "arxiv",
     "title": "Morpheus.AI: agents autonomously generate, execute and refine virtual tissue models",
     "url": "http://arxiv.org/abs/2611.05413v1"
+  },
+  "title:morphologicalmolecularandbehavioralcharacterizationofaganglionlikeoralnerveringintheseaanemonenematostellavectensis": {
+    "doi": "https://doi.org/10.1038/s41467-026-79343-6",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+    "url": "https://doi.org/10.1038/s41467-026-79343-6"
   },
   "title:morphologysignalinwholeslideimagefoundationmodelscanautomaticallytriageslides": {
     "doi": null,
@@ -29735,6 +29868,13 @@
     "title": "Recommendation system-inspired learning of crossmodal interaction patterns between chromatin accessibility and gene expression",
     "url": "https://doi.org/10.1038/s41467-026-78646-y"
   },
+  "title:reconcilingsafetyandutilityinscientificquestionansweringwithlargelanguagemodels": {
+    "doi": "https://doi.org/10.1038/s41467-026-80200-9",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Reconciling safety and utility in scientific question answering with large language models",
+    "url": "https://doi.org/10.1038/s41467-026-80200-9"
+  },
   "title:reconstructingllmlineagetreesviafinetuningpathinference": {
     "doi": null,
     "sent_date": "2026-11-10",
@@ -33165,6 +33305,13 @@
     "title": "Similar Predictive Fit but Different Latent Dynamics: Characterizing Learned Dynamical Structure in Personalized Models of Brain Disorders",
     "url": "http://arxiv.org/abs/2610.10850v1"
   },
+  "title:simmofaiagentforautomatedmofsimulations": {
+    "doi": "https://doi.org/10.1038/s41467-026-80768-2",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "SimMOF: AI agent for automated MOF simulations",
+    "url": "https://doi.org/10.1038/s41467-026-80768-2"
+  },
   "title:simpleocrrenderingvisualquestionstoteachmllmstoread": {
     "doi": null,
     "sent_date": "2026-09-07",
@@ -33241,6 +33388,13 @@
     "source": "openalex",
     "title": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer",
     "url": "https://doi.org/10.1038/s41467-026-79469-7"
+  },
+  "title:singlecelltranscriptomicsrevealsdistinctcorticosteroneinducedchangesincorticalgliaandexcitatoryneuronsinmice": {
+    "doi": "https://doi.org/10.1038/s42003-026-11666-y",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Single-cell transcriptomics reveals distinct corticosterone-induced changes in cortical glia and excitatory neurons in mice",
+    "url": "https://doi.org/10.1038/s42003-026-11666-y"
   },
   "title:singlecelltranscriptomicsrevealsmaladaptiveimmunovascularremodelinginresponsetometabolicstressinadiposetissue": {
     "doi": "https://doi.org/10.1126/sciadv.aei8903",
@@ -33465,6 +33619,13 @@
     "source": "acl_anthology",
     "title": "SocraticKG: Knowledge Graph Construction via QA-Driven Fact Extraction",
     "url": "https://aclanthology.org/2026.findings-acl.1951/"
+  },
+  "title:sodiumalginateoxidizedbacterialcellulosehydrogelenableddeliveryoficiresponsiveirf8adgrg1cd8tcellsenhancesantitumorimmunity": {
+    "doi": "https://doi.org/10.1002/advs.79376",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "Sodium Alginate/Oxidized Bacterial Cellulose Hydrogel‐Enabled Delivery of ICI‐Responsive IRF8 + ADGRG1 + CD8 + T Cells Enhances Antitumor Immunity",
+    "url": "https://doi.org/10.1002/advs.79376"
   },
   "title:softgeneproteinlanguagemodelenhancedsoftpromptingforinterpretablegenesetannotation": {
     "doi": null,
@@ -36027,6 +36188,13 @@
     "source": "arxiv",
     "title": "There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation",
     "url": "http://arxiv.org/abs/2608.27885v1"
+  },
+  "title:thereflexsystemenablesinvivoidentificationofperivascularangiogenicmonocytesmacrophagesintheheart": {
+    "doi": "https://doi.org/10.1038/s41467-026-79975-8",
+    "sent_date": "2026-12-27",
+    "source": "openalex",
+    "title": "The REFLEX system enables in vivo identification of perivascular angiogenic monocytes/macrophages in the heart",
+    "url": "https://doi.org/10.1038/s41467-026-79975-8"
   },
   "title:thermometerofthoughtsenhancingllmsexplorationviaattentiontemperaturemodulation": {
     "doi": null,
