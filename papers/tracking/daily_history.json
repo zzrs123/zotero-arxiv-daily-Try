@@ -580,6 +580,13 @@
     "title": "FedTopo: Relation-Level Topology Sharing for Model-Heterogeneous Federated Learning",
     "url": "http://arxiv.org/abs/2607.26801v1"
   },
+  "title:flashmimicfastandprecisegeneralhumanoidmotiontrackingwithmodelfreerl": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+    "url": "http://arxiv.org/abs/2612.45543v1"
+  },
   "title:flightawarepricingforvoltagestabilitymarginsupportinlowaltitudeaircraftchargingnetworks": {
     "doi": null,
     "sent_date": "2026-12-23",
@@ -916,6 +923,13 @@
     "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
     "url": "http://arxiv.org/abs/2612.01638v1"
   },
+  "title:mimicduocodesigneddifferentiablephysicsandpolicylearningforgeneralhumanoidmotiontrackinginminutes": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+    "url": "http://arxiv.org/abs/2612.45358v1"
+  },
   "title:mmagentr2learningtorerankandrejectforagenticmrag": {
     "doi": null,
     "sent_date": "2026-07-10",
@@ -1083,6 +1097,13 @@
     "source": "arxiv",
     "title": "Programmable quantum alternating minimization circuits for multiple learning objectives",
     "url": "http://arxiv.org/abs/2612.36330v1"
+  },
+  "title:programmaticreasoningwithstructuralschemaaunifiedframeworkformultitableinference": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
+    "url": "http://arxiv.org/abs/2612.44086v1"
   },
   "title:proteocraftproteindesignasproposalverificationsearch": {
     "doi": null,
