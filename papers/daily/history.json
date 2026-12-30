@@ -349,6 +349,13 @@
     "title": "Adaptive Depth Sparse Framework: Similarity-Driven Resource Allocation for Pre-Trained LLMs",
     "url": "http://arxiv.org/abs/2607.21291v1"
   },
+  "doi:10.1016/j.neucom.2026.134902": {
+    "doi": "10.1016/j.neucom.2026.134902",
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+    "url": "http://arxiv.org/abs/2612.43697v1"
+  },
   "doi:10.1016/j.neuroimage.2026.122136": {
     "doi": "10.1016/j.neuroimage.2026.122136",
     "sent_date": "2026-12-02",
@@ -1735,6 +1742,13 @@
     "title": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
     "url": "http://arxiv.org/abs/2612.05828v1"
   },
+  "doi:10.1101/gr.281028.125": {
+    "doi": "https://doi.org/10.1101/gr.281028.125",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Predicting cell type–specific coverage profiles from DNA sequence",
+    "url": "https://doi.org/10.1101/gr.281028.125"
+  },
   "doi:10.1101/gr.281694.125": {
     "doi": "https://doi.org/10.1101/gr.281694.125",
     "sent_date": "2026-12-18",
@@ -1748,6 +1762,13 @@
     "source": "openalex",
     "title": "Pretraining context length yields task- and architecture-dependent effects in genomic foundation models",
     "url": "https://doi.org/10.1101/gr.281731.125"
+  },
+  "doi:10.1101/gr.281939.126": {
+    "doi": "https://doi.org/10.1101/gr.281939.126",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing",
+    "url": "https://doi.org/10.1101/gr.281939.126"
   },
   "doi:10.1101/gr.282012.126": {
     "doi": "https://doi.org/10.1101/gr.282012.126",
@@ -1790,6 +1811,13 @@
     "source": "openalex",
     "title": "Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist",
     "url": "https://doi.org/10.1101/gr.282378.126"
+  },
+  "doi:10.1101/gr.282468.126": {
+    "doi": "https://doi.org/10.1101/gr.282468.126",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred",
+    "url": "https://doi.org/10.1101/gr.282468.126"
   },
   "doi:10.1109/cai68641.2026.11536419": {
     "doi": "10.1109/CAI68641.2026.11536419",
@@ -2385,6 +2413,13 @@
     "source": "arxiv",
     "title": "Automated Knowledge Graph Construction for Job Recommendation",
     "url": "http://arxiv.org/abs/2612.22270v1"
+  },
+  "doi:10.1145/3862868.3871194": {
+    "doi": "10.1145/3862868.3871194",
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+    "url": "http://arxiv.org/abs/2612.44254v1"
   },
   "doi:10.1186/s13059-026-04152-5": {
     "doi": "https://doi.org/10.1186/s13059-026-04152-5",
@@ -3708,6 +3743,13 @@
     "source": "biorxiv",
     "title": "Relational Graph Convolutional Networks for Glioblastoma Biomarker Discovery via ceRNA and Copy Number Variation Analysis",
     "url": "https://www.biorxiv.org/content/10.64898/2026.08.16.744525v1.full.pdf"
+  },
+  "title:3dpovimproving3dunderstandingviapatchorderingonvideos": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "3DPoV: Improving 3D understanding via Patch Ordering on Videos",
+    "url": "http://arxiv.org/abs/2612.43730v1"
   },
   "title:4dmemorybenchmarkinglonghorizonspatiotemporalmemorywithharnessaugmentedagents": {
     "doi": null,
@@ -7041,6 +7083,13 @@
     "title": "Beyond Discrete Ancestry Groups: Distribution-Aware In-Context Learning for Cancer Outcome Prediction Across the Genetic Ancestry Continuum",
     "url": "http://arxiv.org/abs/2611.10464v1"
   },
+  "title:beyonddiscretesamplesembeddingsasgeometriclensesonhighdimensionaldata": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Beyond Discrete Samples: Embeddings as Geometric Lenses on High-Dimensional Data",
+    "url": "http://arxiv.org/abs/2612.42233v1"
+  },
   "title:beyondentityrecognitionvisioncentricknowledgevisualquestionanswering": {
     "doi": null,
     "sent_date": "2026-11-21",
@@ -7145,6 +7194,13 @@
     "source": "acl_anthology",
     "title": "Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification",
     "url": "https://aclanthology.org/2026.acl-industry.137/"
+  },
+  "title:beyondinstructionorscenecomplementaryguidancefortrainingfreevisualtokenselectionin3dmllms": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Beyond Instruction or Scene: Complementary Guidance for Training-Free Visual Token Selection in 3D MLLMs",
+    "url": "http://arxiv.org/abs/2612.43223v1"
   },
   "title:beyondknowledgegraphspubmedbertembeddingsasacompetitivestandalonemodalityfordrugrepurposing": {
     "doi": null,
@@ -8391,6 +8447,13 @@
     "source": "neurips",
     "title": "Can Diffusion Models Disentangle? A Theoretical Perspective",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/00bd71667563acfea40499ad76229894-Abstract-Conference.html"
+  },
+  "title:canestconvertingadensellmintoaprefixnestedbackboneformultibudgetadaptiveinference": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "CANest: Converting a Dense LLM into a Prefix-Nested Backbone for Multi-Budget Adaptive Inference",
+    "url": "http://arxiv.org/abs/2612.42694v1"
   },
   "title:canfrontierllmsmatchnativelymultimodalembeddingsacomparisononhardnegativetexttoimageretrieval": {
     "doi": null,
@@ -10534,6 +10597,13 @@
     "title": "Context Attribution with Multi-Armed Bandit Optimization",
     "url": "https://aclanthology.org/2026.findings-acl.565/"
   },
+  "title:contextawarehierarchicalgnnwithtemporaldecaygraphdiffusionfordynamicgraphanomalydetection": {
+    "doi": "10.1016/j.neucom.2026.134902",
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+    "url": "http://arxiv.org/abs/2612.43697v1"
+  },
   "title:contextawareintrinsicrewardforllmexploration": {
     "doi": null,
     "sent_date": "2026-12-11",
@@ -11345,6 +11415,13 @@
     "source": "arxiv",
     "title": "Crystalis: Progressive Nucleation and Semantic Annealing for Coordinated Multi-View Visualization Generation",
     "url": "http://arxiv.org/abs/2607.24766v1"
+  },
+  "title:csgbertacontrastivesignedgraphdiffusionnetworkwithdnabertsequenceembeddingsforpredictingcropgenephenotypeassociations": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "CSG-BERT: A Contrastive Signed Graph Diffusion Network with DNABERT Sequence Embeddings for Predicting Crop Gene-Phenotype Associations",
+    "url": "http://arxiv.org/abs/2612.44193v1"
   },
   "title:csgenamultidomaincurvilinearstructuregenerationmodelviahierarchicalmultimodaldiffusion": {
     "doi": null,
@@ -14020,6 +14097,13 @@
     "title": "Efficient Hallucination Detection in Automatic Code Generation",
     "url": "https://aclanthology.org/2026.findings-acl.2143/"
   },
+  "title:efficienthistopathologyrepresentationlearningforspatialgeneexpressionprediction": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
+    "url": "http://arxiv.org/abs/2612.43776v1"
+  },
   "title:efficientindirectllmjailbreakbyleveragingvisualmodality": {
     "doi": "https://doi.org/10.1109/tpami.2026.3757178",
     "sent_date": "2026-11-28",
@@ -14418,6 +14502,13 @@
     "source": "arxiv",
     "title": "ENEAS: Embedding-guided Neural Ensemble for Adaptive Segmentation",
     "url": "http://arxiv.org/abs/2609.03756v1"
+  },
+  "title:energybasedmodelsatutorialfromhopfieldnetworkstojointembeddingpredictivearchitectures": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+    "url": "http://arxiv.org/abs/2612.41656v1"
   },
   "title:energymatchingunifyingflowmatchingandenergybasedmodelsforgenerativemodeling": {
     "doi": null,
@@ -17359,6 +17450,13 @@
     "title": "Generalization properties of the token perceptron: the role of embedding and vocabulary",
     "url": "http://arxiv.org/abs/2610.32788v1"
   },
+  "title:generalizationthroughbayesianpredictionindiffusionmodels": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Generalization through Bayesian Prediction in Diffusion Models",
+    "url": "http://arxiv.org/abs/2612.45077v1"
+  },
   "title:generalizedgraphstructurelearning": {
     "doi": null,
     "sent_date": "2026-12-15",
@@ -17708,6 +17806,13 @@
     "source": "openalex",
     "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
     "url": "https://doi.org/10.1101/gr.282012.126"
+  },
+  "title:geometryawaredualstageselfsupervisedlearningwithaunifiedobjectiveandcrosslevelfiltering": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Geometry-Aware Dual-Stage Self-Supervised Learning with a Unified Objective and Cross-Level Filtering",
+    "url": "http://arxiv.org/abs/2612.42424v1"
   },
   "title:geometryawaregraphconstructionviaadaptivespectralbandwidthcontrol": {
     "doi": null,
@@ -18373,6 +18478,13 @@
     "source": "arxiv",
     "title": "Graph Foundation Models Can Become Effective Multivariate Time Series Anomaly Detectors",
     "url": "http://arxiv.org/abs/2611.06441v1"
+  },
+  "title:graphfourierenhancementanddualattentionforspatialtranscriptomicsclustering": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Graph Fourier Enhancement and Dual Attention for Spatial Transcriptomics Clustering",
+    "url": "http://arxiv.org/abs/2612.43254v1"
   },
   "title:graphgrpostabilizingmultiagenttopologylearningviagrouprelativepolicyoptimization": {
     "doi": null,
@@ -21566,6 +21678,13 @@
     "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
     "url": "http://arxiv.org/abs/2612.23088v1"
   },
+  "title:largelanguagemodelsasknowledgeguidedoptimizersforinterpretablesmallsampletabularlearning": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning",
+    "url": "http://arxiv.org/abs/2612.42039v1"
+  },
   "title:largelanguagemodelscomplicitresponsestoillicitinstructionsacrosssociolegalcontexts": {
     "doi": "https://doi.org/10.1038/s41467-026-79176-3",
     "sent_date": "2026-11-28",
@@ -24079,6 +24198,13 @@
     "title": "Measuring Graph-to-Graph Semantic Similarity in Knowledge Graphs: An Empirical Evaluation of Knowledge Graph Embeddings",
     "url": "http://arxiv.org/abs/2606.29180v1"
   },
+  "title:measuringmolecularrecoverabilityinpathologyfoundationmodels": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Measuring molecular recoverability in pathology foundation models",
+    "url": "http://arxiv.org/abs/2612.43722v1"
+  },
   "title:measuringwhatmattersbeyondtextevaluatingmultimodalsummariesbyqualityalignmentanddiversity": {
     "doi": null,
     "sent_date": "2026-09-20",
@@ -25205,6 +25331,13 @@
     "source": "arxiv",
     "title": "Modelpedia: A Catalog of Model Findings for the Meta-Science of AI",
     "url": "http://arxiv.org/abs/2609.01090v1"
+  },
+  "title:modelsandtheirworldsrepresentationgenerationandbiologicaldiscovery": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Models and Their Worlds: Representation, Generation, and Biological Discovery",
+    "url": "http://arxiv.org/abs/2612.43757v1"
   },
   "title:moderntransformersareimplicithybridsfromfunctionaldifferentiationtoprincipledhybridarchitecturedesign": {
     "doi": null,
@@ -27390,6 +27523,13 @@
     "title": "OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics",
     "url": "https://doi.org/10.1038/s41592-026-03262-z"
   },
+  "title:openfuseanextensiblezeroretrainingframeworkforpathologyfoundationmodelfusion": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion",
+    "url": "http://arxiv.org/abs/2612.43182v1"
+  },
   "title:opengnsanopendatasetofthegradientnoisescaleacrossvisionlanguageanddiffusionmodels": {
     "doi": null,
     "sent_date": "2026-11-20",
@@ -27550,6 +27690,13 @@
     "source": "arxiv",
     "title": "OrganLens: Organ-Specific Representation Learning for CT Foundation Models",
     "url": "http://arxiv.org/abs/2607.25164v1"
+  },
+  "title:orglawbridgingorganizationaltopologyandcontextrepresentationviascalinglaws": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
+    "url": "http://arxiv.org/abs/2612.44876v1"
   },
   "title:orientsammitigatingcameracentricshortcutinmultimodalspatialreasoningviaorientationawarespatialalignment": {
     "doi": null,
@@ -28328,6 +28475,13 @@
     "title": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
     "url": "https://aclanthology.org/2026.acl-long.2085/"
   },
+  "title:polygclgraphcontrastivelearningvialearnablespectralpolynomialfilters": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters",
+    "url": "http://arxiv.org/abs/2612.44376v1"
+  },
   "title:polynomialdenoisersontheimagemanifoldvolterranetworksforselfcontainedpixeldiffusion": {
     "doi": null,
     "sent_date": "2026-11-11",
@@ -28488,6 +28642,13 @@
     "source": "arxiv",
     "title": "Predictable performance is suboptimal, and what it means for model routing",
     "url": "http://arxiv.org/abs/2610.31428v1"
+  },
+  "title:predictingcelltypespecificcoverageprofilesfromdnasequence": {
+    "doi": "https://doi.org/10.1101/gr.281028.125",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Predicting cell type–specific coverage profiles from DNA sequence",
+    "url": "https://doi.org/10.1101/gr.281028.125"
   },
   "title:predictingmultiviewrashomonrepresentationcanwelearnwheremodelsdisagree": {
     "doi": null,
@@ -28817,6 +28978,13 @@
     "source": "openalex",
     "title": "ProgRAG: Hallucination-Resistant Progressive Retrieval and Reasoning over Knowledge Graphs",
     "url": "https://doi.org/10.1609/aaai.v40i39.40545"
+  },
+  "title:programmaticreasoningwithstructuralschemaaunifiedframeworkformultitableinference": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
+    "url": "http://arxiv.org/abs/2612.44086v1"
   },
   "title:programmingoverthinkingefficientandrobustmulticonstraintplanning": {
     "doi": null,
@@ -29623,6 +29791,13 @@
     "title": "Reachability-Aware Pretraining for Efficient Target-Oriented Path Exploration in Temporal Knowledge Graph Reasoning",
     "url": "http://arxiv.org/abs/2607.14886v1"
   },
+  "title:reactionmachinesuniversalitymemoryandcomplexityofbiomolecularcomputation": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Reaction machines: universality, memory and complexity of biomolecular computation",
+    "url": "http://arxiv.org/abs/2612.42287v1"
+  },
   "title:reactiontransformationawareflowmatchingforgeneralizabletransitionstategeneration": {
     "doi": null,
     "sent_date": "2026-08-18",
@@ -30000,6 +30175,13 @@
     "source": "biorxiv",
     "title": "Reference Regulatory Element-Guided Gene Expression Analysis for Mechanistic Inference of Gene Regulatory Networks",
     "url": "https://www.biorxiv.org/content/10.64898/2026.07.10.737848v1.full.pdf"
+  },
+  "title:refineicl2thinkingintwospaces": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "RefineICL-2: Thinking in Two Spaces",
+    "url": "http://arxiv.org/abs/2612.44248v1"
   },
   "title:refinellmrefinementoverbudgetedtextattributedgraphsforpersonalizedmedicalconceptrepresentation": {
     "doi": null,
@@ -33193,6 +33375,13 @@
     "title": "Sherry: Hardware-Efficient 1.25-Bit Ternary Quantization via Fine-grained Sparsification",
     "url": "https://aclanthology.org/2026.acl-long.513/"
   },
+  "title:shiftminddualsystemreinforcementlearningfornmrstructureelucidation": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "url": "http://arxiv.org/abs/2612.44685v1"
+  },
   "title:shinedecodingtranscriptionalmetabolicmicroenvironmentsthroughhigherorderspatialintegration": {
     "doi": "10.64898/2026.07.10.737648",
     "sent_date": "2026-07-17",
@@ -33367,6 +33556,13 @@
     "source": "biorxiv",
     "title": "Single-cell foundation models benefit from cross-modal training: adding proteomics data beats parameter scaling",
     "url": "https://www.biorxiv.org/content/10.64898/2026.08.14.744845v1.full.pdf"
+  },
+  "title:singlecelllineagepredictionandcellstatetransitionmarkerdiscoverywiththespatiotemporaldynamicdeeplearningframeworksclineagepred": {
+    "doi": "https://doi.org/10.1101/gr.282468.126",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred",
+    "url": "https://doi.org/10.1101/gr.282468.126"
   },
   "title:singlecellmachinelearninguncoversgeneticallyanchoredcelltypespecificprogramsofalzheimersdisease": {
     "doi": "https://doi.org/10.1038/s41467-026-77651-5",
@@ -33661,6 +33857,13 @@
     "source": "acl_anthology",
     "title": "SOLAR-RL: Semi-Online Long-horizon Assignment Reinforcement Learning",
     "url": "https://aclanthology.org/2026.findings-acl.1222/"
+  },
+  "title:solidgeogenadvancingmultimodalsolidgeometryandspatialreasoningthroughverifiablesymbolicgeneration": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+    "url": "http://arxiv.org/abs/2612.45237v1"
   },
   "title:solospecturninganyllmintoitsowndiffusiondrafter": {
     "doi": null,
@@ -34971,6 +35174,13 @@
     "title": "Structured Visual Landscape: Generating Preferred Representations in Biological and Artificial Neural Networks",
     "url": "http://arxiv.org/abs/2611.03597v1"
   },
+  "title:structuredvoxeldiffusionfor3dgeneration": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "Structured Voxel Diffusion for 3D Generation",
+    "url": "http://arxiv.org/abs/2612.41992v1"
+  },
   "title:structureguidedentityresolutionfinetuningllmsforrobustnamematchingincomplexlinguisticcontexts": {
     "doi": null,
     "sent_date": "2026-10-11",
@@ -35341,6 +35551,13 @@
     "source": "arxiv",
     "title": "TableLoop: Tabularizing Multimodal Data via Rubric Evolution",
     "url": "http://arxiv.org/abs/2611.40072v1"
+  },
+  "title:tableorderrethinkingcellorderingfortableunderstandinginlargelanguagemodels": {
+    "doi": "10.1145/3862868.3871194",
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+    "url": "http://arxiv.org/abs/2612.44254v1"
   },
   "title:tablevistabenchmarkingmultimodaltablereasoningundervisualandstructuralcomplexity": {
     "doi": null,
@@ -36265,6 +36482,13 @@
     "source": "openalex",
     "title": "The spatial landscape of infectious mononucleosis tonsils",
     "url": "https://doi.org/10.1038/s41467-026-79962-z"
+  },
+  "title:thespeedaccuracydiversitytrilemmaindiffusionlanguagemodels": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+    "url": "http://arxiv.org/abs/2612.41707v1"
   },
   "title:thestructureofvariationalautoencoderlatentspacesanditsconsequencesforrepresentationandoptimization": {
     "doi": null,
@@ -37483,6 +37707,13 @@
     "source": "arxiv",
     "title": "Transfer Learning in High-Dimensional Clustering: Minimax Thresholds and Applications in Single-Cell Data",
     "url": "http://arxiv.org/abs/2607.25031v1"
+  },
+  "title:transformerbasedhicupscalingreveals3dgenomestructureatlowresolutionsequencing": {
+    "doi": "https://doi.org/10.1101/gr.281939.126",
+    "sent_date": "2026-12-30",
+    "source": "openalex",
+    "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing",
+    "url": "https://doi.org/10.1101/gr.281939.126"
   },
   "title:transformerbasedincontextscoreoperatorlearningfordiffusionmodels": {
     "doi": null,
@@ -39836,6 +40067,13 @@
     "title": "Your Reasoning Model is Secretly a Reward Model - Optimization-Free Verification from Experience",
     "url": "https://aclanthology.org/2026.acl-long.788/"
   },
+  "title:yulanhybridamoelanguagemodelwithhybridlinearandsparseattention": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
+    "url": "http://arxiv.org/abs/2612.43935v1"
+  },
   "title:zaratrainingfreemotiontimeseriesreasoningviaevidencegroundedllmagents": {
     "doi": null,
     "sent_date": "2026-11-24",
@@ -39940,6 +40178,13 @@
     "source": "acl_anthology",
     "title": "ZoomR: Memory Efficient Reasoning through Multi-Granularity Key Value Retrieval",
     "url": "https://aclanthology.org/2026.acl-long.76/"
+  },
+  "title:zymafalsificationdrivenselfevolvingmodelingacrossmultiscalebiocatalysis": {
+    "doi": null,
+    "sent_date": "2026-12-30",
+    "source": "arxiv",
+    "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+    "url": "http://arxiv.org/abs/2612.44748v1"
   },
   "title:αgraphattentioninfusednormalizingflowapproachtotractablegraphmodeling": {
     "doi": null,
