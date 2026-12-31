@@ -188,6 +188,13 @@
     "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
     "url": "http://arxiv.org/abs/2612.16421v1"
   },
+  "title:biomatrrhythmawarespectralencodingandsensitivityguidedreconstructionforeegrepresentationlearning": {
+    "doi": null,
+    "sent_date": "2026-12-31",
+    "source": "arxiv",
+    "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
+    "url": "http://arxiv.org/abs/2612.46472v1"
+  },
   "title:biomjepajointembeddingpredictionofgraphconnectedgeneblocksinsinglecells": {
     "doi": null,
     "sent_date": "2026-08-07",
@@ -1070,6 +1077,13 @@
     "title": "PhaseAware: Interpretable Human-in-the-Loop Rehabilitation Scoring with Boundary Monitoring",
     "url": "http://arxiv.org/abs/2607.20237v1"
   },
+  "title:physicalpriorguidedcamerasonarfusionforunderwatermetricdepthestimation": {
+    "doi": null,
+    "sent_date": "2026-12-31",
+    "source": "arxiv",
+    "title": "Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation",
+    "url": "http://arxiv.org/abs/2612.48226v1"
+  },
   "title:pointasskeletonaccumulatedpointcloudenhancedautoregressivegenerationforclosedloopautonomousdrivingsimulation": {
     "doi": null,
     "sent_date": "2026-07-09",
@@ -1216,6 +1230,13 @@
     "source": "arxiv",
     "title": "Seeing through Denoising: Frequency-guided One-step Denoising for Infrared Small Target Detection",
     "url": "http://arxiv.org/abs/2610.29361v1"
+  },
+  "title:selflocalizationandrelativeobstacleposeestimationduringunderwatersupermaneuvers": {
+    "doi": null,
+    "sent_date": "2026-12-31",
+    "source": "arxiv",
+    "title": "Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers",
+    "url": "http://arxiv.org/abs/2612.48138v1"
   },
   "title:seopdselfevolvingllmsviaonlinepolicydistillationfromselfgeneratedchainofthought": {
     "doi": null,
