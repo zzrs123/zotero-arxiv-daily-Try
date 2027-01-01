@@ -433,6 +433,13 @@
     "title": "Do single-cell foundation models need 512 dimensions for one number?",
     "url": "http://arxiv.org/abs/2611.40040v1"
   },
+  "title:driveopdmultiteacheronpolicydistillationforclosedloopautonomousdriving": {
+    "doi": null,
+    "sent_date": "2027-01-01",
+    "source": "arxiv",
+    "title": "DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.49845v1"
+  },
   "title:dualsparseaggregationtransformerformultispectralobjectdetection": {
     "doi": null,
     "sent_date": "2026-07-02",
@@ -957,6 +964,13 @@
     "source": "arxiv",
     "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
     "url": "http://arxiv.org/abs/2612.28622v1"
+  },
+  "title:momentumvisualmarginformitigatinghallucinationsindiffusionmultimodallargelanguagemodels": {
+    "doi": null,
+    "sent_date": "2027-01-01",
+    "source": "arxiv",
+    "title": "Momentum Visual Margin for Mitigating Hallucinations in Diffusion Multimodal Large Language Models",
+    "url": "http://arxiv.org/abs/2612.48331v1"
   },
   "title:mono4dliftingsingleimage3dgaussianreconstructiontocoherent4dscenesfrommonocularvideos": {
     "doi": null,
