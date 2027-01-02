@@ -2764,6 +2764,13 @@
     "title": "Seamless integration of multi-conditioned spatial omics data into unified biomedical maps via soGCL",
     "url": "https://doi.org/10.1186/s13073-026-01843-3"
   },
+  "doi:10.13140/rg.2.2.24864.42240": {
+    "doi": "10.13140/RG.2.2.24864.42240",
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+    "url": "http://arxiv.org/abs/2612.50643v1"
+  },
   "doi:10.14361/9783839447529-071": {
     "doi": "10.14361/9783839447529-071",
     "sent_date": "2026-12-05",
@@ -3751,6 +3758,20 @@
     "title": "Relational Graph Convolutional Networks for Glioblastoma Biomarker Discovery via ceRNA and Copy Number Variation Analysis",
     "url": "https://www.biorxiv.org/content/10.64898/2026.08.16.744525v1.full.pdf"
   },
+  "doi:10.64898/2026.12.21.764948": {
+    "doi": "10.64898/2026.12.21.764948",
+    "sent_date": "2027-01-02",
+    "source": "biorxiv",
+    "title": "Comprehensive evaluation of single-cell data integration benchmarking",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.764948v1.full.pdf"
+  },
+  "doi:10.64898/2026.12.21.775772": {
+    "doi": "10.64898/2026.12.21.775772",
+    "sent_date": "2027-01-02",
+    "source": "biorxiv",
+    "title": "Metacell pretraining accelerates and improves representation learning from single-cell transcriptomes",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1.full.pdf"
+  },
   "title:3dpovimproving3dunderstandingviapatchorderingonvideos": {
     "doi": null,
     "sent_date": "2026-12-30",
@@ -4016,6 +4037,13 @@
     "source": "arxiv",
     "title": "A Correspondence Score for Validating Learned Patient Representations in Clinical Tabular Data",
     "url": "http://arxiv.org/abs/2608.27489v1"
+  },
+  "title:acoupledgraphtheoryoffoundationmodelposttrainingcompositionselftrainingandinference": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+    "url": "http://arxiv.org/abs/2612.49660v1"
   },
   "title:acovarianceawarevariationalgenerativemodelpreservinggenecorrelationstructureinsinglecelltranscriptomicdata": {
     "doi": "https://doi.org/10.1038/s42003-026-11268-8",
@@ -4289,6 +4317,13 @@
     "source": "acl_anthology",
     "title": "Adaptive Zooming via Relevance-Informed Positional Resource Allocation for Training-free LLM Context Extension",
     "url": "https://aclanthology.org/2026.findings-acl.1058/"
+  },
+  "title:adaptthencertifystagedecoupledselectivepredictionwithknowledgegraphfoundationmodelsonunseengraphs": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs",
+    "url": "http://arxiv.org/abs/2612.50418v1"
   },
   "title:adarsadaptiverejectionsamplingforselectivethinking": {
     "doi": null,
@@ -4835,6 +4870,13 @@
     "source": "acl_anthology",
     "title": "AGRec: Adapting Autoregressive Decoders with Graph Reasoning for LLM-based Sequential Recommendation",
     "url": "https://aclanthology.org/2025.findings-acl.369/"
+  },
+  "title:agreementisnotenoughmodelrefinedsegmentationbenchmarkscanfavortherefinersfamily": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family",
+    "url": "http://arxiv.org/abs/2612.50800v1"
   },
   "title:agscadaptivegranularityandsemanticclusteringforuncertaintyquantificationinlongtextgeneration": {
     "doi": null,
@@ -6726,6 +6768,13 @@
     "title": "A vision foundation model for single-cell biology via spatial gene cartography",
     "url": "http://arxiv.org/abs/2607.14163v1"
   },
+  "title:awakeningverbalizerforensicstrainingfreereadoutalignmentforaigeneratedimagedetectioninmllms": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+    "url": "http://arxiv.org/abs/2612.49913v1"
+  },
   "title:aweisfeilerlemancharacterizationofglobalattentiongraphtransformersformixedintegerlinearprograms": {
     "doi": null,
     "sent_date": "2026-07-22",
@@ -8203,6 +8252,13 @@
     "title": "Bridging the Gap Between Plausibility and Admissibility: Constraint-Aware Flow Maps for Dynamic Graph Systems",
     "url": "http://arxiv.org/abs/2607.21421v1"
   },
+  "title:bridgingtheoryandpracticethroughllmdrivenknowledgegraphconstruction": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+    "url": "http://arxiv.org/abs/2612.49363v1"
+  },
   "title:bridgingtheposesemanticgapacascadeframeworkfortextbasedpersonanomalysearch": {
     "doi": null,
     "sent_date": "2026-07-07",
@@ -9154,6 +9210,13 @@
     "source": "openalex",
     "title": "CellDiffusion: Enhancing scRNA-seq data integration with accurate inference of cell-cell association",
     "url": "https://doi.org/10.1126/sciadv.aed4155"
+  },
+  "title:cellexamevaluatinglargelanguagemodelsacrossfivesinglecelltasks": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+    "url": "http://arxiv.org/abs/2612.49864v1"
   },
   "title:cellgeometryultrafastsinglecelldeconvolutionofbulkrnasequsingageometricsolution": {
     "doi": "https://doi.org/10.1038/s41467-026-75762-7",
@@ -10352,6 +10415,13 @@
     "title": "Compositional Steering of Large Language Models with Steering Tokens",
     "url": "https://aclanthology.org/2026.acl-long.1435/"
   },
+  "title:comprehensiveevaluationofsinglecelldataintegrationbenchmarking": {
+    "doi": "10.64898/2026.12.21.764948",
+    "sent_date": "2027-01-02",
+    "source": "biorxiv",
+    "title": "Comprehensive evaluation of single-cell data integration benchmarking",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.764948v1.full.pdf"
+  },
   "title:comprehensivenessmetricsforautomaticevaluationoffactualrecallintextgeneration": {
     "doi": null,
     "sent_date": "2026-11-23",
@@ -11199,6 +11269,13 @@
     "title": "Coupling Perception and Reasoning in Federated Multimodal Graph Foundation Models",
     "url": "http://arxiv.org/abs/2610.00277v1"
   },
+  "title:coveconceptvocabularyevolutionforstreamingcontinualvisualinstructiontuning": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
+    "url": "http://arxiv.org/abs/2612.50699v1"
+  },
   "title:coverageawarereasoningwithmedicaltokensfordiagnosisprediction": {
     "doi": null,
     "sent_date": "2026-10-10",
@@ -11472,6 +11549,13 @@
     "title": "Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives",
     "url": "http://arxiv.org/abs/2608.11093v1"
   },
+  "title:cryomnicryoemfoundationmodelusingselfsupervisedlearning": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+    "url": "http://arxiv.org/abs/2612.49778v1"
+  },
   "title:crypticbioalargemultimodaldatasetforvisuallyconfusingspecies": {
     "doi": null,
     "sent_date": "2026-06-22",
@@ -11667,6 +11751,13 @@
     "source": "arxiv",
     "title": "CytoBERT: A Foundation Model for Cytometry Data",
     "url": "http://arxiv.org/abs/2608.14414v1"
+  },
+  "title:cytomemomicsamemoryaugmentedvirtualcellagentformultiomicscytokineperturbationresponseprediction": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+    "url": "http://arxiv.org/abs/2612.50396v1"
   },
   "title:cytovideepgenerativemodelingofantibodybasedsinglecelldata": {
     "doi": "https://doi.org/10.1038/s41592-026-03224-5",
@@ -15959,6 +16050,13 @@
     "title": "Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing",
     "url": "http://arxiv.org/abs/2611.34036v1"
   },
+  "title:fewshotcausaleffectestimationfornewcontinuoustreatmentsviafoundationmodelembeddings": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings",
+    "url": "http://arxiv.org/abs/2612.50951v1"
+  },
   "title:fewstepgenerationviadataspaceiteration": {
     "doi": null,
     "sent_date": "2026-10-10",
@@ -17583,6 +17681,13 @@
     "title": "Generalization through Bayesian Prediction in Diffusion Models",
     "url": "http://arxiv.org/abs/2612.45077v1"
   },
+  "title:generalizededitflowsbeyondsingletokenedits": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Generalized Edit Flows Beyond Single-Token Edits",
+    "url": "http://arxiv.org/abs/2612.49356v1"
+  },
   "title:generalizedgraphstructurelearning": {
     "doi": null,
     "sent_date": "2026-12-15",
@@ -17610,6 +17715,13 @@
     "source": "arxiv",
     "title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
     "url": "http://arxiv.org/abs/2612.48402v1"
+  },
+  "title:generalpurposemultimodalllmsdirectlytacklediversespatiotemporaltranscriptomicstasks": {
+    "doi": "10.13140/RG.2.2.24864.42240",
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+    "url": "http://arxiv.org/abs/2612.50643v1"
   },
   "title:generalsemanticknowledgeinfusionforspatiotemporaltrafficforecasting": {
     "doi": "10.1109/MDM71479.2026.00016",
@@ -17688,6 +17800,13 @@
     "title": "Generative Diffusion Models of Stochastic Graph Signals",
     "url": "http://arxiv.org/abs/2607.06833v1"
   },
+  "title:generativeenergybasedmodelsviaattractormodeling": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Generative Energy-Based Models via Attractor Modeling",
+    "url": "http://arxiv.org/abs/2612.50291v1"
+  },
   "title:generativegiantsretrievalweaklingswhydomultimodallargelanguagemodelsfailatmultimodalretrieval": {
     "doi": null,
     "sent_date": "2026-06-28",
@@ -17743,6 +17862,13 @@
     "source": "acl_anthology",
     "title": "Generative-to-Discriminative Test-Time Adaptation via Manifold-Aware Diffusion and Bayesian Distillation",
     "url": "https://aclanthology.org/2026.findings-acl.350/"
+  },
+  "title:genescholaranllmdrivengenesummarizationtoolforbiomedicalresearch": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+    "url": "http://arxiv.org/abs/2612.49539v1"
   },
   "title:genesisfuncmultiagentdatagenerationforaccurateandgeneralizablefunctioncalling": {
     "doi": null,
@@ -19914,6 +20040,13 @@
     "title": "How Training Data Shapes the Use of Parametric and In-Context Knowledge in Language Models",
     "url": "https://aclanthology.org/2026.acl-long.1064/"
   },
+  "title:howtransformersrepresenthierarchiesalocaltoglobalmechanism": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "How Transformers Represent Hierarchies: A Local-to-Global Mechanism",
+    "url": "http://arxiv.org/abs/2612.49786v1"
+  },
   "title:hpjepahierarchicalpartitioningformultiresolutiongraphjointembeddingpredictivelearning": {
     "doi": null,
     "sent_date": "2026-08-05",
@@ -22070,6 +22203,13 @@
     "title": "LDEDE: LRP-Driven Efficient Detection and Editing Framework for LLM Privacy Neurons",
     "url": "https://aclanthology.org/2026.findings-acl.1666/"
   },
+  "title:ldisefficientlongcontexttrainingdatasynthesisviainterleavedstudy": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+    "url": "http://arxiv.org/abs/2612.49969v1"
+  },
   "title:leagueofllmsabenchmarkfreeparadigmformutualevaluationoflargelanguagemodels": {
     "doi": null,
     "sent_date": "2026-08-16",
@@ -23904,6 +24044,13 @@
     "title": "MAESTRO: Meta-learning Adaptive Estimation of Scalarization Trade-offs for Reward Optimization",
     "url": "https://aclanthology.org/2026.acl-long.1019/"
   },
+  "title:magematrixweightedattentiongraphenergiesforllmfamilyfingerprinting": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+    "url": "http://arxiv.org/abs/2612.50197v1"
+  },
   "title:magicbenchdiagnosingvisualagencylossandsemanticdependencyinmultimodalllms": {
     "doi": null,
     "sent_date": "2026-09-09",
@@ -24841,6 +24988,13 @@
     "source": "arxiv",
     "title": "MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction",
     "url": "http://arxiv.org/abs/2608.06253v1"
+  },
+  "title:metacellpretrainingacceleratesandimprovesrepresentationlearningfromsinglecelltranscriptomes": {
+    "doi": "10.64898/2026.12.21.775772",
+    "sent_date": "2027-01-02",
+    "source": "biorxiv",
+    "title": "Metacell pretraining accelerates and improves representation learning from single-cell transcriptomes",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1.full.pdf"
   },
   "title:metacognitiveselfcorrectionformultiagentsystemviaprototypeguidednextexecutionreconstruction": {
     "doi": null,
@@ -26879,6 +27033,13 @@
     "title": "Neural sampling from cognitive maps enables goal-directed imagination and planning",
     "url": "https://doi.org/10.1038/s42256-026-01254-4"
   },
+  "title:neuralspaceprogrammingcompilingnaturallanguageintobiologicalneuralsystem": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "url": "http://arxiv.org/abs/2612.50985v1"
+  },
   "title:neuralstatepredictionobstructingshortcutlearningineegfoundationmodels": {
     "doi": null,
     "sent_date": "2026-09-29",
@@ -28551,6 +28712,13 @@
     "source": "openalex",
     "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF",
     "url": "https://doi.org/10.1038/s41592-026-03248-x"
+  },
+  "title:physicsshapedbylosslearningandusingphysicalrepresentationsunderflowmatchingandnoiseprediction": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction",
+    "url": "http://arxiv.org/abs/2612.49493v1"
   },
   "title:physmllmsspatialpriorsforunifiedreferringsegmentationandgroundedreasoningofimagesandvideos": {
     "doi": null,
@@ -32024,6 +32192,13 @@
     "title": "Same molecule, Different Knowledge: Cross-Identifier Binding Failures in LLMs For chemistry",
     "url": "http://arxiv.org/abs/2610.30903v1"
   },
+  "title:sameproceduredifferentrulescontinuouserrordrivenadaptationacrosscontexts": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "url": "http://arxiv.org/abs/2612.51092v1"
+  },
   "title:samerankdifferentneedsrethinkingloraredistributioninfederatedlearning": {
     "doi": null,
     "sent_date": "2026-11-20",
@@ -32289,6 +32464,13 @@
     "source": "acl_anthology",
     "title": "Scaling Performance and Low-Resource Annotation with Many-Shot In-Context Learning for Named Entity Recognition",
     "url": "https://aclanthology.org/2026.findings-acl.1431/"
+  },
+  "title:scalingpredictivecodingtolargelanguagemodels": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Scaling Predictive Coding to Large Language Models",
+    "url": "http://arxiv.org/abs/2612.49276v1"
   },
   "title:scalingrnafoundationmodelsthroughiterativerefinement": {
     "doi": null,
@@ -35524,6 +35706,13 @@
     "title": "Structure-Guided Entity Resolution: Fine-Tuning LLMs for Robust Name Matching in Complex Linguistic Contexts",
     "url": "https://aclanthology.org/2026.acl-industry.101/"
   },
+  "title:structureguidedgenerativediffusionadysonbrownianmotionapproach": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+    "url": "http://arxiv.org/abs/2612.50269v1"
+  },
   "title:structureguidedretrievalaugmentedgenerationforfactualqueries": {
     "doi": null,
     "sent_date": "2026-07-12",
@@ -35636,6 +35825,13 @@
     "title": "SUDO: From Scientific Publications to Global Scholarly Discourse",
     "url": "http://arxiv.org/abs/2610.33018v1"
   },
+  "title:supermemomninativesuperhypergraphmemoryforllmagents": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "url": "http://arxiv.org/abs/2612.51000v1"
+  },
   "title:supervisingthesearchprocessproducesreliableandgeneralizableinformationseekingagents": {
     "doi": "https://doi.org/10.1038/s41467-026-78807-z",
     "sent_date": "2026-10-30",
@@ -35649,6 +35845,13 @@
     "source": "acl_anthology",
     "title": "Supplement Generation Training for Enhancing Agentic Task Performance",
     "url": "https://aclanthology.org/2026.findings-acl.2021/"
+  },
+  "title:surfexpressivestructuraladaptationforbillionscalelinkpredictionwithgraphfoundationmodels": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
+    "url": "http://arxiv.org/abs/2612.49730v1"
   },
   "title:surfingtheactivationwaveanalyzingtheinformationandgeometryofllmhiddenstatesforspeculativedecoding": {
     "doi": null,
@@ -37092,6 +37295,13 @@
     "title": "TIGPO: Temporal Instance-Graph Policy Optimization for Long-Horizon LLM Agents",
     "url": "http://arxiv.org/abs/2609.03383v1"
   },
+  "title:tikhonovadaptersbackpropagationfreeadaptationoflargelanguagemodelsviaselfdistillation": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+    "url": "http://arxiv.org/abs/2612.49813v1"
+  },
   "title:tikmixefficientsemidynamicdatamixtureviadatainfluenceforllmpretraining": {
     "doi": null,
     "sent_date": "2026-07-13",
@@ -37532,6 +37742,13 @@
     "source": "arxiv",
     "title": "Toward Foundation Detection Models via Example-Based Grounding in EM-DETR",
     "url": "http://arxiv.org/abs/2611.14518v1"
+  },
+  "title:towardknowledgeinformeddynamicsinferenceincorporatinglineageknowledgeintosinglecelldynamicsmodelingviacoupledoptimaltransport": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+    "url": "http://arxiv.org/abs/2612.49772v1"
   },
   "title:towardomnimultimodalgraphfoundationmodelatopologydrivenbindingapproach": {
     "doi": null,
@@ -38639,6 +38856,13 @@
     "title": "Understanding Failures in LLM Reasoning by Learning Structured Representations of Chain-of-Thought",
     "url": "http://arxiv.org/abs/2611.18611v1"
   },
+  "title:understandinggeneralizationandmemorizationindiffusionmodelsthroughfeaturelearning": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Understanding Generalization and Memorization in Diffusion Models through Feature Learning",
+    "url": "http://arxiv.org/abs/2612.49947v1"
+  },
   "title:understandingincontextlearningbeyondtransformersaninvestigationofstatespaceandhybridarchitectures": {
     "doi": null,
     "sent_date": "2026-07-07",
@@ -39240,6 +39464,13 @@
     "source": "acl_anthology",
     "title": "Verifiable Parameterization of Bayesian Networks from Scientific Literature: Unlocking Unstructured Empirical Evidence",
     "url": "https://aclanthology.org/2026.findings-acl.167/"
+  },
+  "title:verifiedandlearnedstatewritingforfewstepflowmaplanguagemodels": {
+    "doi": null,
+    "sent_date": "2027-01-02",
+    "source": "arxiv",
+    "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+    "url": "http://arxiv.org/abs/2612.49495v1"
   },
   "title:verifiedexperienceimprovesmaterialspredictionwithlargelanguagemodels": {
     "doi": null,
